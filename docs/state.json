@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 769.224422349827,
+  "balance_quote": 615.3795378798616,
   "positions": [
     {
       "side": "long",
@@ -19,6 +19,15 @@
       "take_profit": 6.471320888165546,
       "opened_at": "2026-11-28T18:34:24.988570+00:00",
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "long",
+      "amount": 0.09378498199827201,
+      "entry_price": 1640.4,
+      "stop_loss": 1633.1477311002352,
+      "take_profit": 1651.2784033496473,
+      "opened_at": "2026-11-28T21:48:59.930840+00:00",
+      "symbol": "ETH/USD"
     }
   ],
   "trade_log": [
@@ -101415,8 +101424,17 @@
       "reason": "Stop-loss geraakt (low=0.6322 <= 0.633)",
       "pnl_quote": -0.9438228634163579,
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.09378498199827201,
+      "price": 1640.4,
+      "timestamp": "2026-11-28T21:48:59.930849+00:00",
+      "reason": "RSI-herstel: laag=29.6 nu=40.6 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
     }
   ],
-  "last_price": 59150.8,
-  "last_updated": "2026-11-28T21:34:09.344138+00:00"
+  "last_price": 1640.4,
+  "last_updated": "2026-11-28T21:49:00.039129+00:00"
 }
