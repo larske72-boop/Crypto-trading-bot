@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 571.9115132597414,
+  "balance_quote": 600.2279131491707,
   "positions": [
     {
       "side": "long",
@@ -13,21 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 2.4926408353370872,
-      "entry_price": 71.7,
-      "stop_loss": 70.81143580336226,
-      "take_profit": 73.03284629495663,
-      "opened_at": "2026-11-29T14:01:38.710878+00:00",
-      "symbol": "SOL/USD"
-    },
-    {
-      "side": "long",
       "amount": 3.2583837355272407,
       "entry_price": 43.88,
       "stop_loss": 43.43638240421507,
       "take_profit": 44.54542639367741,
       "opened_at": "2026-11-29T14:01:38.979737+00:00",
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 2.096060599068203,
+      "entry_price": 71.59,
+      "stop_loss": 70.76709222309658,
+      "take_profit": 72.82436166535513,
+      "opened_at": "2026-11-29T14:16:29.598242+00:00",
+      "symbol": "SOL/USD"
     }
   ],
   "trade_log": [
@@ -101847,8 +101847,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=75.8",
       "pnl_quote": null,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 2.4926408353370872,
+      "price": 71.56,
+      "timestamp": "2026-11-29T14:16:21.119017+00:00",
+      "reason": "RSI overbought exit (74.5 > 72)",
+      "pnl_quote": -0.34896971694720946,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 2.096060599068203,
+      "price": 71.59,
+      "timestamp": "2026-11-29T14:16:29.598252+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=74.9",
+      "pnl_quote": null,
+      "symbol": "SOL/USD"
     }
   ],
-  "last_price": 43.88,
-  "last_updated": "2026-11-29T14:01:39.113879+00:00"
+  "last_price": 71.59,
+  "last_updated": "2026-11-29T14:16:29.694651+00:00"
 }
