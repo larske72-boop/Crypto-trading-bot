@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 544.8043349865718,
+  "balance_quote": 571.9115132597414,
   "positions": [
-    {
-      "side": "long",
-      "amount": 2.9674658039807604,
-      "entry_price": 71.8,
-      "stop_loss": 70.91130346081215,
-      "take_profit": 73.13304480878176,
-      "opened_at": "2026-11-29T13:31:21.992182+00:00",
-      "symbol": "SOL/USD"
-    },
     {
       "side": "long",
       "amount": 180.2476981765504,
@@ -22,12 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 21.13938906513161,
-      "entry_price": 6.443,
-      "stop_loss": 6.376821919970897,
-      "take_profit": 6.542267120043652,
-      "opened_at": "2026-11-29T13:46:36.368196+00:00",
-      "symbol": "AVAX/USD"
+      "amount": 2.4926408353370872,
+      "entry_price": 71.7,
+      "stop_loss": 70.81143580336226,
+      "take_profit": 73.03284629495663,
+      "opened_at": "2026-11-29T14:01:38.710878+00:00",
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "long",
+      "amount": 3.2583837355272407,
+      "entry_price": 43.88,
+      "stop_loss": 43.43638240421507,
+      "take_profit": 44.54542639367741,
+      "opened_at": "2026-11-29T14:01:38.979737+00:00",
+      "symbol": "LTC/USD"
     }
   ],
   "trade_log": [
@@ -101811,8 +101811,44 @@
       "reason": "Trend omhoog: EMA5>13, RSI=77.7",
       "pnl_quote": null,
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 2.9674658039807604,
+      "price": 71.66,
+      "timestamp": "2026-11-29T14:01:28.051761+00:00",
+      "reason": "RSI overbought exit (77.0 > 72)",
+      "pnl_quote": -0.41544521255733,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 21.13938906513161,
+      "price": 6.441,
+      "timestamp": "2026-11-29T14:01:30.755826+00:00",
+      "reason": "RSI overbought exit (74.1 > 72)",
+      "pnl_quote": -0.04227877813025316,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 2.4926408353370872,
+      "price": 71.7,
+      "timestamp": "2026-11-29T14:01:38.710888+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=77.4",
+      "pnl_quote": null,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 3.2583837355272407,
+      "price": 43.88,
+      "timestamp": "2026-11-29T14:01:38.979753+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=75.8",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
     }
   ],
-  "last_price": 6.443,
-  "last_updated": "2026-11-29T13:46:36.532004+00:00"
+  "last_price": 43.88,
+  "last_updated": "2026-11-29T14:01:39.113879+00:00"
 }
