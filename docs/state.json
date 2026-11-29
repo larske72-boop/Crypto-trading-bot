@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 615.3795378798616,
+  "balance_quote": 617.9518058621594,
   "positions": [
     {
       "side": "long",
@@ -13,21 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 24.422363465687713,
-      "entry_price": 6.422,
-      "stop_loss": 6.389119407889636,
-      "take_profit": 6.471320888165546,
-      "opened_at": "2026-11-28T18:34:24.988570+00:00",
-      "symbol": "AVAX/USD"
-    },
-    {
-      "side": "long",
       "amount": 0.09378498199827201,
       "entry_price": 1640.4,
       "stop_loss": 1633.1477311002352,
       "take_profit": 1651.2784033496473,
       "opened_at": "2026-11-28T21:48:59.930840+00:00",
       "symbol": "ETH/USD"
+    },
+    {
+      "side": "long",
+      "amount": 241.91661676407745,
+      "entry_price": 0.6386,
+      "stop_loss": 0.6346078728229203,
+      "take_profit": 0.6445881907656195,
+      "opened_at": "2026-11-29T00:30:17.832728+00:00",
+      "symbol": "DOT/USD"
     }
   ],
   "trade_log": [
@@ -101433,8 +101433,26 @@
       "reason": "RSI-herstel: laag=29.6 nu=40.6 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "ETH/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 24.422363465687713,
+      "price": 6.431,
+      "timestamp": "2026-11-29T00:30:09.441948+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": 0.2198012711911872,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 241.91661676407745,
+      "price": 0.6386,
+      "timestamp": "2026-11-29T00:30:17.832738+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=52.6",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 1644.14,
-  "last_updated": "2026-11-29T00:15:19.996708+00:00"
+  "last_price": 0.6386,
+  "last_updated": "2026-11-29T00:30:17.967837+00:00"
 }
