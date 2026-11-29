@@ -1,7 +1,35 @@
 {
   "mode": "paper",
-  "balance_quote": 1061.0816109005818,
-  "positions": [],
+  "balance_quote": 543.2737847810979,
+  "positions": [
+    {
+      "side": "long",
+      "amount": 4.9203877157458,
+      "entry_price": 43.13,
+      "stop_loss": 42.81833720646373,
+      "take_profit": 43.59749419030441,
+      "opened_at": "2026-11-29T11:01:43.498250+00:00",
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 26.918195297937704,
+      "entry_price": 6.307,
+      "stop_loss": 6.2569945661900395,
+      "take_profit": 6.382008150714942,
+      "opened_at": "2026-11-29T11:01:43.779152+00:00",
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "long",
+      "amount": 961.6963080640844,
+      "entry_price": 0.141228,
+      "stop_loss": 0.1400177307847208,
+      "take_profit": 0.14304340382291877,
+      "opened_at": "2026-11-29T11:01:44.046378+00:00",
+      "symbol": "ADA/USD"
+    }
+  ],
   "trade_log": [
     {
       "side": "buy",
@@ -101666,8 +101694,35 @@
       "reason": "Stop-loss geraakt (low=69.37 <= 69.4)",
       "pnl_quote": -2.111443605474335,
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 4.9203877157458,
+      "price": 43.13,
+      "timestamp": "2026-11-29T11:01:43.498259+00:00",
+      "reason": "RSI-herstel: laag=10.9 nu=42.8 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 26.918195297937704,
+      "price": 6.307,
+      "timestamp": "2026-11-29T11:01:43.779168+00:00",
+      "reason": "RSI-herstel: laag=13.5 nu=37.4 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 961.6963080640844,
+      "price": 0.141228,
+      "timestamp": "2026-11-29T11:01:44.046392+00:00",
+      "reason": "RSI-herstel: laag=14.4 nu=38.1 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
     }
   ],
-  "last_price": 58309.6,
-  "last_updated": "2026-11-29T10:46:45.563213+00:00"
+  "last_price": 0.141228,
+  "last_updated": "2026-11-29T11:01:44.180550+00:00"
 }
