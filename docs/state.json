@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 594.5277191650517,
+  "balance_quote": 594.6268897604087,
   "positions": [
     {
       "side": "long",
@@ -22,12 +22,12 @@
     },
     {
       "side": "long",
-      "amount": 2.0660540699369325,
-      "entry_price": 71.94,
-      "stop_loss": 71.13703223049644,
-      "take_profit": 73.14445165425532,
-      "opened_at": "2026-11-29T15:09:35.336054+00:00",
-      "symbol": "SOL/USD"
+      "amount": 1022.1944896829531,
+      "entry_price": 0.145429,
+      "stop_loss": 0.1438974773570728,
+      "take_profit": 0.1477262839643908,
+      "opened_at": "2026-11-29T15:24:41.329986+00:00",
+      "symbol": "ADA/USD"
     }
   ],
   "trade_log": [
@@ -102009,8 +102009,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=76.6",
       "pnl_quote": null,
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 2.0660540699369325,
+      "price": 72.0,
+      "timestamp": "2026-11-29T15:24:34.119126+00:00",
+      "reason": "RSI overbought exit (77.5 > 72)",
+      "pnl_quote": 0.12396324419620441,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1022.1944896829531,
+      "price": 0.145429,
+      "timestamp": "2026-11-29T15:24:41.330002+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=75.8",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
     }
   ],
-  "last_price": 71.94,
-  "last_updated": "2026-11-29T15:09:35.443328+00:00"
+  "last_price": 0.145429,
+  "last_updated": "2026-11-29T15:24:41.479211+00:00"
 }
