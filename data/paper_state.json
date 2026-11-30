@@ -1,25 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 600.3390790726011,
+  "balance_quote": 901.6425459215073,
   "positions": [
-    {
-      "side": "long",
-      "amount": 2.3767487684579653,
-      "entry_price": 71.18,
-      "stop_loss": 70.4472619479781,
-      "take_profit": 72.27910707803287,
-      "opened_at": "2026-11-30T14:31:19.543132+00:00",
-      "symbol": "SOL/USD"
-    },
-    {
-      "side": "long",
-      "amount": 21.1438184457226,
-      "entry_price": 6.401,
-      "stop_loss": 6.331307853236659,
-      "take_profit": 6.505538220145011,
-      "opened_at": "2026-11-30T14:31:19.815583+00:00",
-      "symbol": "AVAX/USD"
-    },
     {
       "side": "long",
       "amount": 0.09191245676010941,
@@ -102657,8 +102639,26 @@
       "reason": "RSI-herstel: laag=21.8 nu=34.5 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "ETH/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 2.3767487684579653,
+      "price": 70.4472619479781,
+      "timestamp": "2026-11-30T15:31:23.746509+00:00",
+      "reason": "Stop-loss geraakt (low=70.13 <= 70.45)",
+      "pnl_quote": -1.741534262745347,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 21.1438184457226,
+      "price": 6.331307853236659,
+      "timestamp": "2026-11-30T15:31:24.960620+00:00",
+      "reason": "Stop-loss geraakt (low=6.304 <= 6.331)",
+      "pnl_quote": -1.4735580982567171,
+      "symbol": "AVAX/USD"
     }
   ],
-  "last_price": 1632.91,
-  "last_updated": "2026-11-30T15:16:22.406456+00:00"
+  "last_price": 58427.2,
+  "last_updated": "2026-11-30T15:31:35.661748+00:00"
 }
