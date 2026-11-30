@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 901.6425459215073,
+  "balance_quote": 577.0512293897648,
   "positions": [
     {
       "side": "long",
@@ -10,6 +10,24 @@
       "take_profit": 1663.3269821699741,
       "opened_at": "2026-11-30T15:16:22.300126+00:00",
       "symbol": "ETH/USD"
+    },
+    {
+      "side": "long",
+      "amount": 0.0030659979526571433,
+      "entry_price": 58815.6,
+      "stop_loss": 58151.87731191602,
+      "take_profit": 59811.184032125966,
+      "opened_at": "2026-11-30T15:46:37.092201+00:00",
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 155.63674033081733,
+      "entry_price": 0.92692,
+      "stop_loss": 0.9175160089817125,
+      "take_profit": 0.9410259865274311,
+      "opened_at": "2026-11-30T15:46:37.362259+00:00",
+      "symbol": "XRP/USD"
     }
   ],
   "trade_log": [
@@ -102657,8 +102675,26 @@
       "reason": "Stop-loss geraakt (low=6.304 <= 6.331)",
       "pnl_quote": -1.4735580982567171,
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.0030659979526571433,
+      "price": 58815.6,
+      "timestamp": "2026-11-30T15:46:37.092213+00:00",
+      "reason": "RSI-herstel: laag=29.9 nu=38.8 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 155.63674033081733,
+      "price": 0.92692,
+      "timestamp": "2026-11-30T15:46:37.362277+00:00",
+      "reason": "RSI-herstel: laag=30.2 nu=35.4 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 58427.2,
-  "last_updated": "2026-11-30T15:31:35.661748+00:00"
+  "last_price": 0.92692,
+  "last_updated": "2026-11-30T15:46:37.495537+00:00"
 }
