@@ -1,33 +1,33 @@
 {
   "mode": "paper",
-  "balance_quote": 609.7710591944109,
+  "balance_quote": 541.7277321770426,
   "positions": [
     {
       "side": "long",
-      "amount": 155.63674033081733,
-      "entry_price": 0.92692,
-      "stop_loss": 0.9175160089817125,
-      "take_profit": 0.9410259865274311,
-      "opened_at": "2026-11-30T15:46:37.362259+00:00",
-      "symbol": "XRP/USD"
+      "amount": 322.3832958282408,
+      "entry_price": 0.6564,
+      "stop_loss": 0.6473216617927096,
+      "take_profit": 0.6700175073109357,
+      "opened_at": "2026-11-30T22:17:38.580880+00:00",
+      "symbol": "DOT/USD"
     },
     {
       "side": "long",
-      "amount": 22.66890362134375,
-      "entry_price": 6.417,
-      "stop_loss": 6.352077191480018,
-      "take_profit": 6.514384212779972,
-      "opened_at": "2026-11-30T18:16:46.917752+00:00",
+      "amount": 25.830014694129666,
+      "entry_price": 6.554,
+      "stop_loss": 6.482194114334858,
+      "take_profit": 6.661708828497714,
+      "opened_at": "2026-11-30T22:17:38.936132+00:00",
       "symbol": "AVAX/USD"
     },
     {
       "side": "long",
-      "amount": 3.502016191100453,
-      "entry_price": 43.53,
-      "stop_loss": 43.063908349558865,
-      "take_profit": 44.2291374756617,
-      "opened_at": "2026-11-30T22:02:24.115998+00:00",
-      "symbol": "LTC/USD"
+      "amount": 922.2027757904674,
+      "entry_price": 0.146857,
+      "stop_loss": 0.1451235746643473,
+      "take_profit": 0.149457138003479,
+      "opened_at": "2026-11-30T22:17:39.288785+00:00",
+      "symbol": "ADA/USD"
     }
   ],
   "trade_log": [
@@ -102747,8 +102747,62 @@
       "reason": "Trend omhoog: EMA5>13, RSI=66.9",
       "pnl_quote": null,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 155.63674033081733,
+      "price": 0.9410259865274311,
+      "timestamp": "2026-11-30T22:17:26.575761+00:00",
+      "reason": "Take-profit geraakt (high=0.946 >= 0.941)",
+      "pnl_quote": 2.1954097622798088,
+      "symbol": "XRP/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 22.66890362134375,
+      "price": 6.514384212779972,
+      "timestamp": "2026-11-30T22:17:27.769941+00:00",
+      "reason": "Take-profit geraakt (high=6.558 >= 6.514)",
+      "pnl_quote": 2.207593333749628,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 3.502016191100453,
+      "price": 44.02,
+      "timestamp": "2026-11-30T22:17:29.217094+00:00",
+      "reason": "RSI overbought exit (76.2 > 72)",
+      "pnl_quote": 1.7159879336392407,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 322.3832958282408,
+      "price": 0.6564,
+      "timestamp": "2026-11-30T22:17:38.580894+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=77.6",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 25.830014694129666,
+      "price": 6.554,
+      "timestamp": "2026-11-30T22:17:38.936148+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=78.7",
+      "pnl_quote": null,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 922.2027757904674,
+      "price": 0.146857,
+      "timestamp": "2026-11-30T22:17:39.288802+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=74.8",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
     }
   ],
-  "last_price": 43.53,
-  "last_updated": "2026-11-30T22:02:24.296387+00:00"
+  "last_price": 0.146857,
+  "last_updated": "2026-11-30T22:17:39.466940+00:00"
 }
