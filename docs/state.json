@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 913.4603464388788,
+  "balance_quote": 730.768277151103,
   "positions": [
     {
       "side": "long",
@@ -10,6 +10,15 @@
       "take_profit": 0.6838970607565905,
       "opened_at": "2026-12-01T12:21:31.779326+00:00",
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "long",
+      "amount": 27.726827938651656,
+      "entry_price": 6.589,
+      "stop_loss": 6.549965165636168,
+      "take_profit": 6.647552251545749,
+      "opened_at": "2026-12-01T13:51:48.962844+00:00",
+      "symbol": "AVAX/USD"
     }
   ],
   "trade_log": [
@@ -103719,8 +103728,17 @@
       "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
       "pnl_quote": -0.3384418708633632,
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 27.726827938651656,
+      "price": 6.589,
+      "timestamp": "2026-12-01T13:51:48.962858+00:00",
+      "reason": "RSI-herstel: laag=29.4 nu=33.0 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "AVAX/USD"
     }
   ],
-  "last_price": 60646.5,
-  "last_updated": "2026-12-01T13:36:47.629215+00:00"
+  "last_price": 6.589,
+  "last_updated": "2026-12-01T13:51:49.102561+00:00"
 }
