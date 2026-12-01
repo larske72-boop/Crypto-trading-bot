@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 627.5405221494264,
+  "balance_quote": 627.3616983691915,
   "positions": [
     {
       "side": "long",
@@ -22,11 +22,11 @@
     },
     {
       "side": "long",
-      "amount": 0.002557548344321291,
-      "entry_price": 61342.0,
-      "stop_loss": 60924.53355802902,
-      "take_profit": 61968.19966295647,
-      "opened_at": "2026-12-01T11:06:02.883810+00:00",
+      "amount": 0.0025604635169594802,
+      "entry_price": 61254.7,
+      "stop_loss": 60863.420202254056,
+      "take_profit": 61841.61969661891,
+      "opened_at": "2026-12-01T11:21:22.609016+00:00",
       "symbol": "BTC/USD"
     }
   ],
@@ -103665,8 +103665,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=77.1",
       "pnl_quote": null,
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.002557548344321291,
+      "price": 61254.6,
+      "timestamp": "2026-12-01T11:21:15.266618+00:00",
+      "reason": "RSI overbought exit (75.0 > 72)",
+      "pnl_quote": -0.2235297252936732,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.0025604635169594802,
+      "price": 61254.7,
+      "timestamp": "2026-12-01T11:21:22.609036+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=75.0",
+      "pnl_quote": null,
+      "symbol": "BTC/USD"
     }
   ],
-  "last_price": 61342.0,
-  "last_updated": "2026-12-01T11:06:03.039724+00:00"
+  "last_price": 61254.7,
+  "last_updated": "2026-12-01T11:21:22.787052+00:00"
 }
