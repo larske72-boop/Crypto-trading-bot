@@ -1,33 +1,33 @@
 {
   "mode": "paper",
-  "balance_quote": 547.8273218930022,
+  "balance_quote": 547.1624197095607,
   "positions": [
     {
       "side": "long",
-      "amount": 316.7950371790585,
-      "entry_price": 0.6755,
-      "stop_loss": 0.6665428226435091,
-      "take_profit": 0.6889357660347364,
-      "opened_at": "2026-12-01T03:04:18.008573+00:00",
+      "amount": 317.11471839621237,
+      "entry_price": 0.674,
+      "stop_loss": 0.6650605403795815,
+      "take_profit": 0.6874091894306279,
+      "opened_at": "2026-12-01T03:19:29.990532+00:00",
       "symbol": "DOT/USD"
     },
     {
       "side": "long",
-      "amount": 1132.0392922710291,
-      "entry_price": 0.151228,
-      "stop_loss": 0.14923800030349754,
-      "take_profit": 0.1542129995447537,
-      "opened_at": "2026-12-01T03:04:18.251804+00:00",
+      "amount": 1133.5286063882218,
+      "entry_price": 0.150846,
+      "stop_loss": 0.1488737202734342,
+      "take_profit": 0.1538044195898487,
+      "opened_at": "2026-12-01T03:19:30.350453+00:00",
       "symbol": "ADA/USD"
     },
     {
       "side": "long",
-      "amount": 1.8577974833593403,
-      "entry_price": 73.72,
-      "stop_loss": 72.8789181782646,
-      "take_profit": 74.98162273260311,
-      "opened_at": "2026-12-01T03:04:18.496076+00:00",
-      "symbol": "SOL/USD"
+      "amount": 0.08084121112197944,
+      "entry_price": 1692.09,
+      "stop_loss": 1671.8079744936924,
+      "take_profit": 1722.5130382594612,
+      "opened_at": "2026-12-01T03:19:30.706826+00:00",
+      "symbol": "ETH/USD"
     }
   ],
   "trade_log": [
@@ -103269,8 +103269,62 @@
       "reason": "Trend omhoog: EMA5>13, RSI=76.8",
       "pnl_quote": null,
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 316.7950371790585,
+      "price": 0.674,
+      "timestamp": "2026-12-01T03:19:18.004322+00:00",
+      "reason": "RSI overbought exit (77.6 > 72)",
+      "pnl_quote": -0.47519255576858654,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1132.0392922710291,
+      "price": 0.150796,
+      "timestamp": "2026-12-01T03:19:19.202870+00:00",
+      "reason": "RSI overbought exit (75.6 > 72)",
+      "pnl_quote": -0.48904097426105864,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1.8577974833593403,
+      "price": 73.54,
+      "timestamp": "2026-12-01T03:19:20.399024+00:00",
+      "reason": "RSI overbought exit (72.7 > 72)",
+      "pnl_quote": -0.3344035470046549,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 317.11471839621237,
+      "price": 0.674,
+      "timestamp": "2026-12-01T03:19:29.990543+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=77.6",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1133.5286063882218,
+      "price": 0.150846,
+      "timestamp": "2026-12-01T03:19:30.350480+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=76.3",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.08084121112197944,
+      "price": 1692.09,
+      "timestamp": "2026-12-01T03:19:30.706852+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=75.1",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
     }
   ],
-  "last_price": 73.72,
-  "last_updated": "2026-12-01T03:04:18.618086+00:00"
+  "last_price": 1692.09,
+  "last_updated": "2026-12-01T03:19:30.884181+00:00"
 }
