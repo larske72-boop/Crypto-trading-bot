@@ -1,35 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 540.1266713626869,
-  "positions": [
-    {
-      "side": "long",
-      "amount": 0.00356001236802759,
-      "entry_price": 59265.8,
-      "stop_loss": 58869.068826966795,
-      "take_profit": 59860.89675954981,
-      "opened_at": "2026-12-02T22:08:33.779190+00:00",
-      "symbol": "BTC/USD"
-    },
-    {
-      "side": "long",
-      "amount": 1159.946292827816,
-      "entry_price": 0.145515,
-      "stop_loss": 0.1441398866850583,
-      "take_profit": 0.14757766997241253,
-      "opened_at": "2026-12-02T22:08:34.101547+00:00",
-      "symbol": "ADA/USD"
-    },
-    {
-      "side": "long",
-      "amount": 0.08134486824659891,
-      "entry_price": 1659.99,
-      "stop_loss": 1647.2186774158802,
-      "take_profit": 1679.1469838761795,
-      "opened_at": "2026-12-02T22:08:34.388445+00:00",
-      "symbol": "ETH/USD"
-    }
-  ],
+  "balance_quote": 1050.8885979776426,
+  "positions": [],
   "trade_log": [
     {
       "side": "buy",
@@ -104403,8 +104375,35 @@
       "reason": "RSI-herstel: laag=28.9 nu=37.6 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "ETH/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.00356001236802759,
+      "price": 58869.068826966795,
+      "timestamp": "2026-12-02T23:22:58.595881+00:00",
+      "reason": "Stop-loss geraakt (low=5.872e+04 <= 5.887e+04)",
+      "pnl_quote": -1.4123678827803303,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1159.946292827816,
+      "price": 0.1441398866850583,
+      "timestamp": "2026-12-02T23:22:59.874142+00:00",
+      "reason": "Stop-loss geraakt (low=0.1428 <= 0.1441)",
+      "pnl_quote": -1.595057591884796,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.08134486824659891,
+      "price": 1647.2186774158802,
+      "timestamp": "2026-12-02T23:23:01.082983+00:00",
+      "reason": "Stop-loss geraakt (low=1635 <= 1647)",
+      "pnl_quote": -1.0388815529400404,
+      "symbol": "ETH/USD"
     }
   ],
-  "last_price": 1653.21,
-  "last_updated": "2026-12-02T23:08:04.745149+00:00"
+  "last_price": 58841.5,
+  "last_updated": "2026-12-02T23:23:11.794087+00:00"
 }
