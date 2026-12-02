@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 614.3181779411279,
+  "balance_quote": 599.8216861125075,
   "positions": [
-    {
-      "side": "long",
-      "amount": 143.31851718175372,
-      "entry_price": 0.94674,
-      "stop_loss": 0.9388753276672179,
-      "take_profit": 0.9585370084991732,
-      "opened_at": "2026-12-01T22:57:56.879657+00:00",
-      "symbol": "XRP/USD"
-    },
     {
       "side": "long",
       "amount": 3.5743024055854113,
@@ -28,6 +19,15 @@
       "take_profit": 0.15058704696925984,
       "opened_at": "2026-12-02T04:43:37.244115+00:00",
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "long",
+      "amount": 0.08997631211148792,
+      "entry_price": 1666.61,
+      "stop_loss": 1654.700682303551,
+      "take_profit": 1684.4739765446732,
+      "opened_at": "2026-12-02T06:13:19.324749+00:00",
+      "symbol": "ETH/USD"
     }
   ],
   "trade_log": [
@@ -103989,8 +103989,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=64.7",
       "pnl_quote": null,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 143.31851718175372,
+      "price": 0.94516,
+      "timestamp": "2026-12-02T06:13:09.701513+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.2264432571471673,
+      "symbol": "XRP/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.08997631211148792,
+      "price": 1666.61,
+      "timestamp": "2026-12-02T06:13:19.324760+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=47.5",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
     }
   ],
-  "last_price": 0.148038,
-  "last_updated": "2026-12-02T05:58:14.838492+00:00"
+  "last_price": 1666.61,
+  "last_updated": "2026-12-02T06:13:19.470261+00:00"
 }
