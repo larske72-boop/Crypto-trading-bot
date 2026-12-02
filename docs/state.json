@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 752.4340375385887,
+  "balance_quote": 601.947230030871,
   "positions": [
     {
       "side": "long",
@@ -19,6 +19,15 @@
       "take_profit": 0.9585370084991732,
       "opened_at": "2026-12-01T22:57:56.879657+00:00",
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "long",
+      "amount": 226.5685147662116,
+      "entry_price": 0.6642,
+      "stop_loss": 0.659824209922405,
+      "take_profit": 0.6707636851163926,
+      "opened_at": "2026-12-02T02:28:19.879406+00:00",
+      "symbol": "DOT/USD"
     }
   ],
   "trade_log": [
@@ -103935,8 +103944,17 @@
       "reason": "Stop-loss geraakt (low=0.1466 <= 0.1466)",
       "pnl_quote": -2.315849532796449,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 226.5685147662116,
+      "price": 0.6642,
+      "timestamp": "2026-12-02T02:28:19.879421+00:00",
+      "reason": "RSI-herstel: laag=27.1 nu=33.1 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 59625.8,
-  "last_updated": "2026-12-02T02:13:11.932558+00:00"
+  "last_price": 0.6642,
+  "last_updated": "2026-12-02T02:28:20.031103+00:00"
 }
