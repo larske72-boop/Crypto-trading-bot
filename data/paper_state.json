@@ -1,25 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 523.4518766545918,
+  "balance_quote": 580.0677395262086,
   "positions": [
-    {
-      "side": "long",
-      "amount": 0.13539490750774724,
-      "entry_price": 1510.2,
-      "stop_loss": 1470.0671305111612,
-      "take_profit": 1570.3993042332581,
-      "opened_at": "2026-12-03T12:26:13.249818+00:00",
-      "symbol": "ETH/USD"
-    },
-    {
-      "side": "long",
-      "amount": 27.631539097054045,
-      "entry_price": 5.92,
-      "stop_loss": 5.758320350038676,
-      "take_profit": 6.162519474941987,
-      "opened_at": "2026-12-03T12:26:13.586562+00:00",
-      "symbol": "AVAX/USD"
-    },
     {
       "side": "long",
       "amount": 3.3485918414444207,
@@ -28,6 +10,24 @@
       "take_profit": 40.51962333947351,
       "opened_at": "2026-12-03T12:26:13.894439+00:00",
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 0.1151044986169644,
+      "entry_price": 1574.84,
+      "stop_loss": 1533.2067171127264,
+      "take_profit": 1637.28992433091,
+      "opened_at": "2026-12-03T14:12:44.570605+00:00",
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "long",
+      "amount": 2.1725383502854254,
+      "entry_price": 66.75,
+      "stop_loss": 64.85655293088145,
+      "take_profit": 69.59017060367783,
+      "opened_at": "2026-12-03T14:12:44.858951+00:00",
+      "symbol": "SOL/USD"
     }
   ],
   "trade_log": [
@@ -104745,8 +104745,44 @@
       "reason": "RSI-herstel: laag=18.5 nu=38.7 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.13539490750774724,
+      "price": 1570.3993042332581,
+      "timestamp": "2026-12-03T14:12:33.764137+00:00",
+      "reason": "Take-profit geraakt (high=1581 >= 1570)",
+      "pnl_quote": 8.150679228692724,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 27.631539097054045,
+      "price": 6.162519474941987,
+      "timestamp": "2026-12-03T14:12:34.974960+00:00",
+      "reason": "Take-profit geraakt (high=6.206 >= 6.163)",
+      "pnl_quote": 6.701186353656539,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.1151044986169644,
+      "price": 1574.84,
+      "timestamp": "2026-12-03T14:12:44.570615+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=69.5",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 2.1725383502854254,
+      "price": 66.75,
+      "timestamp": "2026-12-03T14:12:44.858969+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=68.4",
+      "pnl_quote": null,
+      "symbol": "SOL/USD"
     }
   ],
-  "last_price": 39.39,
-  "last_updated": "2026-12-03T13:57:31.784983+00:00"
+  "last_price": 66.75,
+  "last_updated": "2026-12-03T14:12:45.000119+00:00"
 }
