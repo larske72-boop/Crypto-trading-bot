@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 538.054962164553,
+  "balance_quote": 600.5264263461812,
   "positions": [
-    {
-      "side": "long",
-      "amount": 0.12748242205614704,
-      "entry_price": 1648.68,
-      "stop_loss": 1635.996676639143,
-      "take_profit": 1667.7049850412855,
-      "opened_at": "2026-12-03T00:08:30.747113+00:00",
-      "symbol": "ETH/USD"
-    },
     {
       "side": "long",
       "amount": 0.002848086123702681,
@@ -28,6 +19,15 @@
       "take_profit": 71.6960114963745,
       "opened_at": "2026-12-03T00:23:26.270517+00:00",
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "long",
+      "amount": 1038.8508382165787,
+      "entry_price": 0.144517,
+      "stop_loss": 0.14319951962432512,
+      "take_profit": 0.14649322056351236,
+      "opened_at": "2026-12-03T02:08:28.436265+00:00",
+      "symbol": "ADA/USD"
     }
   ],
   "trade_log": [
@@ -104457,8 +104457,26 @@
       "reason": "RSI-herstel: laag=14.8 nu=32.9 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.12748242205614704,
+      "price": 1667.7049850412855,
+      "timestamp": "2026-12-03T02:08:18.948858+00:00",
+      "reason": "Take-profit geraakt (high=1669 >= 1668)",
+      "pnl_quote": 2.425351172645037,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1038.8508382165787,
+      "price": 0.144517,
+      "timestamp": "2026-12-03T02:08:28.436274+00:00",
+      "reason": "RSI-herstel: laag=25.0 nu=52.3 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
     }
   ],
-  "last_price": 71.26,
-  "last_updated": "2026-12-03T01:53:36.715678+00:00"
+  "last_price": 0.144517,
+  "last_updated": "2026-12-03T02:08:28.544641+00:00"
 }
