@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 733.6954597532759,
+  "balance_quote": 586.9563678026208,
   "positions": [
     {
       "side": "long",
@@ -19,6 +19,15 @@
       "take_profit": 6.255723089201552,
       "opened_at": "2026-12-03T10:10:14.664870+00:00",
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "long",
+      "amount": 3.7149137202697515,
+      "entry_price": 39.5,
+      "stop_loss": 38.807668033534554,
+      "take_profit": 40.53849794969817,
+      "opened_at": "2026-12-03T11:55:40.599734+00:00",
+      "symbol": "LTC/USD"
     }
   ],
   "trade_log": [
@@ -104673,8 +104682,17 @@
       "reason": "Stop-loss geraakt (low=0.868 <= 0.8725)",
       "pnl_quote": -4.186887836974421,
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 3.7149137202697515,
+      "price": 39.5,
+      "timestamp": "2026-12-03T11:55:40.599748+00:00",
+      "reason": "RSI-herstel: laag=23.9 nu=37.0 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
     }
   ],
-  "last_price": 52658.9,
-  "last_updated": "2026-12-03T11:40:23.640390+00:00"
+  "last_price": 39.5,
+  "last_updated": "2026-12-03T11:55:40.757419+00:00"
 }
