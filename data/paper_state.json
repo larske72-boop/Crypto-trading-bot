@@ -1,7 +1,17 @@
 {
   "mode": "paper",
-  "balance_quote": 1051.1049231960135,
-  "positions": [],
+  "balance_quote": 840.8839385568108,
+  "positions": [
+    {
+      "side": "long",
+      "amount": 2.9789001649313125,
+      "entry_price": 70.57,
+      "stop_loss": 69.98094897433998,
+      "take_profit": 71.45357653849001,
+      "opened_at": "2026-12-03T05:08:53.523902+00:00",
+      "symbol": "SOL/USD"
+    }
+  ],
   "trade_log": [
     {
       "side": "buy",
@@ -104510,8 +104520,17 @@
       "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
       "pnl_quote": -0.9310191118661635,
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 2.9789001649313125,
+      "price": 70.57,
+      "timestamp": "2026-12-03T05:08:53.523918+00:00",
+      "reason": "RSI-herstel: laag=29.9 nu=32.6 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "SOL/USD"
     }
   ],
-  "last_price": 58666.3,
-  "last_updated": "2026-12-03T04:53:37.639502+00:00"
+  "last_price": 70.57,
+  "last_updated": "2026-12-03T05:08:53.703604+00:00"
 }
