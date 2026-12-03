@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 610.6568060754664,
+  "balance_quote": 576.8440672327486,
   "positions": [
-    {
-      "side": "long",
-      "amount": 3.3485918414444207,
-      "entry_price": 39.08,
-      "stop_loss": 38.12025110701765,
-      "take_profit": 40.51962333947351,
-      "opened_at": "2026-12-03T12:26:13.894439+00:00",
-      "symbol": "LTC/USD"
-    },
     {
       "side": "long",
       "amount": 2.1725383502854254,
@@ -22,12 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 236.13952284434123,
-      "entry_price": 0.6465,
-      "stop_loss": 0.6243243341998699,
-      "take_profit": 0.679763498700195,
-      "opened_at": "2026-12-03T15:27:34.473597+00:00",
+      "amount": 274.66672407471265,
+      "entry_price": 0.6563,
+      "stop_loss": 0.6339419007793186,
+      "take_profit": 0.6898371488310222,
+      "opened_at": "2026-12-03T15:42:38.617685+00:00",
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "long",
+      "amount": 0.09029385009873156,
+      "entry_price": 1597.13,
+      "stop_loss": 1555.95009561156,
+      "take_profit": 1658.8998565826603,
+      "opened_at": "2026-12-03T15:42:38.927164+00:00",
+      "symbol": "ETH/USD"
     }
   ],
   "trade_log": [
@@ -104799,8 +104799,44 @@
       "reason": "Trend omhoog: EMA5>13, RSI=73.7",
       "pnl_quote": null,
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 3.3485918414444207,
+      "price": 40.51962333947351,
+      "timestamp": "2026-12-03T15:42:27.835683+00:00",
+      "reason": "Take-profit geraakt (high=40.53 >= 40.52)",
+      "pnl_quote": 4.8207109693139785,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 236.13952284434123,
+      "price": 0.6563,
+      "timestamp": "2026-12-03T15:42:30.136892+00:00",
+      "reason": "RSI overbought exit (77.2 > 72)",
+      "pnl_quote": 2.3141673238745284,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 274.66672407471265,
+      "price": 0.6563,
+      "timestamp": "2026-12-03T15:42:38.617698+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=77.2",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.09029385009873156,
+      "price": 1597.13,
+      "timestamp": "2026-12-03T15:42:38.927183+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=76.3",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
     }
   ],
-  "last_price": 0.6465,
-  "last_updated": "2026-12-03T15:27:34.579207+00:00"
+  "last_price": 1597.13,
+  "last_updated": "2026-12-03T15:42:39.064398+00:00"
 }
