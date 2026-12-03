@@ -1,35 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 586.9563678026208,
-  "positions": [
-    {
-      "side": "long",
-      "amount": 1204.7448188370015,
-      "entry_price": 0.137636,
-      "stop_loss": 0.1342473553678215,
-      "take_profit": 0.14271896694826777,
-      "opened_at": "2026-12-03T10:10:14.420076+00:00",
-      "symbol": "ADA/USD"
-    },
-    {
-      "side": "long",
-      "amount": 21.95878270292329,
-      "entry_price": 6.041,
-      "stop_loss": 5.897851273865633,
-      "take_profit": 6.255723089201552,
-      "opened_at": "2026-12-03T10:10:14.664870+00:00",
-      "symbol": "AVAX/USD"
-    },
-    {
-      "side": "long",
-      "amount": 3.7149137202697515,
-      "entry_price": 39.5,
-      "stop_loss": 38.807668033534554,
-      "take_profit": 40.53849794969817,
-      "opened_at": "2026-12-03T11:55:40.599734+00:00",
-      "symbol": "LTC/USD"
-    }
-  ],
+  "balance_quote": 1022.3669465909995,
+  "positions": [],
   "trade_log": [
     {
       "side": "buy",
@@ -104691,8 +104663,35 @@
       "reason": "RSI-herstel: laag=23.9 nu=37.0 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1204.7448188370015,
+      "price": 0.1342473553678215,
+      "timestamp": "2026-12-03T12:10:47.689249+00:00",
+      "reason": "Stop-loss geraakt (low=0.1322 <= 0.1342)",
+      "pnl_quote": -4.0824520634968735,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 21.95878270292329,
+      "price": 5.897851273865633,
+      "timestamp": "2026-12-03T12:10:48.777515+00:00",
+      "reason": "Stop-loss geraakt (low=5.78 <= 5.898)",
+      "pnl_quote": -3.1433717713848637,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 3.7149137202697515,
+      "price": 38.807668033534554,
+      "timestamp": "2026-12-03T12:10:50.206441+00:00",
+      "reason": "Stop-loss geraakt (low=38.39 <= 38.81)",
+      "pnl_quote": -2.571953521203824,
+      "symbol": "LTC/USD"
     }
   ],
-  "last_price": 39.5,
-  "last_updated": "2026-12-03T11:55:40.757419+00:00"
+  "last_price": 51374.4,
+  "last_updated": "2026-12-03T12:11:00.914071+00:00"
 }
