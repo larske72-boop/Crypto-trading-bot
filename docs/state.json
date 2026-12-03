@@ -1,25 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 538.9960952774937,
+  "balance_quote": 581.1470231668234,
   "positions": [
-    {
-      "side": "long",
-      "amount": 320.6434088211406,
-      "entry_price": 0.6572,
-      "stop_loss": 0.6381010110954158,
-      "take_profit": 0.6858484833568762,
-      "opened_at": "2026-12-03T16:43:06.088535+00:00",
-      "symbol": "DOT/USD"
-    },
-    {
-      "side": "long",
-      "amount": 2.4485327323428168,
-      "entry_price": 68.85,
-      "stop_loss": 67.15991290566653,
-      "take_profit": 71.38513064150018,
-      "opened_at": "2026-12-03T16:43:06.293560+00:00",
-      "symbol": "SOL/USD"
-    },
     {
       "side": "long",
       "amount": 0.08349641772638595,
@@ -28,6 +10,24 @@
       "take_profit": 1663.8876390309715,
       "opened_at": "2026-12-03T16:58:13.050213+00:00",
       "symbol": "ETH/USD"
+    },
+    {
+      "side": "long",
+      "amount": 2.719910809340008,
+      "entry_price": 66.77,
+      "stop_loss": 65.24021936493581,
+      "take_profit": 69.06467095259627,
+      "opened_at": "2026-12-03T18:13:47.909775+00:00",
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "long",
+      "amount": 229.01443220634596,
+      "entry_price": 0.6344,
+      "stop_loss": 0.6164054666206191,
+      "take_profit": 0.6613918000690712,
+      "opened_at": "2026-12-03T18:13:48.217220+00:00",
+      "symbol": "DOT/USD"
     }
   ],
   "trade_log": [
@@ -105051,8 +105051,44 @@
       "reason": "Trend omhoog: EMA5>13, RSI=76.4",
       "pnl_quote": null,
       "symbol": "ETH/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 320.6434088211406,
+      "price": 0.6381010110954158,
+      "timestamp": "2026-12-03T18:13:37.126900+00:00",
+      "reason": "Stop-loss geraakt (low=0.6334 <= 0.6381)",
+      "pnl_quote": -6.123964907403035,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 2.4485327323428168,
+      "price": 67.15991290566653,
+      "timestamp": "2026-12-03T18:13:38.231494+00:00",
+      "reason": "Stop-loss geraakt (low=66.77 <= 67.16)",
+      "pnl_quote": -4.138233570985648,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 2.719910809340008,
+      "price": 66.77,
+      "timestamp": "2026-12-03T18:13:47.909788+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=44.7",
+      "pnl_quote": null,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 229.01443220634596,
+      "price": 0.6344,
+      "timestamp": "2026-12-03T18:13:48.217250+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=45.9",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 1598.52,
-  "last_updated": "2026-12-03T17:58:40.767179+00:00"
+  "last_price": 0.6344,
+  "last_updated": "2026-12-03T18:13:48.385894+00:00"
 }
