@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 733.5450548014635,
+  "balance_quote": 896.6675875997172,
   "positions": [
-    {
-      "side": "long",
-      "amount": 2.4657959554910733,
-      "entry_price": 67.14,
-      "stop_loss": 66.15410834582505,
-      "take_profit": 68.61883748126242,
-      "opened_at": "2026-12-04T05:28:26.948260+00:00",
-      "symbol": "SOL/USD"
-    },
     {
       "side": "long",
       "amount": 0.08562896152267563,
@@ -105411,8 +105402,17 @@
       "reason": "Stop-loss geraakt (low=0.595 <= 0.606)",
       "pnl_quote": -3.344238151581635,
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 2.4657959554910733,
+      "price": 66.15410834582505,
+      "timestamp": "2026-12-04T08:28:45.659840+00:00",
+      "reason": "Stop-loss geraakt (low=66.07 <= 66.15)",
+      "pnl_quote": -2.431007653416998,
+      "symbol": "SOL/USD"
     }
   ],
-  "last_price": 50520.7,
-  "last_updated": "2026-12-04T08:13:36.660748+00:00"
+  "last_price": 50101.8,
+  "last_updated": "2026-12-04T08:28:56.427781+00:00"
 }
