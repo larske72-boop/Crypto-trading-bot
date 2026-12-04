@@ -1,15 +1,24 @@
 {
   "mode": "paper",
-  "balance_quote": 877.4827924635714,
+  "balance_quote": 654.5551969274259,
   "positions": [
     {
       "side": "long",
-      "amount": 1065.007970381286,
-      "entry_price": 0.138728,
-      "stop_loss": 0.13639306631998896,
-      "take_profit": 0.1422304005200165,
-      "opened_at": "2026-12-04T14:36:26.823776+00:00",
-      "symbol": "ADA/USD"
+      "amount": 5.2964396437032795,
+      "entry_price": 38.62,
+      "stop_loss": 37.95162060127029,
+      "take_profit": 39.62256909809455,
+      "opened_at": "2026-12-04T15:37:13.768336+00:00",
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 27.273133205309417,
+      "entry_price": 6.0,
+      "stop_loss": 5.898020976634428,
+      "take_profit": 6.152968535048358,
+      "opened_at": "2026-12-04T15:37:14.083254+00:00",
+      "symbol": "AVAX/USD"
     }
   ],
   "trade_log": [
@@ -105501,8 +105510,35 @@
       "reason": "Stop-loss geraakt (low=5.08e+04 <= 5.091e+04)",
       "pnl_quote": -2.9689463092498443,
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1065.007970381286,
+      "price": 0.13639306631998896,
+      "timestamp": "2026-12-04T15:37:04.190144+00:00",
+      "reason": "Stop-loss geraakt (low=0.136 <= 0.1364)",
+      "pnl_quote": -2.4867229795234493,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 5.2964396437032795,
+      "price": 38.62,
+      "timestamp": "2026-12-04T15:37:13.768345+00:00",
+      "reason": "RSI-herstel: laag=27.2 nu=34.1 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 27.273133205309417,
+      "price": 6.0,
+      "timestamp": "2026-12-04T15:37:14.083270+00:00",
+      "reason": "RSI-herstel: laag=30.4 nu=36.5 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "AVAX/USD"
     }
   ],
-  "last_price": 51085.2,
-  "last_updated": "2026-12-04T15:22:05.945976+00:00"
+  "last_price": 6.0,
+  "last_updated": "2026-12-04T15:37:14.318979+00:00"
 }
