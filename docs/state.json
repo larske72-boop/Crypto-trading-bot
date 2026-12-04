@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 529.7713294453462,
+  "balance_quote": 529.9473673884568,
   "positions": [
     {
       "side": "long",
@@ -22,12 +22,12 @@
     },
     {
       "side": "long",
-      "amount": 952.5862722432233,
-      "entry_price": 0.139035,
-      "stop_loss": 0.1372133043368544,
-      "take_profit": 0.14176754349471837,
-      "opened_at": "2026-12-04T05:28:27.153439+00:00",
-      "symbol": "ADA/USD"
+      "amount": 0.08562896152267563,
+      "entry_price": 1547.22,
+      "stop_loss": 1520.5555550778215,
+      "take_profit": 1587.2166673832678,
+      "opened_at": "2026-12-04T07:43:24.211363+00:00",
+      "symbol": "ETH/USD"
     }
   ],
   "trade_log": [
@@ -105393,8 +105393,26 @@
       "reason": "RSI-herstel: laag=30.5 nu=38.0 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 952.5862722432233,
+      "price": 0.139266,
+      "timestamp": "2026-12-04T07:43:17.027497+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": 0.2200474288881935,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.08562896152267563,
+      "price": 1547.22,
+      "timestamp": "2026-12-04T07:43:24.211375+00:00",
+      "reason": "RSI-herstel: laag=30.7 nu=36.2 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
     }
   ],
-  "last_price": 0.140047,
-  "last_updated": "2026-12-04T07:28:10.986106+00:00"
+  "last_price": 1547.22,
+  "last_updated": "2026-12-04T07:43:24.393905+00:00"
 }
