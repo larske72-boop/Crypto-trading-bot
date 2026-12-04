@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 590.9857028602202,
+  "balance_quote": 738.4959445721552,
   "positions": [
     {
       "side": "long",
@@ -10,15 +10,6 @@
       "take_profit": 53632.16260947334,
       "opened_at": "2026-12-04T12:35:51.374395+00:00",
       "symbol": "BTC/USD"
-    },
-    {
-      "side": "long",
-      "amount": 0.09458270552641082,
-      "entry_price": 1576.3,
-      "stop_loss": 1552.1962842173139,
-      "take_profit": 1612.4555736740292,
-      "opened_at": "2026-12-04T13:06:06.341897+00:00",
-      "symbol": "ETH/USD"
     },
     {
       "side": "long",
@@ -105501,8 +105492,17 @@
       "reason": "Trend omhoog: EMA5>13, RSI=46.5",
       "pnl_quote": null,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.09458270552641082,
+      "price": 1559.59,
+      "timestamp": "2026-12-04T14:51:31.348105+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -1.580477009346339,
+      "symbol": "ETH/USD"
     }
   ],
-  "last_price": 0.138728,
-  "last_updated": "2026-12-04T14:36:26.945460+00:00"
+  "last_price": 51250.0,
+  "last_updated": "2026-12-04T14:51:40.952316+00:00"
 }
