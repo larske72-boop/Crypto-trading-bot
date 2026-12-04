@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 600.653250593263,
+  "balance_quote": 749.1584929438166,
   "positions": [
-    {
-      "side": "long",
-      "amount": 1059.117663822627,
-      "entry_price": 0.140626,
-      "stop_loss": 0.13787783370219459,
-      "take_profit": 0.1447482494467081,
-      "opened_at": "2026-12-03T23:33:46.657053+00:00",
-      "symbol": "ADA/USD"
-    },
     {
       "side": "long",
       "amount": 166.4684555434739,
@@ -105321,8 +105312,17 @@
       "reason": "Trend omhoog: EMA5>13, RSI=50.9",
       "pnl_quote": null,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1059.117663822627,
+      "price": 0.140216,
+      "timestamp": "2026-12-04T02:41:51.711484+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.43423824216725393,
+      "symbol": "ADA/USD"
     }
   ],
-  "last_price": 40.02,
-  "last_updated": "2026-12-04T02:27:05.022775+00:00"
+  "last_price": 51837.7,
+  "last_updated": "2026-12-04T02:42:02.388944+00:00"
 }
