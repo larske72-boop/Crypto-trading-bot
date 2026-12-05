@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 548.1392875069163,
+  "balance_quote": 675.7505629619977,
   "positions": [
     {
       "side": "long",
@@ -10,15 +10,6 @@
       "take_profit": 0.7994746327531017,
       "opened_at": "2026-12-04T23:47:14.841346+00:00",
       "symbol": "XRP/USD"
-    },
-    {
-      "side": "long",
-      "amount": 23.423508710550927,
-      "entry_price": 5.452,
-      "stop_loss": 5.171646908712081,
-      "take_profit": 5.872529636931879,
-      "opened_at": "2026-12-04T23:47:15.600717+00:00",
-      "symbol": "AVAX/USD"
     },
     {
       "side": "long",
@@ -105717,8 +105708,17 @@
       "reason": "RSI-herstel: laag=20.3 nu=33.5 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 23.423508710550927,
+      "price": 5.448,
+      "timestamp": "2026-12-05T09:44:30.243848+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.09369403484220129,
+      "symbol": "AVAX/USD"
     }
   ],
-  "last_price": 0.121502,
-  "last_updated": "2026-12-05T09:29:28.286021+00:00"
+  "last_price": 44506.1,
+  "last_updated": "2026-12-05T09:44:39.795358+00:00"
 }
