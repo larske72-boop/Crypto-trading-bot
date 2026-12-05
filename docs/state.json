@@ -1,7 +1,17 @@
 {
   "mode": "paper",
-  "balance_quote": 980.7703944476157,
-  "positions": [],
+  "balance_quote": 784.6163155580925,
+  "positions": [
+    {
+      "side": "long",
+      "amount": 3.5419660326746683,
+      "entry_price": 55.38,
+      "stop_loss": 53.69379707193114,
+      "take_profit": 57.90930439210331,
+      "opened_at": "2026-12-05T12:45:03.438440+00:00",
+      "symbol": "SOL/USD"
+    }
+  ],
   "trade_log": [
     {
       "side": "buy",
@@ -105770,8 +105780,17 @@
       "reason": "Stop-loss geraakt (low=4.193e+04 <= 4.23e+04)",
       "pnl_quote": -6.34932753148712,
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 3.5419660326746683,
+      "price": 55.38,
+      "timestamp": "2026-12-05T12:45:03.438453+00:00",
+      "reason": "RSI-herstel: laag=25.6 nu=33.0 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "SOL/USD"
     }
   ],
-  "last_price": 42058.4,
-  "last_updated": "2026-12-05T12:30:10.511774+00:00"
+  "last_price": 55.38,
+  "last_updated": "2026-12-05T12:45:03.545570+00:00"
 }
