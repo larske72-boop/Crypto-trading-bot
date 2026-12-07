@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 510.7337829078556,
+  "balance_quote": 571.378264999528,
   "positions": [
-    {
-      "side": "long",
-      "amount": 3.2708581865887125,
-      "entry_price": 60.94,
-      "stop_loss": 60.091506992281616,
-      "take_profit": 62.21273951157757,
-      "opened_at": "2026-12-06T23:10:38.120378+00:00",
-      "symbol": "SOL/USD"
-    },
     {
       "side": "long",
       "amount": 4.554334245908124,
@@ -28,6 +19,15 @@
       "take_profit": 1504.377335452273,
       "opened_at": "2026-12-07T02:58:25.607654+00:00",
       "symbol": "ETH/USD"
+    },
+    {
+      "side": "long",
+      "amount": 0.003045557522394964,
+      "entry_price": 46902.6,
+      "stop_loss": 46086.08362751951,
+      "take_profit": 48127.37455872073,
+      "opened_at": "2026-12-07T03:13:33.647023+00:00",
+      "symbol": "BTC/USD"
     }
   ],
   "trade_log": [
@@ -106995,8 +106995,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=76.9",
       "pnl_quote": null,
       "symbol": "ETH/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 3.2708581865887125,
+      "price": 62.21273951157757,
+      "timestamp": "2026-12-07T03:13:24.048937+00:00",
+      "reason": "Take-profit geraakt (high=62.38 >= 62.21)",
+      "pnl_quote": 4.1629504508383945,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.003045557522394964,
+      "price": 46902.6,
+      "timestamp": "2026-12-07T03:13:33.647033+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=59.2",
+      "pnl_quote": null,
+      "symbol": "BTC/USD"
     }
   ],
-  "last_price": 1469.28,
-  "last_updated": "2026-12-07T02:58:25.763469+00:00"
+  "last_price": 46902.6,
+  "last_updated": "2026-12-07T03:13:33.772531+00:00"
 }
