@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 518.8257043185818,
+  "balance_quote": 679.2025970301536,
   "positions": [
     {
       "side": "long",
@@ -10,15 +10,6 @@
       "take_profit": 0.8305704559148109,
       "opened_at": "2026-12-07T10:16:37.514485+00:00",
       "symbol": "XRP/USD"
-    },
-    {
-      "side": "long",
-      "amount": 2.5825586588014784,
-      "entry_price": 62.78,
-      "stop_loss": 62.08956980312884,
-      "take_profit": 63.81564529530675,
-      "opened_at": "2026-12-07T10:16:37.821557+00:00",
-      "symbol": "SOL/USD"
     },
     {
       "side": "long",
@@ -107625,8 +107616,17 @@
       "reason": "Trend omhoog: EMA5>13, RSI=68.4",
       "pnl_quote": null,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 2.5825586588014784,
+      "price": 62.1,
+      "timestamp": "2026-12-07T10:46:45.149799+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -1.7561398879850287,
+      "symbol": "SOL/USD"
     }
   ],
-  "last_price": 0.131398,
-  "last_updated": "2026-12-07T10:31:39.913752+00:00"
+  "last_price": 47570.8,
+  "last_updated": "2026-12-07T10:46:54.736080+00:00"
 }
