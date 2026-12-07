@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 553.573323247073,
+  "balance_quote": 579.210372717466,
   "positions": [
     {
       "side": "long",
@@ -13,21 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 329.6963284061565,
-      "entry_price": 0.5247,
-      "stop_loss": 0.5169594804822732,
-      "take_profit": 0.5363107792765902,
-      "opened_at": "2026-12-07T15:39:23.732004+00:00",
-      "symbol": "DOT/USD"
-    },
-    {
-      "side": "long",
       "amount": 0.0028906498596749167,
       "entry_price": 47876.2,
       "stop_loss": 46881.36486888588,
       "take_profit": 49368.45269667117,
       "opened_at": "2026-12-07T15:39:24.082375+00:00",
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 280.08238525989657,
+      "entry_price": 0.517,
+      "stop_loss": 0.5099503711446554,
+      "take_profit": 0.527574443283017,
+      "opened_at": "2026-12-07T16:39:26.767814+00:00",
+      "symbol": "DOT/USD"
     }
   ],
   "trade_log": [
@@ -107841,8 +107841,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=66.4",
       "pnl_quote": null,
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 329.6963284061565,
+      "price": 0.5169594804822732,
+      "timestamp": "2026-12-07T16:39:18.385858+00:00",
+      "reason": "Stop-loss geraakt (low=0.5163 <= 0.517)",
+      "pnl_quote": -2.552020864950748,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 280.08238525989657,
+      "price": 0.517,
+      "timestamp": "2026-12-07T16:39:26.767822+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=48.5",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 47747.1,
-  "last_updated": "2026-12-07T16:24:11.530468+00:00"
+  "last_price": 0.517,
+  "last_updated": "2026-12-07T16:39:26.891608+00:00"
 }
