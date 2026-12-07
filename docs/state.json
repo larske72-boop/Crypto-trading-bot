@@ -1,35 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 515.875652371674,
-  "positions": [
-    {
-      "side": "long",
-      "amount": 250.7702116873058,
-      "entry_price": 0.80358,
-      "stop_loss": 0.7922470900705235,
-      "take_profit": 0.8205793648942147,
-      "opened_at": "2026-12-07T11:32:21.341987+00:00",
-      "symbol": "XRP/USD"
-    },
-    {
-      "side": "long",
-      "amount": 1228.4906411496731,
-      "entry_price": 0.131227,
-      "stop_loss": 0.1300115400531079,
-      "take_profit": 0.13305018992033818,
-      "opened_at": "2026-12-07T11:32:21.634778+00:00",
-      "symbol": "ADA/USD"
-    },
-    {
-      "side": "long",
-      "amount": 3.662848994402684,
-      "entry_price": 35.21,
-      "stop_loss": 34.76811591139597,
-      "take_profit": 35.872826132906056,
-      "opened_at": "2026-12-07T11:32:21.919485+00:00",
-      "symbol": "LTC/USD"
-    }
-  ],
+  "balance_quote": 1004.00202164162,
+  "positions": [],
   "trade_log": [
     {
       "side": "buy",
@@ -107697,8 +107669,35 @@
       "reason": "Trend omhoog: EMA5>13, RSI=55.6",
       "pnl_quote": null,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 250.7702116873058,
+      "price": 0.7973,
+      "timestamp": "2026-12-07T11:47:06.759425+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -1.5748369293962696,
+      "symbol": "XRP/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1228.4906411496731,
+      "price": 0.130231,
+      "timestamp": "2026-12-07T11:47:08.056154+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -1.22357667858509,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 3.662848994402684,
+      "price": 35.0,
+      "timestamp": "2026-12-07T11:47:09.253167+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.7691982888245832,
+      "symbol": "LTC/USD"
     }
   ],
-  "last_price": 35.21,
-  "last_updated": "2026-12-07T11:32:22.061867+00:00"
+  "last_price": 47367.6,
+  "last_updated": "2026-12-07T11:47:19.958024+00:00"
 }
