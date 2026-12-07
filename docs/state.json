@@ -1,17 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 803.201617313296,
-  "positions": [
-    {
-      "side": "long",
-      "amount": 5.715923835135896,
-      "entry_price": 35.13,
-      "stop_loss": 34.65281388750406,
-      "take_profit": 35.84577916874392,
-      "opened_at": "2026-12-07T12:02:26.835096+00:00",
-      "symbol": "LTC/USD"
-    }
-  ],
+  "balance_quote": 1003.201792304701,
+  "positions": [],
   "trade_log": [
     {
       "side": "buy",
@@ -107715,8 +107705,17 @@
       "reason": "Trend omhoog: EMA5>13, RSI=50.7",
       "pnl_quote": null,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 5.715923835135896,
+      "price": 34.99,
+      "timestamp": "2026-12-07T12:22:25.716029+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.800229336919017,
+      "symbol": "LTC/USD"
     }
   ],
-  "last_price": 47324.8,
-  "last_updated": "2026-12-07T12:07:34.514812+00:00"
+  "last_price": 47333.5,
+  "last_updated": "2026-12-07T12:22:36.505467+00:00"
 }
