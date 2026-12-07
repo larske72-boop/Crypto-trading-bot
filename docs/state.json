@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 870.0918484781612,
+  "balance_quote": 696.0734787825289,
   "positions": [
     {
       "side": "long",
@@ -10,6 +10,15 @@
       "take_profit": 35.271220522931344,
       "opened_at": "2026-12-07T13:38:03.214837+00:00",
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 339.61430463628466,
+      "entry_price": 0.5124,
+      "stop_loss": 0.5061571199889109,
+      "take_profit": 0.5217643200166335,
+      "opened_at": "2026-12-07T14:53:40.372999+00:00",
+      "symbol": "DOT/USD"
     }
   ],
   "trade_log": [
@@ -107769,8 +107778,17 @@
       "reason": "Stop-loss geraakt (low=0.771 <= 0.7768)",
       "pnl_quote": -2.3030601118096286,
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 339.61430463628466,
+      "price": 0.5124,
+      "timestamp": "2026-12-07T14:53:40.373011+00:00",
+      "reason": "RSI-herstel: laag=31.1 nu=33.9 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 46315.0,
-  "last_updated": "2026-12-07T14:38:36.563380+00:00"
+  "last_price": 0.5124,
+  "last_updated": "2026-12-07T14:53:40.501708+00:00"
 }
