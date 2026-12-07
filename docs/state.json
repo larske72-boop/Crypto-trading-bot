@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 636.1494074684466,
+  "balance_quote": 508.9195259747573,
   "positions": [
     {
       "side": "long",
@@ -19,6 +19,15 @@
       "take_profit": 35.71076920788999,
       "opened_at": "2026-12-07T01:10:47.104740+00:00",
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 0.08817345125866408,
+      "entry_price": 1442.95,
+      "stop_loss": 1422.0025211844552,
+      "take_profit": 1474.3712182233173,
+      "opened_at": "2026-12-07T01:56:19.698904+00:00",
+      "symbol": "ETH/USD"
     }
   ],
   "trade_log": [
@@ -106959,8 +106968,17 @@
       "reason": "Trend omhoog: EMA5>13, RSI=62.4",
       "pnl_quote": null,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.08817345125866408,
+      "price": 1442.95,
+      "timestamp": "2026-12-07T01:56:19.698916+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=59.8",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
     }
   ],
-  "last_price": 46181.0,
-  "last_updated": "2026-12-07T01:41:06.949144+00:00"
+  "last_price": 1442.95,
+  "last_updated": "2026-12-07T01:56:19.882152+00:00"
 }
