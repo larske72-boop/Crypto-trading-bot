@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 580.8916786277584,
+  "balance_quote": 574.9208225683966,
   "positions": [
-    {
-      "side": "long",
-      "amount": 1060.5573281028526,
-      "entry_price": 0.12816,
-      "stop_loss": 0.12700442995875003,
-      "take_profit": 0.12989335506187497,
-      "opened_at": "2026-12-08T02:09:47.665488+00:00",
-      "symbol": "ADA/USD"
-    },
     {
       "side": "long",
       "amount": 0.09662903938895087,
@@ -28,6 +19,15 @@
       "take_profit": 36.591143152083085,
       "opened_at": "2026-12-08T05:10:23.728269+00:00",
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 25.215825551245466,
+      "entry_price": 5.7,
+      "stop_loss": 5.658224093932835,
+      "take_profit": 5.762663859100747,
+      "opened_at": "2026-12-08T06:40:37.922784+00:00",
+      "symbol": "AVAX/USD"
     }
   ],
   "trade_log": [
@@ -107967,8 +107967,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=74.9",
       "pnl_quote": null,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1060.5573281028526,
+      "price": 0.12989335506187497,
+      "timestamp": "2026-12-08T06:40:28.337861+00:00",
+      "reason": "Take-profit geraakt (high=0.1299 >= 0.1299)",
+      "pnl_quote": 1.838322413075673,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 25.215825551245466,
+      "price": 5.7,
+      "timestamp": "2026-12-08T06:40:37.922793+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=72.9",
+      "pnl_quote": null,
+      "symbol": "AVAX/USD"
     }
   ],
-  "last_price": 35.81,
-  "last_updated": "2026-12-08T06:25:42.500407+00:00"
+  "last_price": 5.7,
+  "last_updated": "2026-12-08T06:40:38.032205+00:00"
 }
