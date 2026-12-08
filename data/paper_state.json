@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 511.9623844698216,
+  "balance_quote": 639.9889128152718,
   "positions": [
     {
       "side": "long",
@@ -19,15 +19,6 @@
       "take_profit": 47993.01434436852,
       "opened_at": "2026-12-08T07:26:25.745733+00:00",
       "symbol": "BTC/USD"
-    },
-    {
-      "side": "long",
-      "amount": 3.5932227994793773,
-      "entry_price": 35.62,
-      "stop_loss": 35.220602613965745,
-      "take_profit": 36.219096079051376,
-      "opened_at": "2026-12-08T07:26:26.125398+00:00",
-      "symbol": "LTC/USD"
     }
   ],
   "trade_log": [
@@ -108057,8 +108048,17 @@
       "reason": "Trend omhoog: EMA5>13, RSI=46.1",
       "pnl_quote": null,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 3.5932227994793773,
+      "price": 35.63,
+      "timestamp": "2026-12-08T07:41:30.389931+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": 0.03593222799482021,
+      "symbol": "LTC/USD"
     }
   ],
-  "last_price": 35.62,
-  "last_updated": "2026-12-08T07:26:26.314513+00:00"
+  "last_price": 47523.6,
+  "last_updated": "2026-12-08T07:41:38.704316+00:00"
 }
