@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 573.3091926196978,
+  "balance_quote": 679.6051358483079,
   "positions": [
-    {
-      "side": "long",
-      "amount": 0.0028906498596749167,
-      "entry_price": 47876.2,
-      "stop_loss": 46881.36486888588,
-      "take_profit": 49368.45269667117,
-      "opened_at": "2026-12-07T15:39:24.082375+00:00",
-      "symbol": "BTC/USD"
-    },
     {
       "side": "long",
       "amount": 280.08238525989657,
@@ -22,12 +13,12 @@
     },
     {
       "side": "long",
-      "amount": 2.3765096692907384,
-      "entry_price": 60.31,
-      "stop_loss": 59.1958948153823,
-      "take_profit": 61.98115777692655,
-      "opened_at": "2026-12-07T17:09:40.554922+00:00",
-      "symbol": "SOL/USD"
+      "amount": 4.8212623144743745,
+      "entry_price": 35.24,
+      "stop_loss": 34.87354374763948,
+      "take_profit": 35.78968437854078,
+      "opened_at": "2026-12-08T01:54:29.863940+00:00",
+      "symbol": "LTC/USD"
     }
   ],
   "trade_log": [
@@ -107877,8 +107868,35 @@
       "reason": "RSI-herstel: laag=29.1 nu=38.0 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0028906498596749167,
+      "price": 46881.36486888588,
+      "timestamp": "2026-12-08T01:54:19.075119+00:00",
+      "reason": "Stop-loss geraakt (low=4.676e+04 <= 4.688e+04)",
+      "pnl_quote": -2.875720032154703,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 2.3765096692907384,
+      "price": 59.1958948153823,
+      "timestamp": "2026-12-08T01:54:21.470906+00:00",
+      "reason": "Stop-loss geraakt (low=58.96 <= 59.2)",
+      "pnl_quote": -2.64768174385091,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 4.8212623144743745,
+      "price": 35.24,
+      "timestamp": "2026-12-08T01:54:29.863956+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=53.6",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
     }
   ],
-  "last_price": 59.62,
-  "last_updated": "2026-12-07T19:24:52.281427+00:00"
+  "last_price": 35.24,
+  "last_updated": "2026-12-08T01:54:30.007421+00:00"
 }
