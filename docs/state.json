@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 574.9208225683966,
+  "balance_quote": 574.9813405497196,
   "positions": [
     {
       "side": "long",
@@ -22,11 +22,11 @@
     },
     {
       "side": "long",
-      "amount": 25.215825551245466,
-      "entry_price": 5.7,
-      "stop_loss": 5.658224093932835,
-      "take_profit": 5.762663859100747,
-      "opened_at": "2026-12-08T06:40:37.922784+00:00",
+      "amount": 25.20521394659476,
+      "entry_price": 5.703,
+      "stop_loss": 5.663401684547548,
+      "take_profit": 5.762397473178679,
+      "opened_at": "2026-12-08T06:55:54.862763+00:00",
       "symbol": "AVAX/USD"
     }
   ],
@@ -107985,8 +107985,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=72.9",
       "pnl_quote": null,
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 25.215825551245466,
+      "price": 5.703,
+      "timestamp": "2026-12-08T06:55:47.677852+00:00",
+      "reason": "RSI overbought exit (74.3 > 72)",
+      "pnl_quote": 0.07564747665375648,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 25.20521394659476,
+      "price": 5.703,
+      "timestamp": "2026-12-08T06:55:54.862773+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=74.3",
+      "pnl_quote": null,
+      "symbol": "AVAX/USD"
     }
   ],
-  "last_price": 5.7,
-  "last_updated": "2026-12-08T06:40:38.032205+00:00"
+  "last_price": 5.703,
+  "last_updated": "2026-12-08T06:55:55.038647+00:00"
 }
