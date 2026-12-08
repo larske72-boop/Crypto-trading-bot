@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 801.6121569294594,
+  "balance_quote": 513.031780434854,
   "positions": [
     {
       "side": "long",
@@ -10,6 +10,24 @@
       "take_profit": 0.13054131051992338,
       "opened_at": "2026-12-08T15:31:44.201531+00:00",
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "long",
+      "amount": 28.320514288269194,
+      "entry_price": 5.661,
+      "stop_loss": 5.606319791201674,
+      "take_profit": 5.743020313197488,
+      "opened_at": "2026-12-08T16:17:27.502691+00:00",
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "long",
+      "amount": 2.1738634764188736,
+      "entry_price": 59.0,
+      "stop_loss": 58.26479094616242,
+      "take_profit": 60.10281358075637,
+      "opened_at": "2026-12-08T16:17:27.758140+00:00",
+      "symbol": "SOL/USD"
     }
   ],
   "trade_log": [
@@ -108399,8 +108417,26 @@
       "reason": "RSI-herstel: laag=29.0 nu=34.7 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 28.320514288269194,
+      "price": 5.661,
+      "timestamp": "2026-12-08T16:17:27.502718+00:00",
+      "reason": "RSI-herstel: laag=20.3 nu=32.7 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 2.1738634764188736,
+      "price": 59.0,
+      "timestamp": "2026-12-08T16:17:27.758158+00:00",
+      "reason": "RSI-herstel: laag=21.5 nu=34.8 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "SOL/USD"
     }
   ],
-  "last_price": 46306.7,
-  "last_updated": "2026-12-08T16:02:11.074873+00:00"
+  "last_price": 59.0,
+  "last_updated": "2026-12-08T16:17:27.882744+00:00"
 }
