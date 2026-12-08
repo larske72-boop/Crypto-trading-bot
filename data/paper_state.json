@@ -1,25 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 586.5422144605739,
+  "balance_quote": 686.3601898762671,
   "positions": [
-    {
-      "side": "long",
-      "amount": 2.218417432678471,
-      "entry_price": 59.92,
-      "stop_loss": 59.341614112570554,
-      "take_profit": 60.78757883114417,
-      "opened_at": "2026-12-08T10:12:57.281432+00:00",
-      "symbol": "SOL/USD"
-    },
-    {
-      "side": "long",
-      "amount": 24.024911778235825,
-      "entry_price": 5.816,
-      "stop_loss": 5.764959129567433,
-      "take_profit": 5.892561305648849,
-      "opened_at": "2026-12-08T11:28:13.145842+00:00",
-      "symbol": "AVAX/USD"
-    },
     {
       "side": "long",
       "amount": 182.84418820547336,
@@ -28,6 +10,15 @@
       "take_profit": 0.813380412488354,
       "opened_at": "2026-12-08T12:44:50.969465+00:00",
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "long",
+      "amount": 1314.493572466556,
+      "entry_price": 0.130537,
+      "stop_loss": 0.12963953670994294,
+      "take_profit": 0.13188319493508555,
+      "opened_at": "2026-12-08T13:15:06.975631+00:00",
+      "symbol": "ADA/USD"
     }
   ],
   "trade_log": [
@@ -108363,8 +108354,35 @@
       "reason": "Trend omhoog: EMA5>13, RSI=67.1",
       "pnl_quote": null,
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 2.218417432678471,
+      "price": 59.91,
+      "timestamp": "2026-12-08T13:14:56.172419+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.022184174326781658,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 24.024911778235825,
+      "price": 5.764959129567433,
+      "timestamp": "2026-12-08T13:14:57.366552+00:00",
+      "reason": "Stop-loss geraakt (low=5.743 <= 5.765)",
+      "pnl_quote": -1.2262524092267881,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1314.493572466556,
+      "price": 0.130537,
+      "timestamp": "2026-12-08T13:15:06.975645+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=59.5",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
     }
   ],
-  "last_price": 0.79907,
-  "last_updated": "2026-12-08T12:59:52.436966+00:00"
+  "last_price": 0.130537,
+  "last_updated": "2026-12-08T13:15:07.138716+00:00"
 }
