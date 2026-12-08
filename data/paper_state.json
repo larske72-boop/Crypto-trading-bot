@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 541.0296504269196,
+  "balance_quote": 562.1018789046867,
   "positions": [
-    {
-      "side": "long",
-      "amount": 372.7033451003341,
-      "entry_price": 0.5404,
-      "stop_loss": 0.5340648075365361,
-      "take_profit": 0.5499027886951959,
-      "opened_at": "2026-12-08T09:27:14.373004+00:00",
-      "symbol": "DOT/USD"
-    },
     {
       "side": "long",
       "amount": 0.0026860450041680272,
@@ -22,11 +13,20 @@
     },
     {
       "side": "long",
-      "amount": 23.498508097069127,
-      "entry_price": 5.756,
-      "stop_loss": 5.71046102784038,
-      "take_profit": 5.824308458239431,
-      "opened_at": "2026-12-08T09:42:24.900584+00:00",
+      "amount": 324.3294629943032,
+      "entry_price": 0.5416,
+      "stop_loss": 0.5348024941018851,
+      "take_profit": 0.5517962588471724,
+      "opened_at": "2026-12-08T09:57:40.132005+00:00",
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "long",
+      "amount": 24.38831477371949,
+      "entry_price": 5.762,
+      "stop_loss": 5.715814925037998,
+      "take_profit": 5.831277612443001,
+      "opened_at": "2026-12-08T09:57:40.420752+00:00",
       "symbol": "AVAX/USD"
     }
   ],
@@ -108183,8 +108183,44 @@
       "reason": "Trend omhoog: EMA5>13, RSI=78.0",
       "pnl_quote": null,
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 372.7033451003341,
+      "price": 0.5416,
+      "timestamp": "2026-12-08T09:57:29.319662+00:00",
+      "reason": "RSI overbought exit (73.4 > 72)",
+      "pnl_quote": 0.44724401412037196,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 23.498508097069127,
+      "price": 5.762,
+      "timestamp": "2026-12-08T09:57:31.735981+00:00",
+      "reason": "RSI overbought exit (80.4 > 72)",
+      "pnl_quote": 0.14099104858240707,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 324.3294629943032,
+      "price": 0.5416,
+      "timestamp": "2026-12-08T09:57:40.132019+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=73.4",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 24.38831477371949,
+      "price": 5.762,
+      "timestamp": "2026-12-08T09:57:40.420769+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=80.4",
+      "pnl_quote": null,
+      "symbol": "AVAX/USD"
     }
   ],
-  "last_price": 5.756,
-  "last_updated": "2026-12-08T09:42:25.073805+00:00"
+  "last_price": 5.762,
+  "last_updated": "2026-12-08T09:57:40.564800+00:00"
 }
