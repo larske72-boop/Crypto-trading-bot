@@ -1,33 +1,33 @@
 {
   "mode": "paper",
-  "balance_quote": 521.1846111563583,
+  "balance_quote": 522.5094021602165,
   "positions": [
     {
       "side": "long",
-      "amount": 0.13464708482943397,
-      "entry_price": 1512.01,
-      "stop_loss": 1489.5557584250464,
-      "take_profit": 1545.6913623624303,
-      "opened_at": "2026-12-09T14:45:00.596635+00:00",
+      "amount": 0.1340178960969911,
+      "entry_price": 1522.97,
+      "stop_loss": 1501.2910643248522,
+      "take_profit": 1555.488403512722,
+      "opened_at": "2026-12-09T15:00:15.639258+00:00",
       "symbol": "ETH/USD"
     },
     {
       "side": "long",
-      "amount": 27.66607626743027,
-      "entry_price": 5.887,
-      "stop_loss": 5.817853701844221,
-      "take_profit": 5.990719447233667,
-      "opened_at": "2026-12-09T14:45:00.847922+00:00",
-      "symbol": "AVAX/USD"
+      "amount": 196.88924441116535,
+      "entry_price": 0.82932,
+      "stop_loss": 0.8181531230633525,
+      "take_profit": 0.846070315404971,
+      "opened_at": "2026-12-09T15:00:15.930329+00:00",
+      "symbol": "XRP/USD"
     },
     {
       "side": "long",
-      "amount": 242.86328572057704,
-      "entry_price": 0.5365,
-      "stop_loss": 0.5287530096544221,
-      "take_profit": 0.5481204855183668,
-      "opened_at": "2026-12-09T14:45:01.095260+00:00",
-      "symbol": "DOT/USD"
+      "amount": 22.084082931539157,
+      "entry_price": 5.915,
+      "stop_loss": 5.847931498499369,
+      "take_profit": 6.015602752250946,
+      "opened_at": "2026-12-09T15:00:16.222266+00:00",
+      "symbol": "AVAX/USD"
     }
   ],
   "trade_log": [
@@ -109317,8 +109317,62 @@
       "reason": "Trend omhoog: EMA5>13, RSI=76.2",
       "pnl_quote": null,
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.13464708482943397,
+      "price": 1521.22,
+      "timestamp": "2026-12-09T15:00:03.927743+00:00",
+      "reason": "RSI overbought exit (89.0 > 72)",
+      "pnl_quote": 1.2400996512790812,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 27.66607626743027,
+      "price": 5.912,
+      "timestamp": "2026-12-09T15:00:04.846786+00:00",
+      "reason": "RSI overbought exit (84.9 > 72)",
+      "pnl_quote": 0.6916519066857632,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 242.86328572057704,
+      "price": 0.5392,
+      "timestamp": "2026-12-09T15:00:05.897833+00:00",
+      "reason": "RSI overbought exit (79.0 > 72)",
+      "pnl_quote": 0.6557308714455701,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.1340178960969911,
+      "price": 1522.97,
+      "timestamp": "2026-12-09T15:00:15.639270+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=91.5",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 196.88924441116535,
+      "price": 0.82932,
+      "timestamp": "2026-12-09T15:00:15.930350+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=79.9",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 22.084082931539157,
+      "price": 5.915,
+      "timestamp": "2026-12-09T15:00:16.222290+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=85.1",
+      "pnl_quote": null,
+      "symbol": "AVAX/USD"
     }
   ],
-  "last_price": 0.5365,
-  "last_updated": "2026-12-09T14:45:01.218151+00:00"
+  "last_price": 5.915,
+  "last_updated": "2026-12-09T15:00:16.366494+00:00"
 }
