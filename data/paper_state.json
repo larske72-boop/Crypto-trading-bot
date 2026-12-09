@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 512.8724397033609,
+  "balance_quote": 571.2088637438073,
   "positions": [
-    {
-      "side": "long",
-      "amount": 0.0041489506878467615,
-      "entry_price": 48287.1,
-      "stop_loss": 47772.66164435097,
-      "take_profit": 49058.757533473545,
-      "opened_at": "2026-12-09T07:56:54.159018+00:00",
-      "symbol": "BTC/USD"
-    },
     {
       "side": "long",
       "amount": 200.92851265865193,
@@ -28,6 +19,15 @@
       "take_profit": 61.319729571256,
       "opened_at": "2026-12-09T07:56:54.736484+00:00",
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "long",
+      "amount": 0.0029456145664558254,
+      "entry_price": 48479.6,
+      "stop_loss": 47960.053014998746,
+      "take_profit": 49258.92047750187,
+      "opened_at": "2026-12-09T08:57:09.142111+00:00",
+      "symbol": "BTC/USD"
     }
   ],
   "trade_log": [
@@ -108795,8 +108795,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=68.4",
       "pnl_quote": null,
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0041489506878467615,
+      "price": 48479.4,
+      "timestamp": "2026-12-09T08:56:59.547012+00:00",
+      "reason": "RSI overbought exit (73.4 > 72)",
+      "pnl_quote": 0.7978432172729697,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.0029456145664558254,
+      "price": 48479.6,
+      "timestamp": "2026-12-09T08:57:09.142121+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=73.4",
+      "pnl_quote": null,
+      "symbol": "BTC/USD"
     }
   ],
-  "last_price": 60.33,
-  "last_updated": "2026-12-09T08:41:53.623661+00:00"
+  "last_price": 48479.6,
+  "last_updated": "2026-12-09T08:57:09.305524+00:00"
 }
