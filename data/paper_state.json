@@ -1,7 +1,17 @@
 {
   "mode": "paper",
-  "balance_quote": 999.612797093078,
-  "positions": [],
+  "balance_quote": 799.6902376744624,
+  "positions": [
+    {
+      "side": "long",
+      "amount": 0.004191652851608658,
+      "entry_price": 47695.4,
+      "stop_loss": 47267.530838874045,
+      "take_profit": 48337.203741688936,
+      "opened_at": "2026-12-09T01:59:24.470797+00:00",
+      "symbol": "BTC/USD"
+    }
+  ],
   "trade_log": [
     {
       "side": "buy",
@@ -108650,8 +108660,17 @@
       "reason": "Stop-loss geraakt (low=5.673 <= 5.673)",
       "pnl_quote": -1.0587671554719122,
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.004191652851608658,
+      "price": 47695.4,
+      "timestamp": "2026-12-09T01:59:24.470811+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=64.1",
+      "pnl_quote": null,
+      "symbol": "BTC/USD"
     }
   ],
-  "last_price": 47421.1,
-  "last_updated": "2026-12-09T01:44:14.555551+00:00"
+  "last_price": 47695.4,
+  "last_updated": "2026-12-09T01:59:24.603629+00:00"
 }
