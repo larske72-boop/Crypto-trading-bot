@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 593.9989952034526,
+  "balance_quote": 566.4546981370565,
   "positions": [
     {
       "side": "long",
@@ -13,21 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 25.12282926364561,
-      "entry_price": 5.628,
-      "stop_loss": 5.60011124407498,
-      "take_profit": 5.66983313388753,
-      "opened_at": "2026-12-11T12:30:11.381024+00:00",
-      "symbol": "AVAX/USD"
+      "amount": 319.756309912988,
+      "entry_price": 0.5536,
+      "stop_loss": 0.547330246789113,
+      "take_profit": 0.5630046298163305,
+      "opened_at": "2026-12-11T13:15:46.699468+00:00",
+      "symbol": "DOT/USD"
     },
     {
       "side": "long",
-      "amount": 269.3140166863677,
-      "entry_price": 0.5514,
-      "stop_loss": 0.5451180519900983,
-      "take_profit": 0.5608229220148525,
-      "opened_at": "2026-12-11T13:00:38.061949+00:00",
-      "symbol": "DOT/USD"
+      "amount": 3.802730250651561,
+      "entry_price": 37.24,
+      "stop_loss": 36.765156256935015,
+      "take_profit": 37.95226561459748,
+      "opened_at": "2026-12-11T13:15:47.009114+00:00",
+      "symbol": "LTC/USD"
     }
   ],
   "trade_log": [
@@ -110055,8 +110055,44 @@
       "reason": "Trend omhoog: EMA5>13, RSI=74.8",
       "pnl_quote": null,
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 25.12282926364561,
+      "price": 5.652,
+      "timestamp": "2026-12-11T13:15:36.985388+00:00",
+      "reason": "RSI overbought exit (72.3 > 72)",
+      "pnl_quote": 0.602947902327486,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 269.3140166863677,
+      "price": 0.5536,
+      "timestamp": "2026-12-11T13:15:38.278664+00:00",
+      "reason": "RSI overbought exit (79.3 > 72)",
+      "pnl_quote": 0.5924908367099988,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 319.756309912988,
+      "price": 0.5536,
+      "timestamp": "2026-12-11T13:15:46.699477+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=79.3",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 3.802730250651561,
+      "price": 37.24,
+      "timestamp": "2026-12-11T13:15:47.009134+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=70.9",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
     }
   ],
-  "last_price": 0.5514,
-  "last_updated": "2026-12-11T13:00:38.220361+00:00"
+  "last_price": 37.24,
+  "last_updated": "2026-12-11T13:15:47.164140+00:00"
 }
