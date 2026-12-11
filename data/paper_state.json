@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 590.9174677157845,
+  "balance_quote": 591.1785024889334,
   "positions": [
     {
       "side": "long",
@@ -22,11 +22,11 @@
     },
     {
       "side": "long",
-      "amount": 271.9112220300867,
-      "entry_price": 0.5433,
-      "stop_loss": 0.5368571306294944,
-      "take_profit": 0.5529643040557585,
-      "opened_at": "2026-12-11T10:59:21.443985+00:00",
+      "amount": 271.4318193245792,
+      "entry_price": 0.5445,
+      "stop_loss": 0.5381614175634406,
+      "take_profit": 0.554007873654839,
+      "opened_at": "2026-12-11T11:14:28.883879+00:00",
       "symbol": "DOT/USD"
     }
   ],
@@ -109893,8 +109893,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=72.8",
       "pnl_quote": null,
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 271.9112220300867,
+      "price": 0.5445,
+      "timestamp": "2026-12-11T11:14:21.665801+00:00",
+      "reason": "RSI overbought exit (74.5 > 72)",
+      "pnl_quote": 0.32629346643608415,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 271.4318193245792,
+      "price": 0.5445,
+      "timestamp": "2026-12-11T11:14:28.883888+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=74.5",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 0.5433,
-  "last_updated": "2026-12-11T10:59:21.554674+00:00"
+  "last_price": 0.5445,
+  "last_updated": "2026-12-11T11:14:29.032501+00:00"
 }
