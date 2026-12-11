@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 581.0022647832768,
+  "balance_quote": 578.4921826069925,
   "positions": [
-    {
-      "side": "long",
-      "amount": 25.2107439197204,
-      "entry_price": 5.651,
-      "stop_loss": 5.59440115654169,
-      "take_profit": 5.735898265187465,
-      "opened_at": "2026-12-11T17:16:43.466465+00:00",
-      "symbol": "AVAX/USD"
-    },
     {
       "side": "long",
       "amount": 2.6558566327069624,
@@ -28,6 +19,15 @@
       "take_profit": 0.7810085869644907,
       "opened_at": "2026-12-11T22:09:44.384348+00:00",
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "long",
+      "amount": 0.10036993937937964,
+      "entry_price": 1440.9,
+      "stop_loss": 1430.158777207167,
+      "take_profit": 1457.0118341892498,
+      "opened_at": "2026-12-11T22:24:38.585708+00:00",
+      "symbol": "ETH/USD"
     }
   ],
   "trade_log": [
@@ -110433,8 +110433,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=59.2",
       "pnl_quote": null,
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 25.2107439197204,
+      "price": 5.637,
+      "timestamp": "2026-12-11T22:24:28.984982+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.3529504148760907,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.10036993937937964,
+      "price": 1440.9,
+      "timestamp": "2026-12-11T22:24:38.585718+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=50.8",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
     }
   ],
-  "last_price": 0.7719,
-  "last_updated": "2026-12-11T22:09:44.504995+00:00"
+  "last_price": 1440.9,
+  "last_updated": "2026-12-11T22:24:38.696997+00:00"
 }
