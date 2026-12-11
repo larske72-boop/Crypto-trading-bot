@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 599.9927061947649,
+  "balance_quote": 601.4140598838351,
   "positions": [
     {
       "side": "long",
@@ -22,11 +22,11 @@
     },
     {
       "side": "long",
-      "amount": 3.780195981569839,
-      "entry_price": 39.68,
-      "stop_loss": 38.605536134049665,
-      "take_profit": 41.2916957989255,
-      "opened_at": "2026-12-11T17:47:05.603319+00:00",
+      "amount": 3.7438624245756675,
+      "entry_price": 40.16,
+      "stop_loss": 39.09378252068703,
+      "take_profit": 41.75932621896945,
+      "opened_at": "2026-12-11T18:02:17.594835+00:00",
       "symbol": "LTC/USD"
     }
   ],
@@ -110289,8 +110289,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=74.4",
       "pnl_quote": null,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 3.780195981569839,
+      "price": 40.15,
+      "timestamp": "2026-12-11T18:02:10.404734+00:00",
+      "reason": "RSI overbought exit (80.3 > 72)",
+      "pnl_quote": 1.776692111337809,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 3.7438624245756675,
+      "price": 40.16,
+      "timestamp": "2026-12-11T18:02:17.594846+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=80.6",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
     }
   ],
-  "last_price": 39.68,
-  "last_updated": "2026-12-11T17:47:05.734504+00:00"
+  "last_price": 40.16,
+  "last_updated": "2026-12-11T18:02:17.723326+00:00"
 }
