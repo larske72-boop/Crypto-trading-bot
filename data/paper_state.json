@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 569.8636555613599,
+  "balance_quote": 599.9927061947649,
   "positions": [
     {
       "side": "long",
@@ -13,21 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 4.544077375935824,
-      "entry_price": 39.19,
-      "stop_loss": 38.228933498941714,
-      "take_profit": 40.631599751587416,
-      "opened_at": "2026-12-11T17:16:43.094918+00:00",
-      "symbol": "LTC/USD"
-    },
-    {
-      "side": "long",
       "amount": 25.2107439197204,
       "entry_price": 5.651,
       "stop_loss": 5.59440115654169,
       "take_profit": 5.735898265187465,
       "opened_at": "2026-12-11T17:16:43.466465+00:00",
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "long",
+      "amount": 3.780195981569839,
+      "entry_price": 39.68,
+      "stop_loss": 38.605536134049665,
+      "take_profit": 41.2916957989255,
+      "opened_at": "2026-12-11T17:47:05.603319+00:00",
+      "symbol": "LTC/USD"
     }
   ],
   "trade_log": [
@@ -110271,8 +110271,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=61.1",
       "pnl_quote": null,
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 4.544077375935824,
+      "price": 39.64,
+      "timestamp": "2026-12-11T17:46:57.197355+00:00",
+      "reason": "RSI overbought exit (73.5 > 72)",
+      "pnl_quote": 2.044834819171143,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 3.780195981569839,
+      "price": 39.68,
+      "timestamp": "2026-12-11T17:47:05.603332+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=74.4",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
     }
   ],
-  "last_price": 5.641,
-  "last_updated": "2026-12-11T17:31:52.370200+00:00"
+  "last_price": 39.68,
+  "last_updated": "2026-12-11T17:47:05.734504+00:00"
 }
