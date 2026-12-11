@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 596.1866969100589,
+  "balance_quote": 581.0022647832768,
   "positions": [
-    {
-      "side": "long",
-      "amount": 0.002793060713222007,
-      "entry_price": 46372.4,
-      "stop_loss": 45805.88945708344,
-      "take_profit": 47222.16581437485,
-      "opened_at": "2026-12-11T15:46:30.719276+00:00",
-      "symbol": "BTC/USD"
-    },
     {
       "side": "long",
       "amount": 25.2107439197204,
@@ -28,6 +19,15 @@
       "take_profit": 57.043482677739945,
       "opened_at": "2026-12-11T20:24:22.767385+00:00",
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "long",
+      "amount": 188.17277652004046,
+      "entry_price": 0.7719,
+      "stop_loss": 0.7658276086903396,
+      "take_profit": 0.7810085869644907,
+      "opened_at": "2026-12-11T22:09:44.384348+00:00",
+      "symbol": "XRP/USD"
     }
   ],
   "trade_log": [
@@ -110415,8 +110415,26 @@
       "reason": "RSI-herstel: laag=30.2 nu=35.2 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.002793060713222007,
+      "price": 46567.6,
+      "timestamp": "2026-12-11T22:09:34.729671+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": 0.5452054512209372,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 188.17277652004046,
+      "price": 0.7719,
+      "timestamp": "2026-12-11T22:09:44.384361+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=59.2",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 56.82,
-  "last_updated": "2026-12-11T21:54:45.958908+00:00"
+  "last_price": 0.7719,
+  "last_updated": "2026-12-11T22:09:44.504995+00:00"
 }
