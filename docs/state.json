@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 584.9549950188627,
+  "balance_quote": 586.3137699785619,
   "positions": [
     {
       "side": "long",
@@ -13,21 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 25.728211731189507,
-      "entry_price": 5.737,
-      "stop_loss": 5.695590670567153,
-      "take_profit": 5.79911399414927,
-      "opened_at": "2026-12-12T01:56:22.582936+00:00",
-      "symbol": "AVAX/USD"
-    },
-    {
-      "side": "long",
       "amount": 0.003083572807536846,
       "entry_price": 47425.1,
       "stop_loss": 47020.659106183884,
       "take_profit": 48031.761340724166,
       "opened_at": "2026-12-12T02:11:33.769845+00:00",
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 25.49190304254617,
+      "entry_price": 5.75,
+      "stop_loss": 5.713812371082597,
+      "take_profit": 5.804281443376103,
+      "opened_at": "2026-12-12T03:11:45.318326+00:00",
+      "symbol": "AVAX/USD"
     }
   ],
   "trade_log": [
@@ -110703,8 +110703,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=75.1",
       "pnl_quote": null,
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 25.728211731189507,
+      "price": 5.75,
+      "timestamp": "2026-12-12T03:11:36.916978+00:00",
+      "reason": "RSI overbought exit (74.8 > 72)",
+      "pnl_quote": 0.3344667525054774,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 25.49190304254617,
+      "price": 5.75,
+      "timestamp": "2026-12-12T03:11:45.318338+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=74.8",
+      "pnl_quote": null,
+      "symbol": "AVAX/USD"
     }
   ],
-  "last_price": 47379.6,
-  "last_updated": "2026-12-12T02:56:26.675076+00:00"
+  "last_price": 5.75,
+  "last_updated": "2026-12-12T03:11:45.506007+00:00"
 }
