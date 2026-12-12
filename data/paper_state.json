@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 563.528043403415,
+  "balance_quote": 563.3569461561808,
   "positions": [
     {
       "side": "long",
@@ -22,12 +22,12 @@
     },
     {
       "side": "long",
-      "amount": 1119.7463824223767,
-      "entry_price": 0.125816,
-      "stop_loss": 0.12509567340262867,
-      "take_profit": 0.126896489896057,
-      "opened_at": "2026-12-12T05:58:40.609418+00:00",
-      "symbol": "ADA/USD"
+      "amount": 0.09642032241082593,
+      "entry_price": 1460.68,
+      "stop_loss": 1454.165783225621,
+      "take_profit": 1470.4513251615685,
+      "opened_at": "2026-12-12T06:58:24.494296+00:00",
+      "symbol": "ETH/USD"
     }
   ],
   "trade_log": [
@@ -110973,8 +110973,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=54.4",
       "pnl_quote": null,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1119.7463824223767,
+      "price": 0.125625,
+      "timestamp": "2026-12-12T06:58:17.310173+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.21387155904270116,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.09642032241082593,
+      "price": 1460.68,
+      "timestamp": "2026-12-12T06:58:24.494313+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=65.5",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
     }
   ],
-  "last_price": 0.125799,
-  "last_updated": "2026-12-12T06:43:28.348083+00:00"
+  "last_price": 1460.68,
+  "last_updated": "2026-12-12T06:58:24.615605+00:00"
 }
