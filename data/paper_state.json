@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 705.639621546951,
+  "balance_quote": 846.552749135195,
   "positions": [
-    {
-      "side": "long",
-      "amount": 0.09660185616524566,
-      "entry_price": 1461.16,
-      "stop_loss": 1454.294655971805,
-      "take_profit": 1471.4580160422927,
-      "opened_at": "2026-12-12T07:43:45.825704+00:00",
-      "symbol": "ETH/USD"
-    },
     {
       "side": "long",
       "amount": 4.561931869323448,
@@ -111045,8 +111036,17 @@
       "reason": "Trend omhoog: EMA5>13, RSI=60.2",
       "pnl_quote": null,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.09660185616524566,
+      "price": 1458.7,
+      "timestamp": "2026-12-12T08:43:47.780780+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.23764056616650464,
+      "symbol": "ETH/USD"
     }
   ],
-  "last_price": 38.67,
-  "last_updated": "2026-12-12T08:28:50.832691+00:00"
+  "last_price": 47450.2,
+  "last_updated": "2026-12-12T08:43:58.751840+00:00"
 }
