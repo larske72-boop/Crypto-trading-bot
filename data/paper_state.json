@@ -1,33 +1,33 @@
 {
   "mode": "paper",
-  "balance_quote": 526.091863262722,
+  "balance_quote": 526.2546573379612,
   "positions": [
     {
       "side": "long",
-      "amount": 5.1934453901187965,
-      "entry_price": 39.57,
-      "stop_loss": 39.0629491309584,
-      "take_profit": 40.3305763035624,
-      "opened_at": "2026-12-12T14:24:41.178562+00:00",
+      "amount": 5.187187118916,
+      "entry_price": 39.63,
+      "stop_loss": 39.13165421785002,
+      "take_profit": 40.37751867322498,
+      "opened_at": "2026-12-12T14:39:58.586946+00:00",
       "symbol": "LTC/USD"
     },
     {
       "side": "long",
-      "amount": 0.003416869629194885,
-      "entry_price": 48115.3,
-      "stop_loss": 47813.82438725773,
-      "take_profit": 48567.51341911341,
-      "opened_at": "2026-12-12T14:24:41.540240+00:00",
-      "symbol": "BTC/USD"
+      "amount": 303.42173508876914,
+      "entry_price": 0.542,
+      "stop_loss": 0.5387144080688219,
+      "take_profit": 0.5469283878967673,
+      "opened_at": "2026-12-12T14:39:58.970463+00:00",
+      "symbol": "DOT/USD"
     },
     {
       "side": "long",
-      "amount": 242.93122610949487,
-      "entry_price": 0.5414,
-      "stop_loss": 0.538162675633592,
-      "take_profit": 0.5462559865496119,
-      "opened_at": "2026-12-12T14:24:41.902043+00:00",
-      "symbol": "DOT/USD"
+      "amount": 0.0027366621459295535,
+      "entry_price": 48074.5,
+      "stop_loss": 47773.85194866487,
+      "take_profit": 48525.47207700269,
+      "opened_at": "2026-12-12T14:39:59.350306+00:00",
+      "symbol": "BTC/USD"
     }
   ],
   "trade_log": [
@@ -111171,8 +111171,62 @@
       "reason": "Trend omhoog: EMA5>13, RSI=78.0",
       "pnl_quote": null,
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 5.1934453901187965,
+      "price": 39.63,
+      "timestamp": "2026-12-12T14:39:46.582734+00:00",
+      "reason": "RSI overbought exit (75.9 > 72)",
+      "pnl_quote": 0.31160672340715223,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.003416869629194885,
+      "price": 48074.5,
+      "timestamp": "2026-12-12T14:39:47.701734+00:00",
+      "reason": "RSI overbought exit (73.4 > 72)",
+      "pnl_quote": -0.13940828087115165,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 242.93122610949487,
+      "price": 0.542,
+      "timestamp": "2026-12-12T14:39:48.984039+00:00",
+      "reason": "RSI overbought exit (79.7 > 72)",
+      "pnl_quote": 0.14575873566570863,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 5.187187118916,
+      "price": 39.63,
+      "timestamp": "2026-12-12T14:39:58.586957+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=75.9",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 303.42173508876914,
+      "price": 0.542,
+      "timestamp": "2026-12-12T14:39:58.970483+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=79.7",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.0027366621459295535,
+      "price": 48074.5,
+      "timestamp": "2026-12-12T14:39:59.350322+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=73.4",
+      "pnl_quote": null,
+      "symbol": "BTC/USD"
     }
   ],
-  "last_price": 0.5414,
-  "last_updated": "2026-12-12T14:24:42.083966+00:00"
+  "last_price": 48074.5,
+  "last_updated": "2026-12-12T14:39:59.537896+00:00"
 }
