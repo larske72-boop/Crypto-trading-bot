@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 573.5439138537056,
+  "balance_quote": 573.6782530485715,
   "positions": [
     {
       "side": "long",
@@ -13,21 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 30.337250013419595,
-      "entry_price": 5.908,
-      "stop_loss": 5.835588218000168,
-      "take_profit": 6.016617672999749,
-      "opened_at": "2026-12-12T05:13:07.761587+00:00",
+      "amount": 30.32382511462764,
+      "entry_price": 5.912,
+      "stop_loss": 5.839449396214261,
+      "take_profit": 6.020825905678609,
+      "opened_at": "2026-12-12T05:28:21.675051+00:00",
       "symbol": "AVAX/USD"
     },
     {
       "side": "long",
-      "amount": 1136.5046959784597,
-      "entry_price": 0.126164,
-      "stop_loss": 0.12542916790407957,
-      "take_profit": 0.12726624814388063,
-      "opened_at": "2026-12-12T05:13:08.134919+00:00",
-      "symbol": "ADA/USD"
+      "amount": 3.726151292858999,
+      "entry_price": 38.49,
+      "stop_loss": 37.94446306889557,
+      "take_profit": 39.30830539665665,
+      "opened_at": "2026-12-12T05:28:22.048782+00:00",
+      "symbol": "LTC/USD"
     }
   ],
   "trade_log": [
@@ -110919,8 +110919,44 @@
       "reason": "Trend omhoog: EMA5>13, RSI=75.3",
       "pnl_quote": null,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 30.337250013419595,
+      "price": 5.909,
+      "timestamp": "2026-12-12T05:28:11.926302+00:00",
+      "reason": "RSI overbought exit (73.2 > 72)",
+      "pnl_quote": 0.03033725001338894,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1136.5046959784597,
+      "price": 0.126322,
+      "timestamp": "2026-12-12T05:28:13.125732+00:00",
+      "reason": "RSI overbought exit (78.2 > 72)",
+      "pnl_quote": 0.1795677419645756,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 30.32382511462764,
+      "price": 5.912,
+      "timestamp": "2026-12-12T05:28:21.675062+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=73.5",
+      "pnl_quote": null,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 3.726151292858999,
+      "price": 38.49,
+      "timestamp": "2026-12-12T05:28:22.048798+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=56.1",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
     }
   ],
-  "last_price": 0.126164,
-  "last_updated": "2026-12-12T05:13:08.321053+00:00"
+  "last_price": 38.49,
+  "last_updated": "2026-12-12T05:28:22.235867+00:00"
 }
