@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 606.4660337034038,
+  "balance_quote": 569.9728030580261,
   "positions": [
-    {
-      "side": "long",
-      "amount": 0.002755411601591933,
-      "entry_price": 47557.7,
-      "stop_loss": 47236.33955750667,
-      "take_profit": 48039.74066374,
-      "opened_at": "2026-12-12T23:42:32.146231+00:00",
-      "symbol": "BTC/USD"
-    },
     {
       "side": "long",
       "amount": 251.5649113492226,
@@ -22,12 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 26.140777314801888,
-      "entry_price": 5.8,
-      "stop_loss": 5.772028344082481,
-      "take_profit": 5.841957483876278,
-      "opened_at": "2026-12-13T03:18:27.963057+00:00",
+      "amount": 30.68329043163362,
+      "entry_price": 5.805,
+      "stop_loss": 5.777185509654479,
+      "take_profit": 5.8467217355182814,
+      "opened_at": "2026-12-13T03:33:33.793108+00:00",
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "long",
+      "amount": 0.09668028222796367,
+      "entry_price": 1473.86,
+      "stop_loss": 1467.2753788319294,
+      "take_profit": 1483.7369317521059,
+      "opened_at": "2026-12-13T03:33:34.053970+00:00",
+      "symbol": "ETH/USD"
     }
   ],
   "trade_log": [
@@ -111531,8 +111531,44 @@
       "reason": "Trend omhoog: EMA5>13, RSI=71.5",
       "pnl_quote": null,
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.002755411601591933,
+      "price": 48039.74066374,
+      "timestamp": "2026-12-13T03:33:22.990721+00:00",
+      "reason": "Take-profit geraakt (high=4.811e+04 >= 4.804e+04)",
+      "pnl_quote": 1.328220437308289,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 26.140777314801888,
+      "price": 5.805,
+      "timestamp": "2026-12-13T03:33:25.401026+00:00",
+      "reason": "RSI overbought exit (72.7 > 72)",
+      "pnl_quote": 0.1307038865739969,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 30.68329043163362,
+      "price": 5.805,
+      "timestamp": "2026-12-13T03:33:33.793120+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=72.7",
+      "pnl_quote": null,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.09668028222796367,
+      "price": 1473.86,
+      "timestamp": "2026-12-13T03:33:34.053989+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=73.5",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
     }
   ],
-  "last_price": 5.8,
-  "last_updated": "2026-12-13T03:18:28.079027+00:00"
+  "last_price": 1473.86,
+  "last_updated": "2026-12-13T03:33:34.183120+00:00"
 }
