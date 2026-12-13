@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 721.6675330434446,
+  "balance_quote": 856.9952810101885,
   "positions": [
     {
       "side": "long",
@@ -10,15 +10,6 @@
       "take_profit": 0.555464285370821,
       "opened_at": "2026-12-13T16:17:34.457726+00:00",
       "symbol": "DOT/USD"
-    },
-    {
-      "side": "long",
-      "amount": 0.002847249013553402,
-      "entry_price": 47849.6,
-      "stop_loss": 47529.298393839184,
-      "take_profit": 48330.05240924122,
-      "opened_at": "2026-12-13T16:17:34.722620+00:00",
-      "symbol": "BTC/USD"
     }
   ],
   "trade_log": [
@@ -112071,8 +112062,17 @@
       "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
       "pnl_quote": 0.3689115395568763,
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.002847249013553402,
+      "price": 47529.298393839184,
+      "timestamp": "2026-12-13T16:48:04.984234+00:00",
+      "reason": "Stop-loss geraakt (low=4.753e+04 <= 4.753e+04)",
+      "pnl_quote": -0.9119784321809448,
+      "symbol": "BTC/USD"
     }
   ],
-  "last_price": 47738.5,
-  "last_updated": "2026-12-13T16:32:49.704376+00:00"
+  "last_price": 47560.6,
+  "last_updated": "2026-12-13T16:48:14.582665+00:00"
 }
