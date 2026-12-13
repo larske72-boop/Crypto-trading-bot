@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 574.649545972163,
+  "balance_quote": 601.6505882606845,
   "positions": [
-    {
-      "side": "long",
-      "amount": 3.064139712499008,
-      "entry_price": 58.25,
-      "stop_loss": 57.82816498348464,
-      "take_profit": 58.88275252477304,
-      "opened_at": "2026-12-13T05:34:25.435656+00:00",
-      "symbol": "SOL/USD"
-    },
     {
       "side": "long",
       "amount": 0.09163382815723911,
@@ -28,6 +19,15 @@
       "take_profit": 0.565087524645604,
       "opened_at": "2026-12-13T08:21:00.779230+00:00",
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "long",
+      "amount": 3.700188119684406,
+      "entry_price": 40.65,
+      "stop_loss": 40.19821823941163,
+      "take_profit": 41.327672640882554,
+      "opened_at": "2026-12-13T08:51:07.376826+00:00",
+      "symbol": "LTC/USD"
     }
   ],
   "trade_log": [
@@ -111909,8 +111909,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=79.2",
       "pnl_quote": null,
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 3.064139712499008,
+      "price": 57.9,
+      "timestamp": "2026-12-13T08:50:57.769426+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -1.072448899374649,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 3.700188119684406,
+      "price": 40.65,
+      "timestamp": "2026-12-13T08:51:07.376838+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=69.7",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
     }
   ],
-  "last_price": 0.5581,
-  "last_updated": "2026-12-13T08:36:09.856101+00:00"
+  "last_price": 40.65,
+  "last_updated": "2026-12-13T08:51:07.494619+00:00"
 }
