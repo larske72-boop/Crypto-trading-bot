@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 709.5360375100693,
+  "balance_quote": 886.0652909586324,
   "positions": [
     {
       "side": "long",
@@ -10,15 +10,6 @@
       "take_profit": 0.5648051006906332,
       "opened_at": "2026-12-13T20:49:33.845227+00:00",
       "symbol": "DOT/USD"
-    },
-    {
-      "side": "long",
-      "amount": 224.9724268234902,
-      "entry_price": 0.78847,
-      "stop_loss": 0.7846706191557654,
-      "take_profit": 0.7941690712663518,
-      "opened_at": "2026-12-13T21:49:48.400390+00:00",
-      "symbol": "XRP/USD"
     }
   ],
   "trade_log": [
@@ -112251,8 +112242,17 @@
       "reason": "Trend omhoog: EMA5>13, RSI=49.0",
       "pnl_quote": null,
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 224.9724268234902,
+      "price": 0.7846706191557654,
+      "timestamp": "2026-12-13T22:19:37.787175+00:00",
+      "reason": "Stop-loss geraakt (low=0.7835 <= 0.7847)",
+      "pnl_quote": -0.8547559289541482,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 47828.6,
-  "last_updated": "2026-12-13T22:04:43.018608+00:00"
+  "last_price": 47654.8,
+  "last_updated": "2026-12-13T22:19:47.394401+00:00"
 }
