@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 562.0584104142149,
+  "balance_quote": 700.2379789457524,
   "positions": [
     {
       "side": "long",
@@ -13,21 +13,12 @@
     },
     {
       "side": "long",
-      "amount": 0.003867209761076787,
-      "entry_price": 45418.6,
-      "stop_loss": 44958.27138583962,
-      "take_profit": 46109.09292124057,
-      "opened_at": "2026-12-15T02:39:58.274880+00:00",
-      "symbol": "BTC/USD"
-    },
-    {
-      "side": "long",
-      "amount": 25.48786551851147,
-      "entry_price": 5.513,
-      "stop_loss": 5.468327554627538,
-      "take_profit": 5.580008668058693,
-      "opened_at": "2026-12-15T03:10:43.306456+00:00",
-      "symbol": "AVAX/USD"
+      "amount": 324.36445198524757,
+      "entry_price": 0.5397,
+      "stop_loss": 0.5323363035622667,
+      "take_profit": 0.5507455446565999,
+      "opened_at": "2026-12-15T04:10:39.338985+00:00",
+      "symbol": "DOT/USD"
     }
   ],
   "trade_log": [
@@ -112521,8 +112512,35 @@
       "reason": "RSI-herstel: laag=20.8 nu=35.5 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.003867209761076787,
+      "price": 44958.27138583962,
+      "timestamp": "2026-12-15T04:10:29.587909+00:00",
+      "reason": "Stop-loss geraakt (low=4.454e+04 <= 4.496e+04)",
+      "pnl_quote": -1.7801873099839725,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 25.48786551851147,
+      "price": 5.468327554627538,
+      "timestamp": "2026-12-15T04:10:30.947052+00:00",
+      "reason": "Stop-loss geraakt (low=5.46 <= 5.468)",
+      "pnl_quote": -1.1386052800363586,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 324.36445198524757,
+      "price": 0.5397,
+      "timestamp": "2026-12-15T04:10:39.338998+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=58.4",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 5.505,
-  "last_updated": "2026-12-15T03:55:21.137170+00:00"
+  "last_price": 0.5397,
+  "last_updated": "2026-12-15T04:10:39.496002+00:00"
 }
