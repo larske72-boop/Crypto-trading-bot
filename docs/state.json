@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 549.7428757122952,
+  "balance_quote": 549.8255870758157,
   "positions": [
     {
       "side": "long",
@@ -22,11 +22,11 @@
     },
     {
       "side": "long",
-      "amount": 1123.7957000071451,
-      "entry_price": 0.122296,
-      "stop_loss": 0.12099265614454087,
-      "take_profit": 0.12425101578318869,
-      "opened_at": "2026-12-15T13:46:15.154640+00:00",
+      "amount": 1123.1198873170076,
+      "entry_price": 0.122388,
+      "stop_loss": 0.12110501052989206,
+      "take_profit": 0.12431248420516189,
+      "opened_at": "2026-12-15T14:01:36.798037+00:00",
       "symbol": "ADA/USD"
     }
   ],
@@ -113277,8 +113277,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=73.5",
       "pnl_quote": null,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1123.7957000071451,
+      "price": 0.122388,
+      "timestamp": "2026-12-15T14:01:29.605124+00:00",
+      "reason": "RSI overbought exit (73.9 > 72)",
+      "pnl_quote": 0.10338920440065635,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1123.1198873170076,
+      "price": 0.122388,
+      "timestamp": "2026-12-15T14:01:36.798049+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=73.9",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
     }
   ],
-  "last_price": 0.122296,
-  "last_updated": "2026-12-15T13:46:15.344681+00:00"
+  "last_price": 0.122388,
+  "last_updated": "2026-12-15T14:01:36.982971+00:00"
 }
