@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 525.063363214815,
+  "balance_quote": 528.5575408954837,
   "positions": [
     {
       "side": "long",
@@ -13,21 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 0.11923719279458594,
-      "entry_price": 1376.1,
-      "stop_loss": 1358.1165633853616,
-      "take_profit": 1403.0751549219574,
-      "opened_at": "2026-12-15T15:16:50.898185+00:00",
+      "amount": 0.11723214559057359,
+      "entry_price": 1408.95,
+      "stop_loss": 1388.7284369213476,
+      "take_profit": 1439.2823446179789,
+      "opened_at": "2026-12-15T18:17:51.225714+00:00",
       "symbol": "ETH/USD"
     },
     {
       "side": "long",
-      "amount": 176.79853568367824,
-      "entry_price": 0.74246,
-      "stop_loss": 0.7340013670545891,
-      "take_profit": 0.7551479494181164,
-      "opened_at": "2026-12-15T15:16:51.203600+00:00",
-      "symbol": "XRP/USD"
+      "amount": 3.310934232620169,
+      "entry_price": 39.91,
+      "stop_loss": 39.2622061906369,
+      "take_profit": 40.88169071404464,
+      "opened_at": "2026-12-15T18:17:51.518188+00:00",
+      "symbol": "LTC/USD"
     }
   ],
   "trade_log": [
@@ -113367,8 +113367,44 @@
       "reason": "RSI-herstel: laag=31.1 nu=34.2 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.11923719279458594,
+      "price": 1403.0751549219574,
+      "timestamp": "2026-12-15T18:17:41.621743+00:00",
+      "reason": "Take-profit geraakt (high=1414 >= 1403)",
+      "pnl_quote": 3.216441748093274,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 176.79853568367824,
+      "price": 0.7551479494181164,
+      "timestamp": "2026-12-15T18:17:42.822430+00:00",
+      "reason": "Take-profit geraakt (high=0.7568 >= 0.7551)",
+      "pnl_quote": 2.2432108779515545,
+      "symbol": "XRP/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.11723214559057359,
+      "price": 1408.95,
+      "timestamp": "2026-12-15T18:17:51.225726+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=72.7",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 3.310934232620169,
+      "price": 39.91,
+      "timestamp": "2026-12-15T18:17:51.518206+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=66.5",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
     }
   ],
-  "last_price": 0.74953,
-  "last_updated": "2026-12-15T18:02:43.190221+00:00"
+  "last_price": 39.91,
+  "last_updated": "2026-12-15T18:17:51.662547+00:00"
 }
