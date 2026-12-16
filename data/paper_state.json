@@ -1,7 +1,17 @@
 {
   "mode": "paper",
-  "balance_quote": 1031.5119219349142,
-  "positions": [],
+  "balance_quote": 825.2095375479314,
+  "positions": [
+    {
+      "side": "long",
+      "amount": 280.4660119186248,
+      "entry_price": 0.73557,
+      "stop_loss": 0.7267944969068775,
+      "take_profit": 0.7487332546396838,
+      "opened_at": "2026-12-16T09:44:41.879815+00:00",
+      "symbol": "XRP/USD"
+    }
+  ],
   "trade_log": [
     {
       "side": "buy",
@@ -113870,8 +113880,17 @@
       "reason": "Stop-loss geraakt (low=5.524 <= 5.549)",
       "pnl_quote": -1.1979080838797245,
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 280.4660119186248,
+      "price": 0.73557,
+      "timestamp": "2026-12-16T09:44:41.879833+00:00",
+      "reason": "RSI-herstel: laag=31.8 nu=38.0 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 43675.8,
-  "last_updated": "2026-12-16T09:29:28.648542+00:00"
+  "last_price": 0.73557,
+  "last_updated": "2026-12-16T09:44:42.076491+00:00"
 }
