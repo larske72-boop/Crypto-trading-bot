@@ -1,26 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 719.1128293883166,
-  "positions": [
-    {
-      "side": "long",
-      "amount": 0.0038816386277399713,
-      "entry_price": 44241.5,
-      "stop_loss": 43746.244660246884,
-      "take_profit": 44984.38300962967,
-      "opened_at": "2026-12-16T07:28:29.475578+00:00",
-      "symbol": "BTC/USD"
-    },
-    {
-      "side": "long",
-      "amount": 25.69511928854529,
-      "entry_price": 5.596,
-      "stop_loss": 5.549379936849963,
-      "take_profit": 5.665930094725055,
-      "opened_at": "2026-12-16T08:59:08.804306+00:00",
-      "symbol": "AVAX/USD"
-    }
-  ],
+  "balance_quote": 1031.5119219349142,
+  "positions": [],
   "trade_log": [
     {
       "side": "buy",
@@ -113871,8 +113852,26 @@
       "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
       "pnl_quote": -1.4061046441902931,
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0038816386277399713,
+      "price": 43746.244660246884,
+      "timestamp": "2026-12-16T09:29:16.651375+00:00",
+      "reason": "Stop-loss geraakt (low=4.333e+04 <= 4.375e+04)",
+      "pnl_quote": -1.9224022573801847,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 25.69511928854529,
+      "price": 5.549379936849963,
+      "timestamp": "2026-12-16T09:29:17.875237+00:00",
+      "reason": "Stop-loss geraakt (low=5.524 <= 5.549)",
+      "pnl_quote": -1.1979080838797245,
+      "symbol": "AVAX/USD"
     }
   ],
-  "last_price": 44158.4,
-  "last_updated": "2026-12-16T09:14:24.504845+00:00"
+  "last_price": 43675.8,
+  "last_updated": "2026-12-16T09:29:28.648542+00:00"
 }
