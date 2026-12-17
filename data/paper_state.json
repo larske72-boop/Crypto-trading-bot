@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 583.3324859846691,
+  "balance_quote": 583.2701263303734,
   "positions": [
     {
       "side": "long",
@@ -13,20 +13,20 @@
     },
     {
       "side": "long",
-      "amount": 1459.802696079321,
-      "entry_price": 0.124874,
-      "stop_loss": 0.12375917770709832,
-      "take_profit": 0.1265462334393525,
-      "opened_at": "2026-12-17T07:58:03.194078+00:00",
+      "amount": 1458.0819985780245,
+      "entry_price": 0.125008,
+      "stop_loss": 0.12392965993608372,
+      "take_profit": 0.12662551009587444,
+      "opened_at": "2026-12-17T08:13:22.247494+00:00",
       "symbol": "ADA/USD"
     },
     {
       "side": "long",
-      "amount": 192.79639546828744,
-      "entry_price": 0.75641,
-      "stop_loss": 0.7516373867502975,
-      "take_profit": 0.7635689198745538,
-      "opened_at": "2026-12-17T07:58:03.495315+00:00",
+      "amount": 193.16394651219827,
+      "entry_price": 0.75489,
+      "stop_loss": 0.7500924480757615,
+      "take_profit": 0.7620863278863577,
+      "opened_at": "2026-12-17T08:13:22.635131+00:00",
       "symbol": "XRP/USD"
     }
   ],
@@ -114645,8 +114645,44 @@
       "reason": "Trend omhoog: EMA5>13, RSI=86.2",
       "pnl_quote": null,
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1459.802696079321,
+      "price": 0.125008,
+      "timestamp": "2026-12-17T08:13:12.655876+00:00",
+      "reason": "RSI overbought exit (76.5 > 72)",
+      "pnl_quote": 0.1956135612746266,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 192.79639546828744,
+      "price": 0.75489,
+      "timestamp": "2026-12-17T08:13:13.757049+00:00",
+      "reason": "RSI overbought exit (77.7 > 72)",
+      "pnl_quote": -0.29305052111180885,
+      "symbol": "XRP/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1458.0819985780245,
+      "price": 0.125008,
+      "timestamp": "2026-12-17T08:13:22.247504+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=76.5",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 193.16394651219827,
+      "price": 0.75489,
+      "timestamp": "2026-12-17T08:13:22.635147+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=77.7",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 0.75641,
-  "last_updated": "2026-12-17T07:58:03.645353+00:00"
+  "last_price": 0.75489,
+  "last_updated": "2026-12-17T08:13:22.826359+00:00"
 }
