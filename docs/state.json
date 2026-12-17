@@ -1,33 +1,33 @@
 {
   "mode": "paper",
-  "balance_quote": 539.5768292987453,
+  "balance_quote": 540.5798124443847,
   "positions": [
     {
       "side": "long",
-      "amount": 1642.2954569489045,
-      "entry_price": 0.12834,
-      "stop_loss": 0.12706750220022883,
-      "take_profit": 0.13024874669965675,
-      "opened_at": "2026-12-17T11:46:27.602407+00:00",
+      "amount": 1631.3910075564193,
+      "entry_price": 0.129438,
+      "stop_loss": 0.12803563198096365,
+      "take_profit": 0.1315415520285545,
+      "opened_at": "2026-12-17T12:01:40.732929+00:00",
       "symbol": "ADA/USD"
     },
     {
       "side": "long",
-      "amount": 4.121675853235344,
-      "entry_price": 40.91,
-      "stop_loss": 40.42018095501885,
-      "take_profit": 41.64472856747172,
-      "opened_at": "2026-12-17T11:46:27.909704+00:00",
+      "amount": 4.128328235309634,
+      "entry_price": 40.92,
+      "stop_loss": 40.432362859319426,
+      "take_profit": 41.651455711020866,
+      "opened_at": "2026-12-17T12:01:41.002961+00:00",
       "symbol": "LTC/USD"
     },
     {
       "side": "long",
-      "amount": 0.09433953011769262,
-      "entry_price": 1429.88,
-      "stop_loss": 1416.0729382817567,
-      "take_profit": 1450.5905925773654,
-      "opened_at": "2026-12-17T11:46:28.198899+00:00",
-      "symbol": "ETH/USD"
+      "amount": 238.0989307806487,
+      "entry_price": 0.5676,
+      "stop_loss": 0.5609050361958786,
+      "take_profit": 0.5776424457061821,
+      "opened_at": "2026-12-17T12:01:41.271554+00:00",
+      "symbol": "DOT/USD"
     }
   ],
   "trade_log": [
@@ -115113,8 +115113,62 @@
       "reason": "Trend omhoog: EMA5>13, RSI=72.1",
       "pnl_quote": null,
       "symbol": "ETH/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1642.2954569489045,
+      "price": 0.129371,
+      "timestamp": "2026-12-17T12:01:28.744267+00:00",
+      "reason": "RSI overbought exit (87.1 > 72)",
+      "pnl_quote": 1.6932066161143098,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 4.121675853235344,
+      "price": 40.92,
+      "timestamp": "2026-12-17T12:01:29.988685+00:00",
+      "reason": "RSI overbought exit (78.2 > 72)",
+      "pnl_quote": 0.04121675853238571,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.09433953011769262,
+      "price": 1432.26,
+      "timestamp": "2026-12-17T12:01:31.139021+00:00",
+      "reason": "RSI overbought exit (73.4 > 72)",
+      "pnl_quote": 0.22452808168009142,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1631.3910075564193,
+      "price": 0.129438,
+      "timestamp": "2026-12-17T12:01:40.732941+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=87.3",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 4.128328235309634,
+      "price": 40.92,
+      "timestamp": "2026-12-17T12:01:41.002978+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=78.2",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 238.0989307806487,
+      "price": 0.5676,
+      "timestamp": "2026-12-17T12:01:41.271574+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=77.8",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 1429.88,
-  "last_updated": "2026-12-17T11:46:28.343824+00:00"
+  "last_price": 0.5676,
+  "last_updated": "2026-12-17T12:01:41.405499+00:00"
 }
