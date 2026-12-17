@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 559.1472479260748,
+  "balance_quote": 559.2141253033567,
   "positions": [
     {
       "side": "long",
@@ -22,12 +22,12 @@
     },
     {
       "side": "long",
-      "amount": 0.10071894168955658,
-      "entry_price": 1387.89,
-      "stop_loss": 1372.2042390168747,
-      "take_profit": 1411.418641474688,
-      "opened_at": "2026-12-17T02:05:12.980782+00:00",
-      "symbol": "ETH/USD"
+      "amount": 256.75579674166977,
+      "entry_price": 0.5445,
+      "stop_loss": 0.5370437621451256,
+      "take_profit": 0.5556843567823114,
+      "opened_at": "2026-12-17T02:20:18.176567+00:00",
+      "symbol": "DOT/USD"
     }
   ],
   "trade_log": [
@@ -114429,8 +114429,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=75.7",
       "pnl_quote": null,
       "symbol": "ETH/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.10071894168955658,
+      "price": 1388.72,
+      "timestamp": "2026-12-17T02:20:10.889038+00:00",
+      "reason": "RSI overbought exit (76.2 > 72)",
+      "pnl_quote": 0.08359672160233345,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 256.75579674166977,
+      "price": 0.5445,
+      "timestamp": "2026-12-17T02:20:18.176577+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=76.7",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 1387.89,
-  "last_updated": "2026-12-17T02:05:13.155496+00:00"
+  "last_price": 0.5445,
+  "last_updated": "2026-12-17T02:20:18.336374+00:00"
 }
