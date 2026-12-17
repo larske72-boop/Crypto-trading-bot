@@ -1,25 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 569.6004095241972,
+  "balance_quote": 583.8744876113581,
   "positions": [
-    {
-      "side": "long",
-      "amount": 0.1426542761010419,
-      "entry_price": 1486.05,
-      "stop_loss": 1460.8094345073937,
-      "take_profit": 1523.9108482389095,
-      "opened_at": "2026-12-17T15:04:08.224838+00:00",
-      "symbol": "ETH/USD"
-    },
-    {
-      "side": "long",
-      "amount": 22.49991503813766,
-      "entry_price": 6.03,
-      "stop_loss": 5.969478762015904,
-      "take_profit": 6.120781856976144,
-      "opened_at": "2026-12-17T15:04:08.957406+00:00",
-      "symbol": "AVAX/USD"
-    },
     {
       "side": "long",
       "amount": 244.37978785146615,
@@ -28,6 +10,24 @@
       "take_profit": 0.5962377337838617,
       "opened_at": "2026-12-17T15:19:15.621471+00:00",
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "long",
+      "amount": 0.12524679085024773,
+      "entry_price": 1456.81,
+      "stop_loss": 1431.0161019533198,
+      "take_profit": 1495.50084707002,
+      "opened_at": "2026-12-17T15:34:39.733905+00:00",
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "long",
+      "amount": 190.22182795928836,
+      "entry_price": 0.76736,
+      "stop_loss": 0.7568120754487616,
+      "take_profit": 0.7831818868268577,
+      "opened_at": "2026-12-17T15:34:40.122403+00:00",
+      "symbol": "XRP/USD"
     }
   ],
   "trade_log": [
@@ -115563,8 +115563,44 @@
       "reason": "Trend omhoog: EMA5>13, RSI=75.2",
       "pnl_quote": null,
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.1426542761010419,
+      "price": 1460.8094345073937,
+      "timestamp": "2026-12-17T15:34:28.965387+00:00",
+      "reason": "Stop-loss geraakt (low=1457 <= 1461)",
+      "pnl_quote": -3.6006745987286877,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 22.49991503813766,
+      "price": 5.969478762015904,
+      "timestamp": "2026-12-17T15:34:30.148298+00:00",
+      "reason": "Stop-loss geraakt (low=5.945 <= 5.969)",
+      "pnl_quote": -1.3617227126450757,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.12524679085024773,
+      "price": 1456.81,
+      "timestamp": "2026-12-17T15:34:39.733918+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=60.1",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 190.22182795928836,
+      "price": 0.76736,
+      "timestamp": "2026-12-17T15:34:40.122424+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=55.3",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 0.5827,
-  "last_updated": "2026-12-17T15:19:15.756077+00:00"
+  "last_price": 0.76736,
+  "last_updated": "2026-12-17T15:34:40.314022+00:00"
 }
