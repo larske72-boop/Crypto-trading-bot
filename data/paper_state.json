@@ -1,32 +1,32 @@
 {
   "mode": "paper",
-  "balance_quote": 540.5798124443847,
+  "balance_quote": 541.462994693609,
   "positions": [
     {
       "side": "long",
-      "amount": 1631.3910075564193,
-      "entry_price": 0.129438,
-      "stop_loss": 0.12803563198096365,
-      "take_profit": 0.1315415520285545,
-      "opened_at": "2026-12-17T12:01:40.732929+00:00",
+      "amount": 1627.5305085696887,
+      "entry_price": 0.129957,
+      "stop_loss": 0.12851546878299427,
+      "take_profit": 0.13211929682550855,
+      "opened_at": "2026-12-17T12:16:42.074179+00:00",
       "symbol": "ADA/USD"
     },
     {
       "side": "long",
-      "amount": 4.128328235309634,
-      "entry_price": 40.92,
-      "stop_loss": 40.432362859319426,
-      "take_profit": 41.651455711020866,
-      "opened_at": "2026-12-17T12:01:41.002961+00:00",
+      "amount": 4.117965097146575,
+      "entry_price": 41.09,
+      "stop_loss": 40.58372657347215,
+      "take_profit": 41.849410139791786,
+      "opened_at": "2026-12-17T12:16:42.314141+00:00",
       "symbol": "LTC/USD"
     },
     {
       "side": "long",
-      "amount": 238.0989307806487,
-      "entry_price": 0.5676,
-      "stop_loss": 0.5609050361958786,
-      "take_profit": 0.5776424457061821,
-      "opened_at": "2026-12-17T12:01:41.271554+00:00",
+      "amount": 238.44591980518274,
+      "entry_price": 0.5677,
+      "stop_loss": 0.5612165325755852,
+      "take_profit": 0.5774252011366221,
+      "opened_at": "2026-12-17T12:16:42.545675+00:00",
       "symbol": "DOT/USD"
     }
   ],
@@ -115167,8 +115167,62 @@
       "reason": "Trend omhoog: EMA5>13, RSI=77.8",
       "pnl_quote": null,
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1631.3910075564193,
+      "price": 0.129963,
+      "timestamp": "2026-12-17T12:16:30.074085+00:00",
+      "reason": "RSI overbought exit (88.8 > 72)",
+      "pnl_quote": 0.8564802789671262,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 4.128328235309634,
+      "price": 41.09,
+      "timestamp": "2026-12-17T12:16:31.285666+00:00",
+      "reason": "RSI overbought exit (80.7 > 72)",
+      "pnl_quote": 0.7018158000026347,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 238.0989307806487,
+      "price": 0.5683,
+      "timestamp": "2026-12-17T12:16:32.494203+00:00",
+      "reason": "RSI overbought exit (78.7 > 72)",
+      "pnl_quote": 0.16666925154646606,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1627.5305085696887,
+      "price": 0.129957,
+      "timestamp": "2026-12-17T12:16:42.074191+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=88.8",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 4.117965097146575,
+      "price": 41.09,
+      "timestamp": "2026-12-17T12:16:42.314162+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=80.7",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 238.44591980518274,
+      "price": 0.5677,
+      "timestamp": "2026-12-17T12:16:42.545691+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=78.0",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 0.5676,
-  "last_updated": "2026-12-17T12:01:41.405499+00:00"
+  "last_price": 0.5677,
+  "last_updated": "2026-12-17T12:16:42.660184+00:00"
 }
