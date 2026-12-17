@@ -1,24 +1,33 @@
 {
   "mode": "paper",
-  "balance_quote": 727.7624350225625,
+  "balance_quote": 542.6979507198804,
   "positions": [
     {
       "side": "long",
-      "amount": 316.7096608281261,
-      "entry_price": 0.5717,
-      "stop_loss": 0.5651684904254297,
-      "take_profit": 0.5814972643618553,
-      "opened_at": "2026-12-17T13:48:52.236468+00:00",
+      "amount": 0.1426542761010419,
+      "entry_price": 1486.05,
+      "stop_loss": 1460.8094345073937,
+      "take_profit": 1523.9108482389095,
+      "opened_at": "2026-12-17T15:04:08.224838+00:00",
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "long",
+      "amount": 290.5484145964753,
+      "entry_price": 0.5837,
+      "stop_loss": 0.5749787157144037,
+      "take_profit": 0.5967819264283944,
+      "opened_at": "2026-12-17T15:04:08.603644+00:00",
       "symbol": "DOT/USD"
     },
     {
       "side": "long",
-      "amount": 0.100882465421624,
-      "entry_price": 1446.35,
-      "stop_loss": 1432.3578442950914,
-      "take_profit": 1467.3382335573626,
-      "opened_at": "2026-12-17T14:18:02.071777+00:00",
-      "symbol": "ETH/USD"
+      "amount": 22.49991503813766,
+      "entry_price": 6.03,
+      "stop_loss": 5.969478762015904,
+      "take_profit": 6.120781856976144,
+      "opened_at": "2026-12-17T15:04:08.957406+00:00",
+      "symbol": "AVAX/USD"
     }
   ],
   "trade_log": [
@@ -115491,8 +115500,53 @@
       "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
       "pnl_quote": -0.41370978262904146,
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 316.7096608281261,
+      "price": 0.5814972643618553,
+      "timestamp": "2026-12-17T15:03:57.459132+00:00",
+      "reason": "Take-profit geraakt (high=0.5857 >= 0.5815)",
+      "pnl_quote": 3.102888273086677,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.100882465421624,
+      "price": 1467.3382335573626,
+      "timestamp": "2026-12-17T15:03:58.467481+00:00",
+      "reason": "Take-profit geraakt (high=1491 >= 1467)",
+      "pnl_quote": 2.1173447461115984,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.1426542761010419,
+      "price": 1486.05,
+      "timestamp": "2026-12-17T15:04:08.224847+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=85.1",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 290.5484145964753,
+      "price": 0.5837,
+      "timestamp": "2026-12-17T15:04:08.603663+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=81.2",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 22.49991503813766,
+      "price": 6.03,
+      "timestamp": "2026-12-17T15:04:08.957425+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=76.3",
+      "pnl_quote": null,
+      "symbol": "AVAX/USD"
     }
   ],
-  "last_price": 45259.8,
-  "last_updated": "2026-12-17T14:48:46.112851+00:00"
+  "last_price": 6.03,
+  "last_updated": "2026-12-17T15:04:09.110685+00:00"
 }
