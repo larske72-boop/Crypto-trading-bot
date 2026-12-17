@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 579.4013219054069,
+  "balance_quote": 578.1229174197122,
   "positions": [
     {
       "side": "long",
@@ -22,12 +22,12 @@
     },
     {
       "side": "long",
-      "amount": 3.551123571374154,
-      "entry_price": 40.79,
-      "stop_loss": 40.04657236396249,
-      "take_profit": 41.90514145405626,
-      "opened_at": "2026-12-17T13:48:52.552221+00:00",
-      "symbol": "LTC/USD"
+      "amount": 24.335869566413212,
+      "entry_price": 5.939,
+      "stop_loss": 5.901075784163518,
+      "take_profit": 5.995886323754723,
+      "opened_at": "2026-12-17T14:04:06.751172+00:00",
+      "symbol": "AVAX/USD"
     }
   ],
   "trade_log": [
@@ -115455,8 +115455,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=50.3",
       "pnl_quote": null,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 3.551123571374154,
+      "price": 40.34,
+      "timestamp": "2026-12-17T14:03:59.537372+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -1.5980056071183526,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 24.335869566413212,
+      "price": 5.939,
+      "timestamp": "2026-12-17T14:04:06.751184+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=59.0",
+      "pnl_quote": null,
+      "symbol": "AVAX/USD"
     }
   ],
-  "last_price": 40.79,
-  "last_updated": "2026-12-17T13:48:52.705132+00:00"
+  "last_price": 5.939,
+  "last_updated": "2026-12-17T14:04:06.946998+00:00"
 }
