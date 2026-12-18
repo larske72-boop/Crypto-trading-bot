@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 723.7449134591172,
+  "balance_quote": 578.9959307672938,
   "positions": [
     {
       "side": "long",
@@ -19,6 +19,15 @@
       "take_profit": 0.7733034609284263,
       "opened_at": "2026-12-18T02:51:33.360858+00:00",
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "long",
+      "amount": 2.610912386216152,
+      "entry_price": 55.44,
+      "stop_loss": 54.8115500363347,
+      "take_profit": 56.38267494549794,
+      "opened_at": "2026-12-18T03:37:13.684083+00:00",
+      "symbol": "SOL/USD"
     }
   ],
   "trade_log": [
@@ -115851,8 +115860,17 @@
       "reason": "RSI-herstel: laag=26.7 nu=33.7 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 2.610912386216152,
+      "price": 55.44,
+      "timestamp": "2026-12-18T03:37:13.684097+00:00",
+      "reason": "RSI-herstel: laag=17.7 nu=32.7 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "SOL/USD"
     }
   ],
-  "last_price": 44485.0,
-  "last_updated": "2026-12-18T03:21:50.249652+00:00"
+  "last_price": 55.44,
+  "last_updated": "2026-12-18T03:37:13.879018+00:00"
 }
