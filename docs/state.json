@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 609.3583289131747,
+  "balance_quote": 904.6811418238965,
   "positions": [
     {
       "side": "long",
@@ -10,24 +10,6 @@
       "take_profit": 42.316683894018546,
       "opened_at": "2026-12-17T16:20:01.684732+00:00",
       "symbol": "LTC/USD"
-    },
-    {
-      "side": "long",
-      "amount": 249.20254446321474,
-      "entry_price": 0.5835,
-      "stop_loss": 0.5774716256874391,
-      "take_profit": 0.5925425614688413,
-      "opened_at": "2026-12-18T01:50:49.677554+00:00",
-      "symbol": "DOT/USD"
-    },
-    {
-      "side": "long",
-      "amount": 1184.8305053726904,
-      "entry_price": 0.128575,
-      "stop_loss": 0.1271560215088819,
-      "take_profit": 0.13070346773667718,
-      "opened_at": "2026-12-18T02:20:59.191721+00:00",
-      "symbol": "ADA/USD"
     }
   ],
   "trade_log": [
@@ -115833,8 +115815,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=42.5",
       "pnl_quote": null,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 249.20254446321474,
+      "price": 0.5774716256874391,
+      "timestamp": "2026-12-18T02:36:14.837295+00:00",
+      "reason": "Stop-loss geraakt (low=0.5765 <= 0.5775)",
+      "pnl_quote": -1.5022862176668355,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1184.8305053726904,
+      "price": 0.127795,
+      "timestamp": "2026-12-18T02:36:16.022979+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.9241677941907085,
+      "symbol": "ADA/USD"
     }
   ],
-  "last_price": 0.128575,
-  "last_updated": "2026-12-18T02:20:59.363672+00:00"
+  "last_price": 44418.2,
+  "last_updated": "2026-12-18T02:36:25.633956+00:00"
 }
