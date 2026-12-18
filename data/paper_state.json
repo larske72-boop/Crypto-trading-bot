@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 615.1785910950924,
+  "balance_quote": 615.7787653303072,
   "positions": [
     {
       "side": "long",
@@ -22,11 +22,11 @@
     },
     {
       "side": "long",
-      "amount": 2.6793492643514485,
-      "entry_price": 57.4,
-      "stop_loss": 56.588300900236206,
-      "take_profit": 58.61754864964569,
-      "opened_at": "2026-12-18T18:13:09.120646+00:00",
+      "amount": 2.6684813890202257,
+      "entry_price": 57.69,
+      "stop_loss": 56.89347081026902,
+      "take_profit": 58.88479378459646,
+      "opened_at": "2026-12-18T18:28:32.222077+00:00",
       "symbol": "SOL/USD"
     }
   ],
@@ -116229,8 +116229,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=71.1",
       "pnl_quote": null,
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 2.6793492643514485,
+      "price": 57.68,
+      "timestamp": "2026-12-18T18:28:25.026961+00:00",
+      "reason": "RSI overbought exit (74.2 > 72)",
+      "pnl_quote": 0.7502177940184254,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 2.6684813890202257,
+      "price": 57.69,
+      "timestamp": "2026-12-18T18:28:32.222089+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=74.3",
+      "pnl_quote": null,
+      "symbol": "SOL/USD"
     }
   ],
-  "last_price": 57.4,
-  "last_updated": "2026-12-18T18:13:09.257914+00:00"
+  "last_price": 57.69,
+  "last_updated": "2026-12-18T18:28:32.356644+00:00"
 }
