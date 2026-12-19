@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 622.3113152458088,
+  "balance_quote": 616.6945871398693,
   "positions": [
     {
       "side": "long",
@@ -13,21 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 0.0031516591037236393,
-      "entry_price": 47161.5,
-      "stop_loss": 46860.603390791155,
-      "take_profit": 47612.844913813264,
-      "opened_at": "2026-12-19T11:16:49.836152+00:00",
-      "symbol": "BTC/USD"
-    },
-    {
-      "side": "long",
       "amount": 25.338408601213715,
       "entry_price": 6.14,
       "stop_loss": 6.111698088148609,
       "take_profit": 6.182452867777086,
       "opened_at": "2026-12-19T13:38:33.210776+00:00",
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "long",
+      "amount": 1152.0283257985425,
+      "entry_price": 0.133828,
+      "stop_loss": 0.13302810720354624,
+      "take_profit": 0.13502783919468064,
+      "opened_at": "2026-12-19T16:09:51.241035+00:00",
+      "symbol": "ADA/USD"
     }
   ],
   "trade_log": [
@@ -117039,8 +117039,26 @@
       "reason": "RSI-herstel: laag=29.6 nu=37.9 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0031516591037236393,
+      "price": 47136.1,
+      "timestamp": "2026-12-19T16:09:43.139480+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.08005214123457449,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1152.0283257985425,
+      "price": 0.133828,
+      "timestamp": "2026-12-19T16:09:51.241046+00:00",
+      "reason": "RSI-herstel: laag=29.3 nu=42.9 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
     }
   ],
-  "last_price": 6.143,
-  "last_updated": "2026-12-19T15:54:33.564446+00:00"
+  "last_price": 0.133828,
+  "last_updated": "2026-12-19T16:09:51.417294+00:00"
 }
