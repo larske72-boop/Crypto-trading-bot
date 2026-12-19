@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 627.6562186790278,
+  "balance_quote": 591.3415098941975,
   "positions": [
-    {
-      "side": "long",
-      "amount": 0.0029345563635142058,
-      "entry_price": 47004.0,
-      "stop_loss": 46374.885548537044,
-      "take_profit": 47947.671677194434,
-      "opened_at": "2026-12-19T02:26:26.614369+00:00",
-      "symbol": "BTC/USD"
-    },
     {
       "side": "long",
       "amount": 2.617597786725068,
@@ -22,12 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 0.0995957211758459,
-      "entry_price": 1575.51,
-      "stop_loss": 1560.1564927476797,
-      "take_profit": 1598.5402608784802,
-      "opened_at": "2026-12-19T07:58:12.908393+00:00",
+      "amount": 0.11678983608586138,
+      "entry_price": 1582.28,
+      "stop_loss": 1566.1838434748308,
+      "take_profit": 1606.424234787754,
+      "opened_at": "2026-12-19T08:13:37.222779+00:00",
       "symbol": "ETH/USD"
+    },
+    {
+      "side": "long",
+      "amount": 184.96994328806045,
+      "entry_price": 0.79924,
+      "stop_loss": 0.7929088679775376,
+      "take_profit": 0.8087366980336934,
+      "opened_at": "2026-12-19T08:13:37.491761+00:00",
+      "symbol": "XRP/USD"
     }
   ],
   "trade_log": [
@@ -116823,8 +116823,44 @@
       "reason": "Trend omhoog: EMA5>13, RSI=73.4",
       "pnl_quote": null,
       "symbol": "ETH/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0029345563635142058,
+      "price": 47284.3,
+      "timestamp": "2026-12-19T08:13:26.259077+00:00",
+      "reason": "RSI overbought exit (74.7 > 72)",
+      "pnl_quote": 0.822556148693053,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0995957211758459,
+      "price": 1581.96,
+      "timestamp": "2026-12-19T08:13:28.801011+00:00",
+      "reason": "RSI overbought exit (78.0 > 72)",
+      "pnl_quote": 0.6423924015842033,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.11678983608586138,
+      "price": 1582.28,
+      "timestamp": "2026-12-19T08:13:37.222791+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=78.2",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 184.96994328806045,
+      "price": 0.79924,
+      "timestamp": "2026-12-19T08:13:37.491775+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=72.9",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 1575.51,
-  "last_updated": "2026-12-19T07:58:13.045541+00:00"
+  "last_price": 0.79924,
+  "last_updated": "2026-12-19T08:13:37.625170+00:00"
 }
