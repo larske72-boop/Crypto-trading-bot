@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 616.248488837883,
+  "balance_quote": 587.3039742113111,
   "positions": [
-    {
-      "side": "long",
-      "amount": 1095.2650022448358,
-      "entry_price": 0.129858,
-      "stop_loss": 0.128012133941283,
-      "take_profit": 0.13262679908807554,
-      "opened_at": "2026-12-18T16:42:40.135690+00:00",
-      "symbol": "ADA/USD"
-    },
     {
       "side": "long",
       "amount": 0.09933010985202252,
@@ -22,11 +13,20 @@
     },
     {
       "side": "long",
-      "amount": 2.660371649274232,
-      "entry_price": 57.91,
-      "stop_loss": 57.20889022101347,
-      "take_profit": 58.961664668479784,
-      "opened_at": "2026-12-18T19:06:33.969240+00:00",
+      "amount": 1385.203154390994,
+      "entry_price": 0.132495,
+      "stop_loss": 0.13120972870488376,
+      "take_profit": 0.13442290694267436,
+      "opened_at": "2026-12-19T00:32:48.599226+00:00",
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "long",
+      "amount": 2.4991658477077068,
+      "entry_price": 58.75,
+      "stop_loss": 58.01929553635781,
+      "take_profit": 59.84605669546329,
+      "opened_at": "2026-12-19T00:32:48.959287+00:00",
       "symbol": "SOL/USD"
     }
   ],
@@ -116301,8 +116301,44 @@
       "reason": "Trend omhoog: EMA5>13, RSI=76.7",
       "pnl_quote": null,
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1095.2650022448358,
+      "price": 0.132495,
+      "timestamp": "2026-12-19T00:32:37.801058+00:00",
+      "reason": "RSI overbought exit (73.2 > 72)",
+      "pnl_quote": 2.8882138109196376,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 2.660371649274232,
+      "price": 58.75,
+      "timestamp": "2026-12-19T00:32:40.029731+00:00",
+      "reason": "RSI overbought exit (74.3 > 72)",
+      "pnl_quote": 2.2347121853903786,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1385.203154390994,
+      "price": 0.132495,
+      "timestamp": "2026-12-19T00:32:48.599236+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=73.2",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 2.4991658477077068,
+      "price": 58.75,
+      "timestamp": "2026-12-19T00:32:48.959301+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=74.3",
+      "pnl_quote": null,
+      "symbol": "SOL/USD"
     }
   ],
-  "last_price": 58.03,
-  "last_updated": "2026-12-19T00:17:30.759283+00:00"
+  "last_price": 58.75,
+  "last_updated": "2026-12-19T00:32:49.248928+00:00"
 }
