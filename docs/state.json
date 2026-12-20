@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 778.282219744506,
+  "balance_quote": 622.6257757956048,
   "positions": [
     {
       "side": "long",
@@ -19,6 +19,15 @@
       "take_profit": 0.6021211255024439,
       "opened_at": "2026-12-20T08:31:19.936753+00:00",
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "long",
+      "amount": 0.10038724328558794,
+      "entry_price": 1550.56,
+      "stop_loss": 1541.209956151692,
+      "take_profit": 1564.5850657724618,
+      "opened_at": "2026-12-20T10:32:56.837604+00:00",
+      "symbol": "ETH/USD"
     }
   ],
   "trade_log": [
@@ -117381,8 +117390,17 @@
       "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
       "pnl_quote": -0.21684102323789034,
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.10038724328558794,
+      "price": 1550.56,
+      "timestamp": "2026-12-20T10:32:56.837616+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=53.6",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
     }
   ],
-  "last_price": 46284.4,
-  "last_updated": "2026-12-20T10:17:57.536516+00:00"
+  "last_price": 1550.56,
+  "last_updated": "2026-12-20T10:32:56.953056+00:00"
 }
