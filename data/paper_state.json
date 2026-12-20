@@ -1,33 +1,33 @@
 {
   "mode": "paper",
-  "balance_quote": 551.8916322648707,
+  "balance_quote": 551.4999948018785,
   "positions": [
     {
       "side": "long",
-      "amount": 3.519717042505553,
-      "entry_price": 61.25,
-      "stop_loss": 60.62736421628658,
-      "take_profit": 62.18395367557014,
-      "opened_at": "2026-12-20T13:34:06.722450+00:00",
+      "amount": 3.5247003512677333,
+      "entry_price": 61.12,
+      "stop_loss": 60.42682779468614,
+      "take_profit": 62.15975830797079,
+      "opened_at": "2026-12-20T13:49:11.916902+00:00",
       "symbol": "SOL/USD"
     },
     {
       "side": "long",
-      "amount": 1277.5931721109398,
-      "entry_price": 0.134993,
-      "stop_loss": 0.13397249317159507,
-      "take_profit": 0.1365237602426074,
-      "opened_at": "2026-12-20T13:34:07.086528+00:00",
-      "symbol": "ADA/USD"
+      "amount": 3.931198639954084,
+      "entry_price": 43.84,
+      "stop_loss": 43.429680697951824,
+      "take_profit": 44.455478953072266,
+      "opened_at": "2026-12-20T13:49:12.151243+00:00",
+      "symbol": "LTC/USD"
     },
     {
       "side": "long",
-      "amount": 172.97641550852225,
-      "entry_price": 0.79764,
-      "stop_loss": 0.7912556209156241,
-      "take_profit": 0.8072165686265639,
-      "opened_at": "2026-12-20T13:34:07.418265+00:00",
-      "symbol": "XRP/USD"
+      "amount": 1021.4930186589241,
+      "entry_price": 0.134974,
+      "stop_loss": 0.13387738385427472,
+      "take_profit": 0.13661892421858796,
+      "opened_at": "2026-12-20T13:49:12.377738+00:00",
+      "symbol": "ADA/USD"
     }
   ],
   "trade_log": [
@@ -117561,8 +117561,62 @@
       "reason": "Trend omhoog: EMA5>13, RSI=83.4",
       "pnl_quote": null,
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 3.519717042505553,
+      "price": 61.13,
+      "timestamp": "2026-12-20T13:48:59.913171+00:00",
+      "reason": "RSI overbought exit (80.2 > 72)",
+      "pnl_quote": -0.42236604510065945,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1277.5931721109398,
+      "price": 0.134974,
+      "timestamp": "2026-12-20T13:49:01.118860+00:00",
+      "reason": "RSI overbought exit (83.1 > 72)",
+      "pnl_quote": -0.024274270270097986,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 172.97641550852225,
+      "price": 0.7958,
+      "timestamp": "2026-12-20T13:49:02.310098+00:00",
+      "reason": "RSI overbought exit (77.4 > 72)",
+      "pnl_quote": -0.31827660453569706,
+      "symbol": "XRP/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 3.5247003512677333,
+      "price": 61.12,
+      "timestamp": "2026-12-20T13:49:11.916911+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=80.1",
+      "pnl_quote": null,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 3.931198639954084,
+      "price": 43.84,
+      "timestamp": "2026-12-20T13:49:12.151258+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=85.2",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1021.4930186589241,
+      "price": 0.134974,
+      "timestamp": "2026-12-20T13:49:12.377754+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=83.1",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
     }
   ],
-  "last_price": 0.79764,
-  "last_updated": "2026-12-20T13:34:08.027326+00:00"
+  "last_price": 0.134974,
+  "last_updated": "2026-12-20T13:49:12.488115+00:00"
 }
