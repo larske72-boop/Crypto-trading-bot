@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 548.8496489536997,
+  "balance_quote": 855.748677140597,
   "positions": [
     {
       "side": "long",
@@ -10,24 +10,6 @@
       "take_profit": 44.26333105787086,
       "opened_at": "2026-12-20T14:04:37.320997+00:00",
       "symbol": "LTC/USD"
-    },
-    {
-      "side": "long",
-      "amount": 2.8443700712774653,
-      "entry_price": 60.3,
-      "stop_loss": 59.25734501520341,
-      "take_profit": 61.863982477194874,
-      "opened_at": "2026-12-20T14:04:37.585997+00:00",
-      "symbol": "SOL/USD"
-    },
-    {
-      "side": "long",
-      "amount": 1033.2026553498408,
-      "entry_price": 0.132803,
-      "stop_loss": 0.1310791854689446,
-      "take_profit": 0.13538872179658312,
-      "opened_at": "2026-12-20T14:04:37.846712+00:00",
-      "symbol": "ADA/USD"
     }
   ],
   "trade_log": [
@@ -117669,8 +117651,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=48.5",
       "pnl_quote": null,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 2.8443700712774653,
+      "price": 59.92,
+      "timestamp": "2026-12-20T14:49:43.050467+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -1.0808606270854284,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1033.2026553498408,
+      "price": 0.132079,
+      "timestamp": "2026-12-20T14:49:44.136722+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.7480387224732965,
+      "symbol": "ADA/USD"
     }
   ],
-  "last_price": 0.132518,
-  "last_updated": "2026-12-20T14:34:51.923545+00:00"
+  "last_price": 46196.9,
+  "last_updated": "2026-12-20T14:49:53.870811+00:00"
 }
