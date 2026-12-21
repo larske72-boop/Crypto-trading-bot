@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 844.7812267667603,
+  "balance_quote": 540.6599851307266,
   "positions": [
     {
       "side": "long",
@@ -10,6 +10,24 @@
       "take_profit": 45914.94928654687,
       "opened_at": "2026-12-21T09:01:08.241955+00:00",
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 0.11286020771211996,
+      "entry_price": 1497.04,
+      "stop_loss": 1482.4093105087213,
+      "take_profit": 1518.9860342369177,
+      "opened_at": "2026-12-21T09:16:29.963910+00:00",
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "long",
+      "amount": 177.35162804597857,
+      "entry_price": 0.76213,
+      "stop_loss": 0.7571077904606316,
+      "take_profit": 0.7696633143090527,
+      "opened_at": "2026-12-21T09:16:30.329294+00:00",
+      "symbol": "XRP/USD"
     }
   ],
   "trade_log": [
@@ -118029,8 +118047,26 @@
       "reason": "RSI-herstel: laag=29.4 nu=34.6 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.11286020771211996,
+      "price": 1497.04,
+      "timestamp": "2026-12-21T09:16:29.963925+00:00",
+      "reason": "RSI-herstel: laag=22.9 nu=36.2 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 177.35162804597857,
+      "price": 0.76213,
+      "timestamp": "2026-12-21T09:16:30.329318+00:00",
+      "reason": "RSI-herstel: laag=23.6 nu=33.8 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 45338.0,
-  "last_updated": "2026-12-21T09:01:08.381438+00:00"
+  "last_price": 0.76213,
+  "last_updated": "2026-12-21T09:16:30.508113+00:00"
 }
