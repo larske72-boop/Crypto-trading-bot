@@ -1,7 +1,26 @@
 {
   "mode": "paper",
-  "balance_quote": 1058.9190539623798,
-  "positions": [],
+  "balance_quote": 677.7081945359231,
+  "positions": [
+    {
+      "side": "long",
+      "amount": 5.022143959982831,
+      "entry_price": 42.17,
+      "stop_loss": 41.77468936497375,
+      "take_profit": 42.762965952539375,
+      "opened_at": "2026-12-21T08:45:42.931568+00:00",
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 221.56015252253275,
+      "entry_price": 0.7647,
+      "stop_loss": 0.760379667237013,
+      "take_profit": 0.7711804991444806,
+      "opened_at": "2026-12-21T08:45:43.329289+00:00",
+      "symbol": "XRP/USD"
+    }
+  ],
   "trade_log": [
     {
       "side": "buy",
@@ -117974,8 +117993,26 @@
       "reason": "Stop-loss geraakt (low=4.554e+04 <= 4.563e+04)",
       "pnl_quote": -1.0926031141430883,
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 5.022143959982831,
+      "price": 42.17,
+      "timestamp": "2026-12-21T08:45:42.931583+00:00",
+      "reason": "RSI-herstel: laag=23.4 nu=34.3 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 221.56015252253275,
+      "price": 0.7647,
+      "timestamp": "2026-12-21T08:45:43.329307+00:00",
+      "reason": "RSI-herstel: laag=30.2 nu=34.0 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 45541.6,
-  "last_updated": "2026-12-21T08:30:23.403854+00:00"
+  "last_price": 0.7647,
+  "last_updated": "2026-12-21T08:45:43.527383+00:00"
 }
