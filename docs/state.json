@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 584.5151687863919,
+  "balance_quote": 575.6276295574473,
   "positions": [
-    {
-      "side": "long",
-      "amount": 3.251128537452858,
-      "entry_price": 41.52,
-      "stop_loss": 41.12606497177625,
-      "take_profit": 42.11090254233563,
-      "opened_at": "2026-12-21T11:24:22.985442+00:00",
-      "symbol": "LTC/USD"
-    },
     {
       "side": "long",
       "amount": 329.95121070402365,
@@ -28,6 +19,15 @@
       "take_profit": 5.808167240250495,
       "opened_at": "2026-12-21T14:56:56.843303+00:00",
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "long",
+      "amount": 192.44808883662333,
+      "entry_price": 0.74777,
+      "stop_loss": 0.7416477203208325,
+      "take_profit": 0.7569534195187515,
+      "opened_at": "2026-12-21T15:57:25.458854+00:00",
+      "symbol": "XRP/USD"
     }
   ],
   "trade_log": [
@@ -118173,8 +118173,26 @@
       "reason": "RSI-herstel: laag=25.7 nu=34.9 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 3.251128537452858,
+      "price": 41.53,
+      "timestamp": "2026-12-21T15:57:15.866357+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": 0.03251128537453951,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 192.44808883662333,
+      "price": 0.74777,
+      "timestamp": "2026-12-21T15:57:25.458872+00:00",
+      "reason": "RSI-herstel: laag=18.5 nu=33.2 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 5.747,
-  "last_updated": "2026-12-21T15:42:08.616010+00:00"
+  "last_price": 0.74777,
+  "last_updated": "2026-12-21T15:57:25.612310+00:00"
 }
