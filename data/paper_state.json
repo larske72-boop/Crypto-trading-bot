@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 608.2523596798627,
+  "balance_quote": 584.5087294964594,
   "positions": [
     {
       "side": "long",
@@ -13,21 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 1241.3587221304697,
-      "entry_price": 0.124176,
-      "stop_loss": 0.12298537336042074,
-      "take_profit": 0.12596193995936888,
-      "opened_at": "2026-12-22T08:37:03.900365+00:00",
-      "symbol": "ADA/USD"
+      "amount": 4.356283757873683,
+      "entry_price": 41.93,
+      "stop_loss": 41.49115295814384,
+      "take_profit": 42.58827056278423,
+      "opened_at": "2026-12-22T12:12:02.445800+00:00",
+      "symbol": "LTC/USD"
     },
     {
       "side": "long",
-      "amount": 3.58639363018787,
-      "entry_price": 42.4,
-      "stop_loss": 41.96992708162755,
-      "take_profit": 43.04510937755867,
-      "opened_at": "2026-12-22T11:11:22.885017+00:00",
-      "symbol": "LTC/USD"
+      "amount": 275.14061829055703,
+      "entry_price": 0.5311,
+      "stop_loss": 0.5254345307850609,
+      "take_profit": 0.5395982038224086,
+      "opened_at": "2026-12-22T12:12:02.769529+00:00",
+      "symbol": "DOT/USD"
     }
   ],
   "trade_log": [
@@ -118929,8 +118929,44 @@
       "reason": "Trend omhoog: EMA5>13, RSI=77.4",
       "pnl_quote": null,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1241.3587221304697,
+      "price": 0.124478,
+      "timestamp": "2026-12-22T12:11:52.865408+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": 0.37489033408340333,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 3.58639363018787,
+      "price": 41.96992708162755,
+      "timestamp": "2026-12-22T12:11:54.026192+00:00",
+      "reason": "Stop-loss geraakt (low=41.9 <= 41.97)",
+      "pnl_quote": -1.5424107749672373,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 4.356283757873683,
+      "price": 41.93,
+      "timestamp": "2026-12-22T12:12:02.445813+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=52.5",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 275.14061829055703,
+      "price": 0.5311,
+      "timestamp": "2026-12-22T12:12:02.769550+00:00",
+      "reason": "RSI-herstel: laag=31.1 nu=32.3 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 42.07,
-  "last_updated": "2026-12-22T11:56:43.490077+00:00"
+  "last_price": 0.5311,
+  "last_updated": "2026-12-22T12:12:02.931631+00:00"
 }
