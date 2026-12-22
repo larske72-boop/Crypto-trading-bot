@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 614.8161961851531,
+  "balance_quote": 616.5878427170927,
   "positions": [
     {
       "side": "long",
@@ -22,12 +22,12 @@
     },
     {
       "side": "long",
-      "amount": 0.0034386462571039233,
-      "entry_price": 44699.0,
-      "stop_loss": 44269.653100213596,
-      "take_profit": 45343.02034967961,
-      "opened_at": "2026-12-22T07:05:45.200419+00:00",
-      "symbol": "BTC/USD"
+      "amount": 1241.3587221304697,
+      "entry_price": 0.124176,
+      "stop_loss": 0.12298537336042074,
+      "take_profit": 0.12596193995936888,
+      "opened_at": "2026-12-22T08:37:03.900365+00:00",
+      "symbol": "ADA/USD"
     }
   ],
   "trade_log": [
@@ -118857,8 +118857,26 @@
       "reason": "RSI-herstel: laag=29.1 nu=32.6 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0034386462571039233,
+      "price": 45343.02034967961,
+      "timestamp": "2026-12-22T08:36:56.684297+00:00",
+      "reason": "Take-profit geraakt (high=4.538e+04 >= 4.534e+04)",
+      "pnl_quote": 2.21455816492454,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1241.3587221304697,
+      "price": 0.124176,
+      "timestamp": "2026-12-22T08:37:03.900375+00:00",
+      "reason": "RSI-herstel: laag=18.4 nu=53.2 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
     }
   ],
-  "last_price": 44962.8,
-  "last_updated": "2026-12-22T08:21:54.049287+00:00"
+  "last_price": 0.124176,
+  "last_updated": "2026-12-22T08:37:04.058294+00:00"
 }
