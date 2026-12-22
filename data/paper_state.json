@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 716.0911057342546,
+  "balance_quote": 572.8728845874036,
   "positions": [
     {
       "side": "long",
@@ -19,6 +19,15 @@
       "take_profit": 42.59992368462507,
       "opened_at": "2026-12-22T13:28:24.174168+00:00",
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 272.1744985687019,
+      "entry_price": 0.5262,
+      "stop_loss": 0.5208599264068898,
+      "take_profit": 0.5342101103896653,
+      "opened_at": "2026-12-22T14:14:36.064649+00:00",
+      "symbol": "DOT/USD"
     }
   ],
   "trade_log": [
@@ -119001,8 +119010,17 @@
       "reason": "Stop-loss geraakt (low=5.6 <= 5.604)",
       "pnl_quote": -1.1239486558448846,
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 272.1744985687019,
+      "price": 0.5262,
+      "timestamp": "2026-12-22T14:14:36.064661+00:00",
+      "reason": "RSI-herstel: laag=21.4 nu=34.1 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 45086.1,
-  "last_updated": "2026-12-22T13:59:13.776910+00:00"
+  "last_price": 0.5262,
+  "last_updated": "2026-12-22T14:14:36.287246+00:00"
 }
