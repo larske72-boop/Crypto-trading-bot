@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 580.8276346129835,
+  "balance_quote": 608.4256369551094,
   "positions": [
-    {
-      "side": "long",
-      "amount": 0.12021824635795451,
-      "entry_price": 1509.04,
-      "stop_loss": 1494.818108108368,
-      "take_profit": 1530.3728378374478,
-      "opened_at": "2026-12-22T03:16:52.462372+00:00",
-      "symbol": "ETH/USD"
-    },
     {
       "side": "long",
       "amount": 0.003172696698305178,
@@ -28,6 +19,15 @@
       "take_profit": 0.559221706437386,
       "opened_at": "2026-12-22T04:17:29.507036+00:00",
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "long",
+      "amount": 201.39342121198692,
+      "entry_price": 0.75527,
+      "stop_loss": 0.7504316488646537,
+      "take_profit": 0.7625275267030194,
+      "opened_at": "2026-12-22T04:48:09.303471+00:00",
+      "symbol": "XRP/USD"
     }
   ],
   "trade_log": [
@@ -118731,8 +118731,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=63.1",
       "pnl_quote": null,
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.12021824635795451,
+      "price": 1494.818108108368,
+      "timestamp": "2026-12-22T04:47:59.696205+00:00",
+      "reason": "Stop-loss geraakt (low=1494 <= 1495)",
+      "pnl_quote": -1.7097309031044006,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 201.39342121198692,
+      "price": 0.75527,
+      "timestamp": "2026-12-22T04:48:09.303486+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=54.8",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 0.5508,
-  "last_updated": "2026-12-22T04:32:43.524525+00:00"
+  "last_price": 0.75527,
+  "last_updated": "2026-12-22T04:48:09.505992+00:00"
 }
