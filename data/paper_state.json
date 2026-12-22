@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 752.5257083874159,
+  "balance_quote": 723.2513505427003,
   "positions": [
     {
       "side": "long",
@@ -13,12 +13,12 @@
     },
     {
       "side": "long",
-      "amount": 201.39342121198692,
-      "entry_price": 0.75527,
-      "stop_loss": 0.7504316488646537,
-      "take_profit": 0.7625275267030194,
-      "opened_at": "2026-12-22T04:48:09.303471+00:00",
-      "symbol": "XRP/USD"
+      "amount": 4.3143125181502056,
+      "entry_price": 41.91,
+      "stop_loss": 41.592271494104935,
+      "take_profit": 42.38659275884259,
+      "opened_at": "2026-12-22T05:19:00.901611+00:00",
+      "symbol": "LTC/USD"
     }
   ],
   "trade_log": [
@@ -118749,8 +118749,26 @@
       "reason": "Stop-loss geraakt (low=0.547 <= 0.5487)",
       "pnl_quote": -1.1068372209394681,
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 201.39342121198692,
+      "price": 0.75245,
+      "timestamp": "2026-12-22T05:18:52.499010+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.5679294478178178,
+      "symbol": "XRP/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 4.3143125181502056,
+      "price": 41.91,
+      "timestamp": "2026-12-22T05:19:00.901631+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=53.0",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
     }
   ],
-  "last_price": 45515.2,
-  "last_updated": "2026-12-22T05:03:36.215715+00:00"
+  "last_price": 41.91,
+  "last_updated": "2026-12-22T05:19:01.102938+00:00"
 }
