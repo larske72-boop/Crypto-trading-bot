@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 574.3771465525255,
+  "balance_quote": 717.728033525369,
   "positions": [
     {
       "side": "long",
@@ -13,21 +13,12 @@
     },
     {
       "side": "long",
-      "amount": 3.1151138198136796,
-      "entry_price": 57.62,
-      "stop_loss": 57.150124560002766,
-      "take_profit": 58.32481315999585,
-      "opened_at": "2026-12-22T01:12:19.000859+00:00",
-      "symbol": "SOL/USD"
-    },
-    {
-      "side": "long",
-      "amount": 0.0032010782141493146,
-      "entry_price": 44858.1,
-      "stop_loss": 44558.05821362757,
-      "take_profit": 45308.16267955865,
-      "opened_at": "2026-12-22T01:12:19.405626+00:00",
-      "symbol": "BTC/USD"
+      "amount": 4.300863096388837,
+      "entry_price": 41.72,
+      "stop_loss": 41.45281527726982,
+      "take_profit": 42.12077708409526,
+      "opened_at": "2026-12-22T01:27:39.778503+00:00",
+      "symbol": "LTC/USD"
     }
   ],
   "trade_log": [
@@ -118515,8 +118506,35 @@
       "reason": "Trend omhoog: EMA5>13, RSI=44.7",
       "pnl_quote": null,
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 3.1151138198136796,
+      "price": 57.51,
+      "timestamp": "2026-12-22T01:27:30.178944+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.34266252017951615,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0032010782141493146,
+      "price": 44870.1,
+      "timestamp": "2026-12-22T01:27:31.457909+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": 0.03841293856979178,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 4.300863096388837,
+      "price": 41.72,
+      "timestamp": "2026-12-22T01:27:39.778515+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=58.9",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
     }
   ],
-  "last_price": 44858.1,
-  "last_updated": "2026-12-22T01:12:19.605539+00:00"
+  "last_price": 41.72,
+  "last_updated": "2026-12-22T01:27:39.916603+00:00"
 }
