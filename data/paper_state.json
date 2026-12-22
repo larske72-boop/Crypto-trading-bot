@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 717.728033525369,
+  "balance_quote": 574.1824268202952,
   "positions": [
     {
       "side": "long",
@@ -19,6 +19,15 @@
       "take_profit": 42.12077708409526,
       "opened_at": "2026-12-22T01:27:39.778503+00:00",
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 263.00037871944636,
+      "entry_price": 0.5458,
+      "stop_loss": 0.5416029527348653,
+      "take_profit": 0.5520955708977019,
+      "opened_at": "2026-12-22T01:57:52.765824+00:00",
+      "symbol": "DOT/USD"
     }
   ],
   "trade_log": [
@@ -118533,8 +118542,17 @@
       "reason": "Trend omhoog: EMA5>13, RSI=58.9",
       "pnl_quote": null,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 263.00037871944636,
+      "price": 0.5458,
+      "timestamp": "2026-12-22T01:57:52.765840+00:00",
+      "reason": "RSI-herstel: laag=31.7 nu=36.2 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 44813.2,
-  "last_updated": "2026-12-22T01:42:51.125633+00:00"
+  "last_price": 0.5458,
+  "last_updated": "2026-12-22T01:57:52.887611+00:00"
 }
