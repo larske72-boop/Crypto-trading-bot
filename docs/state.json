@@ -1,32 +1,32 @@
 {
   "mode": "paper",
-  "balance_quote": 540.2244925936529,
+  "balance_quote": 541.3037936719068,
   "positions": [
     {
       "side": "long",
-      "amount": 3.5170865403232616,
-      "entry_price": 60.0,
-      "stop_loss": 59.004918452360954,
-      "take_profit": 61.492622321458576,
-      "opened_at": "2026-12-22T21:07:22.693785+00:00",
+      "amount": 3.511821863529124,
+      "entry_price": 60.21,
+      "stop_loss": 59.17182660722363,
+      "take_profit": 61.76726008916456,
+      "opened_at": "2026-12-22T21:22:25.681930+00:00",
       "symbol": "SOL/USD"
     },
     {
       "side": "long",
-      "amount": 0.0035702686673472887,
-      "entry_price": 47285.0,
-      "stop_loss": 46580.458972109926,
-      "take_profit": 48341.81154183511,
-      "opened_at": "2026-12-22T21:07:23.006657+00:00",
+      "amount": 0.003566705650022157,
+      "entry_price": 47426.8,
+      "stop_loss": 46689.66907493802,
+      "take_profit": 48532.49638759297,
+      "opened_at": "2026-12-22T21:22:25.915875+00:00",
       "symbol": "BTC/USD"
     },
     {
       "side": "long",
-      "amount": 175.06335067911033,
-      "entry_price": 0.77147,
-      "stop_loss": 0.7610221683373652,
-      "take_profit": 0.787141747493952,
-      "opened_at": "2026-12-22T21:07:23.319795+00:00",
+      "amount": 174.2476448475808,
+      "entry_price": 0.77663,
+      "stop_loss": 0.7652947515049693,
+      "take_profit": 0.7936328727425462,
+      "opened_at": "2026-12-22T21:22:26.169995+00:00",
       "symbol": "XRP/USD"
     }
   ],
@@ -119271,8 +119271,62 @@
       "reason": "Trend omhoog: EMA5>13, RSI=90.7",
       "pnl_quote": null,
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 3.5170865403232616,
+      "price": 60.2,
+      "timestamp": "2026-12-22T21:22:13.689212+00:00",
+      "reason": "RSI overbought exit (89.5 > 72)",
+      "pnl_quote": 0.7034173080646724,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0035702686673472887,
+      "price": 47425.4,
+      "timestamp": "2026-12-22T21:22:14.868118+00:00",
+      "reason": "RSI overbought exit (90.6 > 72)",
+      "pnl_quote": 0.5012657208955602,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 175.06335067911033,
+      "price": 0.77663,
+      "timestamp": "2026-12-22T21:22:16.085289+00:00",
+      "reason": "RSI overbought exit (92.2 > 72)",
+      "pnl_quote": 0.9033268895042283,
+      "symbol": "XRP/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 3.511821863529124,
+      "price": 60.21,
+      "timestamp": "2026-12-22T21:22:25.681939+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=89.5",
+      "pnl_quote": null,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.003566705650022157,
+      "price": 47426.8,
+      "timestamp": "2026-12-22T21:22:25.915887+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=90.6",
+      "pnl_quote": null,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 174.2476448475808,
+      "price": 0.77663,
+      "timestamp": "2026-12-22T21:22:26.170013+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=92.2",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 0.77147,
-  "last_updated": "2026-12-22T21:07:23.475855+00:00"
+  "last_price": 0.77663,
+  "last_updated": "2026-12-22T21:22:26.291602+00:00"
 }
