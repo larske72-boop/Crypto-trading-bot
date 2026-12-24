@@ -1,33 +1,15 @@
 {
   "mode": "paper",
-  "balance_quote": 592.1311380213699,
+  "balance_quote": 855.7872974130175,
   "positions": [
     {
       "side": "long",
-      "amount": 4.443291983351758,
-      "entry_price": 42.12,
-      "stop_loss": 41.715964538866004,
-      "take_profit": 42.72605319170099,
-      "opened_at": "2026-12-24T14:53:47.977301+00:00",
+      "amount": 5.119569857699316,
+      "entry_price": 41.79,
+      "stop_loss": 41.306409299229855,
+      "take_profit": 42.51538605115522,
+      "opened_at": "2026-12-24T20:14:24.185373+00:00",
       "symbol": "LTC/USD"
-    },
-    {
-      "side": "long",
-      "amount": 182.21287416975838,
-      "entry_price": 0.81908,
-      "stop_loss": 0.8027499706792515,
-      "take_profit": 0.8435750439811228,
-      "opened_at": "2026-12-24T16:10:37.358393+00:00",
-      "symbol": "XRP/USD"
-    },
-    {
-      "side": "long",
-      "amount": 0.0029717343156355387,
-      "entry_price": 49813.6,
-      "stop_loss": 49121.280043905426,
-      "take_profit": 50852.07993414185,
-      "opened_at": "2026-12-24T16:56:30.868244+00:00",
-      "symbol": "BTC/USD"
     }
   ],
   "trade_log": [
@@ -120783,8 +120765,44 @@
       "reason": "Trend omhoog: EMA5>13, RSI=72.3",
       "pnl_quote": null,
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 4.443291983351758,
+      "price": 41.715964538866004,
+      "timestamp": "2026-12-24T20:14:12.174833+00:00",
+      "reason": "Stop-loss geraakt (low=41.71 <= 41.72)",
+      "pnl_quote": -1.7952475254465128,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 182.21287416975838,
+      "price": 0.8027499706792515,
+      "timestamp": "2026-12-24T20:14:13.374507+00:00",
+      "reason": "Stop-loss geraakt (low=0.7924 <= 0.8027)",
+      "pnl_quote": -2.97554157781002,
+      "symbol": "XRP/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0029717343156355387,
+      "price": 49121.280043905426,
+      "timestamp": "2026-12-24T20:14:14.582334+00:00",
+      "reason": "Stop-loss geraakt (low=4.817e+04 <= 4.912e+04)",
+      "pnl_quote": -2.057390970925553,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 5.119569857699316,
+      "price": 41.79,
+      "timestamp": "2026-12-24T20:14:24.185383+00:00",
+      "reason": "RSI-herstel: laag=29.0 nu=33.4 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
     }
   ],
-  "last_price": 49813.6,
-  "last_updated": "2026-12-24T16:56:31.071229+00:00"
+  "last_price": 41.79,
+  "last_updated": "2026-12-24T20:14:24.309889+00:00"
 }
