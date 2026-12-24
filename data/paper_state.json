@@ -1,25 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 546.4785568818903,
+  "balance_quote": 598.8846666840833,
   "positions": [
-    {
-      "side": "long",
-      "amount": 269.47269687313127,
-      "entry_price": 0.79217,
-      "stop_loss": 0.7848516613295845,
-      "take_profit": 0.8031475080056234,
-      "opened_at": "2026-12-24T14:34:57.037710+00:00",
-      "symbol": "XRP/USD"
-    },
-    {
-      "side": "long",
-      "amount": 0.0035340220811123217,
-      "entry_price": 48323.0,
-      "stop_loss": 47931.02719592611,
-      "take_profit": 48910.95920611084,
-      "opened_at": "2026-12-24T14:38:17.162248+00:00",
-      "symbol": "BTC/USD"
-    },
     {
       "side": "long",
       "amount": 22.96128390260043,
@@ -28,6 +10,24 @@
       "take_profit": 6.00752396230407,
       "opened_at": "2026-12-24T14:38:17.439652+00:00",
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "long",
+      "amount": 4.443291983351758,
+      "entry_price": 42.12,
+      "stop_loss": 41.715964538866004,
+      "take_profit": 42.72605319170099,
+      "opened_at": "2026-12-24T14:53:47.977301+00:00",
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 184.82269241435515,
+      "entry_price": 0.81008,
+      "stop_loss": 0.7980532951977407,
+      "take_profit": 0.828120057203389,
+      "opened_at": "2026-12-24T14:53:48.258196+00:00",
+      "symbol": "XRP/USD"
     }
   ],
   "trade_log": [
@@ -120621,8 +120621,44 @@
       "reason": "Trend omhoog: EMA5>13, RSI=50.7",
       "pnl_quote": null,
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 269.47269687313127,
+      "price": 0.8031475080056234,
+      "timestamp": "2026-12-24T14:53:37.163336+00:00",
+      "reason": "Take-profit geraakt (high=0.8184 >= 0.8031)",
+      "pnl_quote": 2.9581386872217195,
+      "symbol": "XRP/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0035340220811123217,
+      "price": 48910.95920611084,
+      "timestamp": "2026-12-24T14:53:38.378453+00:00",
+      "reason": "Take-profit geraakt (high=4.902e+04 >= 4.891e+04)",
+      "pnl_quote": 2.0778608171889914,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 4.443291983351758,
+      "price": 42.12,
+      "timestamp": "2026-12-24T14:53:47.977311+00:00",
+      "reason": "RSI-herstel: laag=15.8 nu=53.1 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 184.82269241435515,
+      "price": 0.81008,
+      "timestamp": "2026-12-24T14:53:48.258216+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=80.7",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 5.95,
-  "last_updated": "2026-12-24T14:38:17.557726+00:00"
+  "last_price": 0.81008,
+  "last_updated": "2026-12-24T14:53:48.398649+00:00"
 }
