@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 596.3195214440314,
+  "balance_quote": 596.2815267432912,
   "positions": [
     {
       "side": "long",
@@ -22,11 +22,11 @@
     },
     {
       "side": "long",
-      "amount": 182.66683048167306,
-      "entry_price": 0.81613,
-      "stop_loss": 0.8012187691101474,
-      "take_profit": 0.838496846334779,
-      "opened_at": "2026-12-24T15:24:27.182899+00:00",
+      "amount": 182.82544327829427,
+      "entry_price": 0.81537,
+      "stop_loss": 0.7999556922001204,
+      "take_profit": 0.8384914616998195,
+      "opened_at": "2026-12-24T15:39:50.633880+00:00",
       "symbol": "XRP/USD"
     }
   ],
@@ -120711,8 +120711,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=75.7",
       "pnl_quote": null,
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 182.66683048167306,
+      "price": 0.81587,
+      "timestamp": "2026-12-24T15:39:43.439443+00:00",
+      "reason": "RSI overbought exit (74.2 > 72)",
+      "pnl_quote": -0.047493375925228065,
+      "symbol": "XRP/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 182.82544327829427,
+      "price": 0.81537,
+      "timestamp": "2026-12-24T15:39:50.633892+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=73.2",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 0.81613,
-  "last_updated": "2026-12-24T15:24:27.388781+00:00"
+  "last_price": 0.81537,
+  "last_updated": "2026-12-24T15:39:50.821604+00:00"
 }
