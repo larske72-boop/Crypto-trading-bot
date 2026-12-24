@@ -1,33 +1,15 @@
 {
   "mode": "paper",
-  "balance_quote": 595.637977537957,
+  "balance_quote": 853.8727451279535,
   "positions": [
     {
       "side": "long",
-      "amount": 30.8140553506302,
-      "entry_price": 5.942,
-      "stop_loss": 5.903876958383379,
-      "take_profit": 5.999184562424931,
-      "opened_at": "2026-12-24T08:15:34.746548+00:00",
-      "symbol": "AVAX/USD"
-    },
-    {
-      "side": "long",
-      "amount": 249.61482151923383,
-      "entry_price": 0.5694,
-      "stop_loss": 0.5639983485375417,
-      "take_profit": 0.5775024771936874,
-      "opened_at": "2026-12-24T09:01:38.249473+00:00",
-      "symbol": "DOT/USD"
-    },
-    {
-      "side": "long",
-      "amount": 0.0030638048504302066,
-      "entry_price": 48602.8,
-      "stop_loss": 48268.452202866305,
-      "take_profit": 49104.32169570056,
-      "opened_at": "2026-12-24T13:49:12.307447+00:00",
-      "symbol": "BTC/USD"
+      "amount": 269.47269687313127,
+      "entry_price": 0.79217,
+      "stop_loss": 0.7848516613295845,
+      "take_profit": 0.8031475080056234,
+      "opened_at": "2026-12-24T14:34:57.037710+00:00",
+      "symbol": "XRP/USD"
     }
   ],
   "trade_log": [
@@ -120567,8 +120549,44 @@
       "reason": "Trend omhoog: EMA5>13, RSI=81.5",
       "pnl_quote": null,
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 30.8140553506302,
+      "price": 5.94,
+      "timestamp": "2026-12-24T14:34:45.074224+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.06162811070126395,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 249.61482151923383,
+      "price": 0.5639983485375417,
+      "timestamp": "2026-12-24T14:34:46.244394+00:00",
+      "reason": "Stop-loss geraakt (low=0.5615 <= 0.564)",
+      "pnl_quote": -1.3483322657106385,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0030638048504302066,
+      "price": 48268.452202866305,
+      "timestamp": "2026-12-24T14:34:47.441673+00:00",
+      "reason": "Stop-loss geraakt (low=4.811e+04 <= 4.827e+04)",
+      "pnl_quote": -1.0243764025888709,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 269.47269687313127,
+      "price": 0.79217,
+      "timestamp": "2026-12-24T14:34:57.037722+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=55.9",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 48469.6,
-  "last_updated": "2026-12-24T14:19:31.600610+00:00"
+  "last_price": 0.79217,
+  "last_updated": "2026-12-24T14:34:57.243585+00:00"
 }
