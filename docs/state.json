@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 626.0766246766314,
+  "balance_quote": 625.9427880419317,
   "positions": [
     {
       "side": "long",
@@ -13,21 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 0.0031758242191705635,
-      "entry_price": 49532.8,
-      "stop_loss": 49120.240221867825,
-      "take_profit": 50151.63966719827,
-      "opened_at": "2026-12-25T02:00:34.217218+00:00",
-      "symbol": "BTC/USD"
-    },
-    {
-      "side": "long",
       "amount": 1195.9256108342786,
       "entry_price": 0.130877,
       "stop_loss": 0.12987354203512708,
       "take_profit": 0.13238218694730935,
       "opened_at": "2026-12-25T03:16:30.277432+00:00",
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "long",
+      "amount": 280.2896238769173,
+      "entry_price": 0.5583,
+      "stop_loss": 0.5539805219220189,
+      "take_profit": 0.5647792171169718,
+      "opened_at": "2026-12-25T03:31:53.475780+00:00",
+      "symbol": "DOT/USD"
     }
   ],
   "trade_log": [
@@ -120909,8 +120909,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=53.5",
       "pnl_quote": null,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0031758242191705635,
+      "price": 49231.9,
+      "timestamp": "2026-12-25T03:31:44.992820+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.9556055075484267,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 280.2896238769173,
+      "price": 0.5583,
+      "timestamp": "2026-12-25T03:31:53.475791+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=51.1",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 0.130877,
-  "last_updated": "2026-12-25T03:16:30.433722+00:00"
+  "last_price": 0.5583,
+  "last_updated": "2026-12-25T03:31:53.683217+00:00"
 }
