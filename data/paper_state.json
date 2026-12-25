@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 625.9427880419317,
+  "balance_quote": 627.4096286643763,
   "positions": [
     {
       "side": "long",
@@ -13,21 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 1195.9256108342786,
-      "entry_price": 0.130877,
-      "stop_loss": 0.12987354203512708,
-      "take_profit": 0.13238218694730935,
-      "opened_at": "2026-12-25T03:16:30.277432+00:00",
-      "symbol": "ADA/USD"
-    },
-    {
-      "side": "long",
       "amount": 280.2896238769173,
       "entry_price": 0.5583,
       "stop_loss": 0.5539805219220189,
       "take_profit": 0.5647792171169718,
       "opened_at": "2026-12-25T03:31:53.475780+00:00",
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "long",
+      "amount": 1186.1012928274988,
+      "entry_price": 0.132242,
+      "stop_loss": 0.13128951656298857,
+      "take_profit": 0.13367072515551714,
+      "opened_at": "2026-12-25T05:32:46.473751+00:00",
+      "symbol": "ADA/USD"
     }
   ],
   "trade_log": [
@@ -120927,8 +120927,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=51.1",
       "pnl_quote": null,
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1195.9256108342786,
+      "price": 0.13238218694730935,
+      "timestamp": "2026-12-25T05:32:38.097012+00:00",
+      "reason": "Take-profit geraakt (high=0.1325 >= 0.1324)",
+      "pnl_quote": 1.800091619380737,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1186.1012928274988,
+      "price": 0.132242,
+      "timestamp": "2026-12-25T05:32:46.473768+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=72.7",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
     }
   ],
-  "last_price": 0.5618,
-  "last_updated": "2026-12-25T05:17:20.424190+00:00"
+  "last_price": 0.132242,
+  "last_updated": "2026-12-25T05:32:46.682161+00:00"
 }
