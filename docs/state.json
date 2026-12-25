@@ -1,25 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 616.0462402791735,
+  "balance_quote": 594.2014544857703,
   "positions": [
-    {
-      "side": "long",
-      "amount": 267.46399277316306,
-      "entry_price": 0.5641,
-      "stop_loss": 0.5598491255003054,
-      "take_profit": 0.5704763117495419,
-      "opened_at": "2026-12-25T05:48:10.027953+00:00",
-      "symbol": "DOT/USD"
-    },
-    {
-      "side": "long",
-      "amount": 0.0031996722571464523,
-      "entry_price": 49428.7,
-      "stop_loss": 49057.11686397899,
-      "take_profit": 49986.07470403151,
-      "opened_at": "2026-12-25T07:28:23.905779+00:00",
-      "symbol": "BTC/USD"
-    },
     {
       "side": "long",
       "amount": 189.3639080667807,
@@ -28,6 +10,24 @@
       "take_profit": 0.8223221307392424,
       "opened_at": "2026-12-25T07:43:37.630236+00:00",
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "long",
+      "amount": 325.7683412750934,
+      "entry_price": 0.57,
+      "stop_loss": 0.5647320895042262,
+      "take_profit": 0.5779018657436608,
+      "opened_at": "2026-12-25T07:59:02.053264+00:00",
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "long",
+      "amount": 0.0029714767657578415,
+      "entry_price": 49992.1,
+      "stop_loss": 49489.85365985916,
+      "take_profit": 50745.46951021125,
+      "opened_at": "2026-12-25T07:59:02.465374+00:00",
+      "symbol": "BTC/USD"
     }
   ],
   "trade_log": [
@@ -121071,8 +121071,44 @@
       "reason": "Trend omhoog: EMA5>13, RSI=46.3",
       "pnl_quote": null,
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 267.46399277316306,
+      "price": 0.57,
+      "timestamp": "2026-12-25T07:58:51.272489+00:00",
+      "reason": "RSI overbought exit (72.8 > 72)",
+      "pnl_quote": 1.5780375573616254,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0031996722571464523,
+      "price": 49986.07470403151,
+      "timestamp": "2026-12-25T07:58:52.452446+00:00",
+      "reason": "Take-profit geraakt (high=5.031e+04 >= 4.999e+04)",
+      "pnl_quote": 1.7834163773248406,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 325.7683412750934,
+      "price": 0.57,
+      "timestamp": "2026-12-25T07:59:02.053275+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=72.8",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.0029714767657578415,
+      "price": 49992.1,
+      "timestamp": "2026-12-25T07:59:02.465387+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=68.2",
+      "pnl_quote": null,
+      "symbol": "BTC/USD"
     }
   ],
-  "last_price": 0.81331,
-  "last_updated": "2026-12-25T07:43:37.809789+00:00"
+  "last_price": 49992.1,
+  "last_updated": "2026-12-25T07:59:02.670696+00:00"
 }
