@@ -1,7 +1,17 @@
 {
   "mode": "paper",
-  "balance_quote": 1070.3270115601388,
-  "positions": [],
+  "balance_quote": 856.261609248111,
+  "positions": [
+    {
+      "side": "long",
+      "amount": 392.34861127571077,
+      "entry_price": 0.5456,
+      "stop_loss": 0.5377492909771837,
+      "take_profit": 0.5573760635342244,
+      "opened_at": "2026-12-26T04:43:52.531352+00:00",
+      "symbol": "DOT/USD"
+    }
+  ],
   "trade_log": [
     {
       "side": "buy",
@@ -121754,8 +121764,17 @@
       "reason": "Stop-loss geraakt (low=1555 <= 1556)",
       "pnl_quote": -1.174206732868214,
       "symbol": "ETH/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 392.34861127571077,
+      "price": 0.5456,
+      "timestamp": "2026-12-26T04:43:52.531364+00:00",
+      "reason": "RSI-herstel: laag=21.8 nu=32.0 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 48792.3,
-  "last_updated": "2026-12-26T04:28:30.771012+00:00"
+  "last_price": 0.5456,
+  "last_updated": "2026-12-26T04:43:52.740035+00:00"
 }
