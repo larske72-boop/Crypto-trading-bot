@@ -1,7 +1,35 @@
 {
   "mode": "paper",
-  "balance_quote": 1074.7864582915138,
-  "positions": [],
+  "balance_quote": 550.2906666452551,
+  "positions": [
+    {
+      "side": "long",
+      "amount": 265.6548663531351,
+      "entry_price": 0.80916,
+      "stop_loss": 0.8027123478388305,
+      "take_profit": 0.8188314782417542,
+      "opened_at": "2026-12-26T03:26:58.187413+00:00",
+      "symbol": "XRP/USD"
+    },
+    {
+      "side": "long",
+      "amount": 0.003481188400615447,
+      "entry_price": 49398.6,
+      "stop_loss": 48946.91809014933,
+      "take_profit": 50076.12286477599,
+      "opened_at": "2026-12-26T03:26:58.604708+00:00",
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 0.08764153266908352,
+      "entry_price": 1569.72,
+      "stop_loss": 1556.3221656957805,
+      "take_profit": 1589.816751456329,
+      "opened_at": "2026-12-26T03:26:59.012725+00:00",
+      "symbol": "ETH/USD"
+    }
+  ],
   "trade_log": [
     {
       "side": "buy",
@@ -121700,8 +121728,35 @@
       "reason": "Stop-loss geraakt (low=1568 <= 1574)",
       "pnl_quote": -1.0944678786661655,
       "symbol": "ETH/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 265.6548663531351,
+      "price": 0.80916,
+      "timestamp": "2026-12-26T03:26:58.187433+00:00",
+      "reason": "RSI-herstel: laag=29.4 nu=34.1 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.003481188400615447,
+      "price": 49398.6,
+      "timestamp": "2026-12-26T03:26:58.604718+00:00",
+      "reason": "RSI-herstel: laag=29.5 nu=34.2 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.08764153266908352,
+      "price": 1569.72,
+      "timestamp": "2026-12-26T03:26:59.012737+00:00",
+      "reason": "RSI-herstel: laag=29.8 nu=33.1 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
     }
   ],
-  "last_price": 49285.2,
-  "last_updated": "2026-12-26T03:11:37.273157+00:00"
+  "last_price": 1569.72,
+  "last_updated": "2026-12-26T03:26:59.219964+00:00"
 }
