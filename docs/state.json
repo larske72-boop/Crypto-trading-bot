@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 914.4839863978474,
+  "balance_quote": 585.2697512946223,
   "positions": [
     {
       "side": "long",
@@ -10,6 +10,24 @@
       "take_profit": 42.41975154702417,
       "opened_at": "2026-12-26T20:20:51.554741+00:00",
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 3.0594981144123365,
+      "entry_price": 59.78,
+      "stop_loss": 59.42979307506317,
+      "take_profit": 60.30531038740524,
+      "opened_at": "2026-12-26T21:36:50.914010+00:00",
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "long",
+      "amount": 182.68214575830348,
+      "entry_price": 0.80094,
+      "stop_loss": 0.7966063864314359,
+      "take_profit": 0.8074404203528461,
+      "opened_at": "2026-12-26T21:36:51.229175+00:00",
+      "symbol": "XRP/USD"
     }
   ],
   "trade_log": [
@@ -121935,8 +121953,26 @@
       "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
       "pnl_quote": -0.5010203473529771,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 3.0594981144123365,
+      "price": 59.78,
+      "timestamp": "2026-12-26T21:36:50.914022+00:00",
+      "reason": "RSI-herstel: laag=28.9 nu=33.5 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 182.68214575830348,
+      "price": 0.80094,
+      "timestamp": "2026-12-26T21:36:51.229195+00:00",
+      "reason": "RSI-herstel: laag=30.5 nu=33.5 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 49221.0,
-  "last_updated": "2026-12-26T21:21:42.586189+00:00"
+  "last_price": 0.80094,
+  "last_updated": "2026-12-26T21:36:51.382199+00:00"
 }
