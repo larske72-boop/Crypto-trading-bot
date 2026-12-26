@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 589.4658309793388,
+  "balance_quote": 588.9440356880865,
   "positions": [
     {
       "side": "long",
@@ -22,12 +22,12 @@
     },
     {
       "side": "long",
-      "amount": 0.0029948088544755496,
-      "entry_price": 49207.3,
-      "stop_loss": 48989.50843273832,
-      "take_profit": 49533.98735089252,
-      "opened_at": "2026-12-26T21:52:17.465683+00:00",
-      "symbol": "BTC/USD"
+      "amount": 273.62201992570454,
+      "entry_price": 0.5381,
+      "stop_loss": 0.5339551337915858,
+      "take_profit": 0.5443172993126214,
+      "opened_at": "2026-12-26T22:38:06.120174+00:00",
+      "symbol": "DOT/USD"
     }
   ],
   "trade_log": [
@@ -121989,8 +121989,26 @@
       "reason": "RSI-herstel: laag=30.0 nu=37.0 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0029948088544755496,
+      "price": 48989.50843273832,
+      "timestamp": "2026-12-26T22:37:58.936670+00:00",
+      "reason": "Stop-loss geraakt (low=4.899e+04 <= 4.899e+04)",
+      "pnl_quote": -0.6522441140653825,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 273.62201992570454,
+      "price": 0.5381,
+      "timestamp": "2026-12-26T22:38:06.120188+00:00",
+      "reason": "RSI-herstel: laag=24.5 nu=46.7 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 49166.8,
-  "last_updated": "2026-12-26T22:22:57.005308+00:00"
+  "last_price": 0.5381,
+  "last_updated": "2026-12-26T22:38:06.281417+00:00"
 }
