@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 875.5534139254237,
+  "balance_quote": 560.3541849122712,
   "positions": [
     {
       "side": "long",
@@ -10,6 +10,24 @@
       "take_profit": 1604.2105376427814,
       "opened_at": "2026-12-27T22:37:19.251289+00:00",
       "symbol": "ETH/USD"
+    },
+    {
+      "side": "long",
+      "amount": 4.187247316716517,
+      "entry_price": 41.82,
+      "stop_loss": 41.35862241779857,
+      "take_profit": 42.51206637330214,
+      "opened_at": "2026-12-27T23:53:14.307806+00:00",
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 24.5296001099751,
+      "entry_price": 5.711,
+      "stop_loss": 5.653485381215723,
+      "take_profit": 5.797271928176417,
+      "opened_at": "2026-12-27T23:53:14.545830+00:00",
+      "symbol": "AVAX/USD"
     }
   ],
   "trade_log": [
@@ -122421,8 +122439,26 @@
       "reason": "Stop-loss geraakt (low=59.23 <= 59.47)",
       "pnl_quote": -1.3825252353639712,
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 4.187247316716517,
+      "price": 41.82,
+      "timestamp": "2026-12-27T23:53:14.307831+00:00",
+      "reason": "RSI-herstel: laag=24.0 nu=40.4 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 24.5296001099751,
+      "price": 5.711,
+      "timestamp": "2026-12-27T23:53:14.545849+00:00",
+      "reason": "RSI-herstel: laag=24.9 nu=39.3 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "AVAX/USD"
     }
   ],
-  "last_price": 49157.0,
-  "last_updated": "2026-12-27T23:38:14.118314+00:00"
+  "last_price": 5.711,
+  "last_updated": "2026-12-27T23:53:14.669202+00:00"
 }
