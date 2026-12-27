@@ -1,25 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 546.0543632054453,
+  "balance_quote": 741.5305922174159,
   "positions": [
-    {
-      "side": "long",
-      "amount": 0.13420399375051248,
-      "entry_price": 1589.39,
-      "stop_loss": 1577.6624472023968,
-      "take_profit": 1606.981329196405,
-      "opened_at": "2026-12-27T21:05:54.107075+00:00",
-      "symbol": "ETH/USD"
-    },
-    {
-      "side": "long",
-      "amount": 1364.0555759974234,
-      "entry_price": 0.125099,
-      "stop_loss": 0.12399075143099252,
-      "take_profit": 0.1267613728535112,
-      "opened_at": "2026-12-27T21:21:04.261093+00:00",
-      "symbol": "ADA/USD"
-    },
     {
       "side": "long",
       "amount": 0.0027529894852595885,
@@ -28,6 +10,15 @@
       "take_profit": 50191.24022383127,
       "opened_at": "2026-12-27T21:51:35.082866+00:00",
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 0.11724619455225595,
+      "entry_price": 1581.14,
+      "stop_loss": 1565.7596415714793,
+      "take_profit": 1604.2105376427814,
+      "opened_at": "2026-12-27T22:37:19.251289+00:00",
+      "symbol": "ETH/USD"
     }
   ],
   "trade_log": [
@@ -122385,8 +122376,35 @@
       "reason": "RSI-herstel: laag=31.0 nu=33.9 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.13420399375051248,
+      "price": 1577.6624472023968,
+      "timestamp": "2026-12-27T22:37:08.447945+00:00",
+      "reason": "Stop-loss geraakt (low=1575 <= 1578)",
+      "pnl_quote": -1.5738844223583612,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1364.0555759974234,
+      "price": 0.12399075143099252,
+      "timestamp": "2026-12-27T22:37:09.655088+00:00",
+      "reason": "Stop-loss geraakt (low=0.124 <= 0.124)",
+      "pnl_quote": -1.5117126401458165,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.11724619455225595,
+      "price": 1581.14,
+      "timestamp": "2026-12-27T22:37:19.251300+00:00",
+      "reason": "RSI-herstel: laag=27.2 nu=32.6 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
     }
   ],
-  "last_price": 49853.5,
-  "last_updated": "2026-12-27T22:21:52.236042+00:00"
+  "last_price": 1581.14,
+  "last_updated": "2026-12-27T22:37:19.468577+00:00"
 }
