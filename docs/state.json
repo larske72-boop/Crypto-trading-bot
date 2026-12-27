@@ -1,25 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 590.1805881164571,
+  "balance_quote": 588.058966708317,
   "positions": [
-    {
-      "side": "long",
-      "amount": 263.131659327978,
-      "entry_price": 0.5362,
-      "stop_loss": 0.5324488323846382,
-      "take_profit": 0.5418267514230426,
-      "opened_at": "2026-12-27T01:28:39.911316+00:00",
-      "symbol": "DOT/USD"
-    },
-    {
-      "side": "long",
-      "amount": 3.097605538904818,
-      "entry_price": 59.54,
-      "stop_loss": 59.18309176064459,
-      "take_profit": 60.07536235903312,
-      "opened_at": "2026-12-27T02:47:24.703923+00:00",
-      "symbol": "SOL/USD"
-    },
     {
       "side": "long",
       "amount": 3.528943961471282,
@@ -28,6 +10,24 @@
       "take_profit": 42.181229346899876,
       "opened_at": "2026-12-27T03:17:52.691893+00:00",
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 338.4940635408897,
+      "entry_price": 0.5429,
+      "stop_loss": 0.5396998696050602,
+      "take_profit": 0.5477001955924098,
+      "opened_at": "2026-12-27T07:04:56.202076+00:00",
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "long",
+      "amount": 1152.4963678609558,
+      "entry_price": 0.127562,
+      "stop_loss": 0.1268749378934234,
+      "take_profit": 0.1285925931598649,
+      "opened_at": "2026-12-27T07:04:56.536809+00:00",
+      "symbol": "ADA/USD"
     }
   ],
   "trade_log": [
@@ -122115,8 +122115,44 @@
       "reason": "RSI-herstel: laag=31.3 nu=34.7 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 263.131659327978,
+      "price": 0.5418267514230426,
+      "timestamp": "2026-12-27T07:04:45.480476+00:00",
+      "reason": "Take-profit geraakt (high=0.5429 >= 0.5418)",
+      "pnl_quote": 1.4805764385712337,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 3.097605538904818,
+      "price": 60.07536235903312,
+      "timestamp": "2026-12-27T07:04:46.598118+00:00",
+      "reason": "Take-profit geraakt (high=60.16 >= 60.08)",
+      "pnl_quote": 1.658341408662153,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 338.4940635408897,
+      "price": 0.5429,
+      "timestamp": "2026-12-27T07:04:56.202085+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=74.5",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1152.4963678609558,
+      "price": 0.127562,
+      "timestamp": "2026-12-27T07:04:56.536826+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=73.5",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
     }
   ],
-  "last_price": 41.92,
-  "last_updated": "2026-12-27T06:49:41.129845+00:00"
+  "last_price": 0.127562,
+  "last_updated": "2026-12-27T07:04:56.703750+00:00"
 }
