@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 613.8888660925369,
+  "balance_quote": 613.930447032848,
   "positions": [
     {
       "side": "long",
@@ -13,21 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 282.9473363935063,
-      "entry_price": 0.5464,
-      "stop_loss": 0.5425892841239215,
-      "take_profit": 0.5521160738141179,
-      "opened_at": "2026-12-27T08:36:23.814448+00:00",
-      "symbol": "DOT/USD"
-    },
-    {
-      "side": "long",
       "amount": 0.09588298067194852,
       "entry_price": 1600.62,
       "stop_loss": 1590.983155126708,
       "take_profit": 1615.0752673099378,
       "opened_at": "2026-12-27T09:26:04.339035+00:00",
       "symbol": "ETH/USD"
+    },
+    {
+      "side": "long",
+      "amount": 3.6198729188257546,
+      "entry_price": 42.4,
+      "stop_loss": 42.16101311919507,
+      "take_profit": 42.758480321207394,
+      "opened_at": "2026-12-27T09:41:15.898502+00:00",
+      "symbol": "LTC/USD"
     }
   ],
   "trade_log": [
@@ -122241,8 +122241,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=83.0",
       "pnl_quote": null,
       "symbol": "ETH/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 282.9473363935063,
+      "price": 0.5425892841239215,
+      "timestamp": "2026-12-27T09:41:07.378860+00:00",
+      "reason": "Stop-loss geraakt (low=0.5422 <= 0.5426)",
+      "pnl_quote": -1.0782319068888455,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 3.6198729188257546,
+      "price": 42.4,
+      "timestamp": "2026-12-27T09:41:15.898515+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=79.5",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
     }
   ],
-  "last_price": 1600.62,
-  "last_updated": "2026-12-27T09:26:04.485288+00:00"
+  "last_price": 42.4,
+  "last_updated": "2026-12-27T09:41:16.060221+00:00"
 }
