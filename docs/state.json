@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 537.6640226472392,
+  "balance_quote": 598.4368005190838,
   "positions": [
-    {
-      "side": "long",
-      "amount": 0.004369267503522621,
-      "entry_price": 48068.7,
-      "stop_loss": 47646.68816121515,
-      "take_profit": 48701.71775817727,
-      "opened_at": "2026-12-28T07:35:11.724412+00:00",
-      "symbol": "BTC/USD"
-    },
     {
       "side": "long",
       "amount": 1368.2299580399367,
@@ -28,6 +19,15 @@
       "take_profit": 59.32617036458237,
       "opened_at": "2026-12-28T08:05:49.751934+00:00",
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "long",
+      "amount": 26.89361857446899,
+      "entry_price": 5.563,
+      "stop_loss": 5.5241426166994945,
+      "take_profit": 5.621286074950758,
+      "opened_at": "2026-12-28T10:53:04.677865+00:00",
+      "symbol": "AVAX/USD"
     }
   ],
   "trade_log": [
@@ -122601,8 +122601,26 @@
       "reason": "RSI-herstel: laag=16.5 nu=36.1 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.004369267503522621,
+      "price": 48150.4,
+      "timestamp": "2026-12-28T10:52:55.221039+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": 0.3569691550378309,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 26.89361857446899,
+      "price": 5.563,
+      "timestamp": "2026-12-28T10:53:04.677876+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=48.6",
+      "pnl_quote": null,
+      "symbol": "AVAX/USD"
     }
   ],
-  "last_price": 58.49,
-  "last_updated": "2026-12-28T10:37:33.088149+00:00"
+  "last_price": 5.563,
+  "last_updated": "2026-12-28T10:53:04.879743+00:00"
 }
