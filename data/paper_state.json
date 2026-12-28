@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 608.5555490948058,
+  "balance_quote": 607.9978458519793,
   "positions": [
     {
       "side": "long",
@@ -22,12 +22,12 @@
     },
     {
       "side": "long",
-      "amount": 1229.5045035857559,
-      "entry_price": 0.12374,
-      "stop_loss": 0.12278733588474329,
-      "take_profit": 0.12516899617288507,
-      "opened_at": "2026-12-28T06:13:29.710721+00:00",
-      "symbol": "ADA/USD"
+      "amount": 0.0031447145119364024,
+      "entry_price": 48334.9,
+      "stop_loss": 48014.466750500476,
+      "take_profit": 48815.54987424929,
+      "opened_at": "2026-12-28T06:59:14.524065+00:00",
+      "symbol": "BTC/USD"
     }
   ],
   "trade_log": [
@@ -122529,8 +122529,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=54.7",
       "pnl_quote": null,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1229.5045035857559,
+      "price": 0.123173,
+      "timestamp": "2026-12-28T06:59:07.302532+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.697129053533132,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.0031447145119364024,
+      "price": 48334.9,
+      "timestamp": "2026-12-28T06:59:14.524075+00:00",
+      "reason": "RSI-herstel: laag=24.8 nu=38.6 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "BTC/USD"
     }
   ],
-  "last_price": 0.123297,
-  "last_updated": "2026-12-28T06:43:56.407062+00:00"
+  "last_price": 48334.9,
+  "last_updated": "2026-12-28T06:59:14.683482+00:00"
 }
