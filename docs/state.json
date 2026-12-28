@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 598.0180369193324,
+  "balance_quote": 598.0587598495636,
   "positions": [
-    {
-      "side": "long",
-      "amount": 26.89361857446899,
-      "entry_price": 5.563,
-      "stop_loss": 5.5241426166994945,
-      "take_profit": 5.621286074950758,
-      "opened_at": "2026-12-28T10:53:04.677865+00:00",
-      "symbol": "AVAX/USD"
-    },
     {
       "side": "long",
       "amount": 3.7989926211668967,
@@ -28,6 +19,15 @@
       "take_profit": 0.1244774051079298,
       "opened_at": "2026-12-28T11:54:36.756794+00:00",
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "long",
+      "amount": 288.4713292733762,
+      "entry_price": 0.5183,
+      "stop_loss": 0.5134169105636045,
+      "take_profit": 0.5256246341545933,
+      "opened_at": "2026-12-28T12:09:50.980444+00:00",
+      "symbol": "DOT/USD"
     }
   ],
   "trade_log": [
@@ -122655,8 +122655,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=50.6",
       "pnl_quote": null,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 26.89361857446899,
+      "price": 5.561,
+      "timestamp": "2026-12-28T12:09:41.295777+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.053787237148924305,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 288.4713292733762,
+      "price": 0.5183,
+      "timestamp": "2026-12-28T12:09:50.980455+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=59.6",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 0.123012,
-  "last_updated": "2026-12-28T11:54:36.965976+00:00"
+  "last_price": 0.5183,
+  "last_updated": "2026-12-28T12:09:51.147266+00:00"
 }
