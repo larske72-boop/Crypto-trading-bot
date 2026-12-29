@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 760.2285015569078,
+  "balance_quote": 905.1892307859754,
   "positions": [
     {
       "side": "long",
@@ -10,15 +10,6 @@
       "take_profit": 40.70664049819079,
       "opened_at": "2026-12-28T16:58:56.187728+00:00",
       "symbol": "LTC/USD"
-    },
-    {
-      "side": "long",
-      "amount": 2.4131967576005935,
-      "entry_price": 60.06,
-      "stop_loss": 59.535972289819796,
-      "take_profit": 60.846041565270305,
-      "opened_at": "2026-12-29T01:16:17.169690+00:00",
-      "symbol": "SOL/USD"
     }
   ],
   "trade_log": [
@@ -122925,8 +122916,17 @@
       "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
       "pnl_quote": -0.2429189985802509,
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 2.4131967576005935,
+      "price": 60.07,
+      "timestamp": "2026-12-29T06:59:02.784643+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": 0.024131967576010993,
+      "symbol": "SOL/USD"
     }
   ],
-  "last_price": 48957.7,
-  "last_updated": "2026-12-29T06:43:58.433660+00:00"
+  "last_price": 48899.4,
+  "last_updated": "2026-12-29T06:59:12.472109+00:00"
 }
