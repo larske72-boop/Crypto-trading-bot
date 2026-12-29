@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 757.3541662552614,
+  "balance_quote": 605.8833330042091,
   "positions": [
     {
       "side": "long",
@@ -19,6 +19,15 @@
       "take_profit": 0.7592629896001348,
       "opened_at": "2026-12-29T16:40:26.047391+00:00",
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "long",
+      "amount": 2.5734086519037085,
+      "entry_price": 58.86,
+      "stop_loss": 58.268364160490854,
+      "take_profit": 59.74745375926372,
+      "opened_at": "2026-12-29T18:41:44.545969+00:00",
+      "symbol": "SOL/USD"
     }
   ],
   "trade_log": [
@@ -122997,8 +123006,17 @@
       "reason": "Stop-loss geraakt (low=5.475 <= 5.501)",
       "pnl_quote": -1.3056724259931798,
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 2.5734086519037085,
+      "price": 58.86,
+      "timestamp": "2026-12-29T18:41:44.545978+00:00",
+      "reason": "RSI-herstel: laag=29.3 nu=33.3 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "SOL/USD"
     }
   ],
-  "last_price": 47819.9,
-  "last_updated": "2026-12-29T18:26:39.311365+00:00"
+  "last_price": 58.86,
+  "last_updated": "2026-12-29T18:41:44.680219+00:00"
 }
