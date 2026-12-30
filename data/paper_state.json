@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 722.3353924252193,
+  "balance_quote": 577.4274542385859,
   "positions": [
-    {
-      "side": "long",
-      "amount": 0.0036885272100011524,
-      "entry_price": 49020.9,
-      "stop_loss": 48597.4174966664,
-      "take_profit": 49656.1237550004,
-      "opened_at": "2026-12-30T15:21:42.910895+00:00",
-      "symbol": "BTC/USD"
-    },
     {
       "side": "long",
       "amount": 270.51352731048325,
@@ -19,6 +10,24 @@
       "take_profit": 0.5433307110061087,
       "opened_at": "2026-12-30T15:52:26.221447+00:00",
       "symbol": "DOT/USD"
+    },
+    {
+      "side": "long",
+      "amount": 3.0266031440717565,
+      "entry_price": 59.62,
+      "stop_loss": 59.033805807351975,
+      "take_profit": 60.499291288972024,
+      "opened_at": "2026-12-30T16:38:33.904227+00:00",
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "long",
+      "amount": 193.11954991257053,
+      "entry_price": 0.7475,
+      "stop_loss": 0.7410100706533421,
+      "take_profit": 0.7572348940199869,
+      "opened_at": "2026-12-30T16:38:34.335955+00:00",
+      "symbol": "XRP/USD"
     }
   ],
   "trade_log": [
@@ -123609,8 +123618,35 @@
       "reason": "Stop-loss geraakt (low=39.59 <= 39.66)",
       "pnl_quote": -0.9313002132353176,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0036885272100011524,
+      "price": 48771.5,
+      "timestamp": "2026-12-30T16:38:24.302869+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.9199186861742987,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 3.0266031440717565,
+      "price": 59.62,
+      "timestamp": "2026-12-30T16:38:33.904238+00:00",
+      "reason": "RSI-herstel: laag=28.3 nu=33.9 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 193.11954991257053,
+      "price": 0.7475,
+      "timestamp": "2026-12-30T16:38:34.335982+00:00",
+      "reason": "RSI-herstel: laag=28.8 nu=35.3 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 48744.1,
-  "last_updated": "2026-12-30T16:23:05.862300+00:00"
+  "last_price": 0.7475,
+  "last_updated": "2026-12-30T16:38:34.551478+00:00"
 }
