@@ -1,7 +1,35 @@
 {
   "mode": "paper",
-  "balance_quote": 1041.8391322826524,
-  "positions": [],
+  "balance_quote": 533.421635728718,
+  "positions": [
+    {
+      "side": "long",
+      "amount": 280.15088865715273,
+      "entry_price": 0.74377,
+      "stop_loss": 0.7379003963015652,
+      "take_profit": 0.7525744055476522,
+      "opened_at": "2026-12-30T18:30:53.712681+00:00",
+      "symbol": "XRP/USD"
+    },
+    {
+      "side": "long",
+      "amount": 0.10671301160326255,
+      "entry_price": 1562.08,
+      "stop_loss": 1546.5130286096953,
+      "take_profit": 1585.4304570854567,
+      "opened_at": "2026-12-30T18:30:54.008879+00:00",
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "long",
+      "amount": 1083.9523757563747,
+      "entry_price": 0.123027,
+      "stop_loss": 0.12186428047003263,
+      "take_profit": 0.12477107929495104,
+      "opened_at": "2026-12-30T18:30:54.301092+00:00",
+      "symbol": "ADA/USD"
+    }
+  ],
   "trade_log": [
     {
       "side": "buy",
@@ -123644,8 +123672,35 @@
       "reason": "Stop-loss geraakt (low=0.7408 <= 0.741)",
       "pnl_quote": -1.2533322343909674,
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 280.15088865715273,
+      "price": 0.74377,
+      "timestamp": "2026-12-30T18:30:53.712693+00:00",
+      "reason": "RSI-herstel: laag=21.2 nu=37.0 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.10671301160326255,
+      "price": 1562.08,
+      "timestamp": "2026-12-30T18:30:54.008900+00:00",
+      "reason": "RSI-herstel: laag=23.7 nu=42.9 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "ETH/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1083.9523757563747,
+      "price": 0.123027,
+      "timestamp": "2026-12-30T18:30:54.301109+00:00",
+      "reason": "RSI-herstel: laag=24.2 nu=33.6 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
     }
   ],
-  "last_price": 48170.0,
-  "last_updated": "2026-12-30T18:15:25.272084+00:00"
+  "last_price": 0.123027,
+  "last_updated": "2026-12-30T18:30:54.447921+00:00"
 }
