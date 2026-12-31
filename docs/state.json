@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 563.7945469787087,
+  "balance_quote": 564.2975268748376,
   "positions": [
     {
       "side": "long",
@@ -13,21 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 0.0035346946802939224,
-      "entry_price": 49844.7,
-      "stop_loss": 49247.21227450421,
-      "take_profit": 50740.931588243686,
-      "opened_at": "2026-12-30T23:54:20.246459+00:00",
-      "symbol": "BTC/USD"
+      "amount": 1393.7732342864228,
+      "entry_price": 0.126522,
+      "stop_loss": 0.12495306381418775,
+      "take_profit": 0.12887540427871838,
+      "opened_at": "2026-12-31T00:09:52.173453+00:00",
+      "symbol": "ADA/USD"
     },
     {
       "side": "long",
-      "amount": 1115.576565500112,
-      "entry_price": 0.126346,
-      "stop_loss": 0.12476984868250296,
-      "take_profit": 0.1287102269762456,
-      "opened_at": "2026-12-30T23:54:20.586431+00:00",
-      "symbol": "ADA/USD"
+      "amount": 0.0028209460127397424,
+      "entry_price": 50009.6,
+      "stop_loss": 49439.95904704419,
+      "take_profit": 50864.061429433714,
+      "opened_at": "2026-12-31T00:09:52.639397+00:00",
+      "symbol": "BTC/USD"
     }
   ],
   "trade_log": [
@@ -123861,8 +123861,44 @@
       "reason": "Trend omhoog: EMA5>13, RSI=74.9",
       "pnl_quote": null,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0035346946802939224,
+      "price": 50009.6,
+      "timestamp": "2026-12-31T00:09:42.580115+00:00",
+      "reason": "RSI overbought exit (75.6 > 72)",
+      "pnl_quote": 0.5828711527804842,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1115.576565500112,
+      "price": 0.126528,
+      "timestamp": "2026-12-31T00:09:43.656850+00:00",
+      "reason": "RSI overbought exit (76.0 > 72)",
+      "pnl_quote": 0.2030349349210212,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1393.7732342864228,
+      "price": 0.126522,
+      "timestamp": "2026-12-31T00:09:52.173471+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=75.9",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 0.0028209460127397424,
+      "price": 50009.6,
+      "timestamp": "2026-12-31T00:09:52.639415+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=75.6",
+      "pnl_quote": null,
+      "symbol": "BTC/USD"
     }
   ],
-  "last_price": 0.126346,
-  "last_updated": "2026-12-30T23:54:20.752058+00:00"
+  "last_price": 50009.6,
+  "last_updated": "2026-12-31T00:09:52.870803+00:00"
 }
