@@ -1,35 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 560.3487737400508,
-  "positions": [
-    {
-      "side": "long",
-      "amount": 1378.348266033211,
-      "entry_price": 0.128963,
-      "stop_loss": 0.12677388509865456,
-      "take_profit": 0.13224667235201812,
-      "opened_at": "2026-12-31T01:57:53.535410+00:00",
-      "symbol": "ADA/USD"
-    },
-    {
-      "side": "long",
-      "amount": 4.273035426885453,
-      "entry_price": 40.98,
-      "stop_loss": 40.507169328113164,
-      "take_profit": 41.68924600783024,
-      "opened_at": "2026-12-31T15:33:19.869956+00:00",
-      "symbol": "LTC/USD"
-    },
-    {
-      "side": "long",
-      "amount": 186.86016011286358,
-      "entry_price": 0.74969,
-      "stop_loss": 0.7418949087118438,
-      "take_profit": 0.7613826369322342,
-      "opened_at": "2026-12-31T15:33:20.161456+00:00",
-      "symbol": "XRP/USD"
-    }
-  ],
+  "balance_quote": 1046.8065094547637,
+  "positions": [],
   "trade_log": [
     {
       "side": "buy",
@@ -124401,8 +124373,35 @@
       "reason": "RSI-herstel: laag=26.4 nu=32.4 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1378.348266033211,
+      "price": 0.12677388509865456,
+      "timestamp": "2026-12-31T16:03:43.368377+00:00",
+      "reason": "Stop-loss geraakt (low=0.1253 <= 0.1268)",
+      "pnl_quote": -3.0173627284169413,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 4.273035426885453,
+      "price": 40.507169328113164,
+      "timestamp": "2026-12-31T16:03:44.672879+00:00",
+      "reason": "Stop-loss geraakt (low=40.22 <= 40.51)",
+      "pnl_quote": -2.0204222118904624,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 186.86016011286358,
+      "price": 0.7418949087118438,
+      "timestamp": "2026-12-31T16:03:45.707541+00:00",
+      "reason": "Stop-loss geraakt (low=0.7419 <= 0.7419)",
+      "pnl_quote": -1.4565920061992585,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 0.74668,
-  "last_updated": "2026-12-31T15:48:28.310756+00:00"
+  "last_price": 49654.4,
+  "last_updated": "2026-12-31T16:03:56.661102+00:00"
 }
