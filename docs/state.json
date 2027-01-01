@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 719.4445363760312,
+  "balance_quote": 864.3960854540231,
   "positions": [
-    {
-      "side": "long",
-      "amount": 0.0910359554163663,
-      "entry_price": 1604.01,
-      "stop_loss": 1592.2450466415687,
-      "take_profit": 1621.657430037647,
-      "opened_at": "2026-12-31T23:01:36.377736+00:00",
-      "symbol": "ETH/USD"
-    },
     {
       "side": "long",
       "amount": 3.0067056852893317,
@@ -124527,8 +124518,17 @@
       "reason": "Trend omhoog: EMA5>13, RSI=50.7",
       "pnl_quote": null,
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0910359554163663,
+      "price": 1592.2450466415687,
+      "timestamp": "2027-01-01T01:17:28.615694+00:00",
+      "reason": "Stop-loss geraakt (low=1584 <= 1592)",
+      "pnl_quote": -1.0710337694137877,
+      "symbol": "ETH/USD"
     }
   ],
-  "last_price": 49287.6,
-  "last_updated": "2027-01-01T01:02:19.122170+00:00"
+  "last_price": 49125.0,
+  "last_updated": "2027-01-01T01:17:39.410648+00:00"
 }
