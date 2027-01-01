@@ -1,26 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 761.686590772303,
-  "positions": [
-    {
-      "side": "long",
-      "amount": 0.0029001915260889397,
-      "entry_price": 48949.8,
-      "stop_loss": 48585.150570265745,
-      "take_profit": 49496.7741446014,
-      "opened_at": "2027-01-01T15:44:49.559103+00:00",
-      "symbol": "BTC/USD"
-    },
-    {
-      "side": "long",
-      "amount": 3.77279971499983,
-      "entry_price": 40.43,
-      "stop_loss": 40.126209566486786,
-      "take_profit": 40.88568565026982,
-      "opened_at": "2027-01-01T19:26:08.420238+00:00",
-      "symbol": "LTC/USD"
-    }
-  ],
+  "balance_quote": 1053.9809847664078,
+  "positions": [],
   "trade_log": [
     {
       "side": "buy",
@@ -125823,8 +125804,26 @@
       "reason": "Stop-loss geraakt (low=0.7443 <= 0.7451)",
       "pnl_quote": -0.8939038489072857,
       "symbol": "XRP/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0029001915260889397,
+      "price": 48585.150570265745,
+      "timestamp": "2027-01-01T21:11:42.590749+00:00",
+      "reason": "Stop-loss geraakt (low=4.821e+04 <= 4.859e+04)",
+      "pnl_quote": -1.0575531861084642,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 3.77279971499983,
+      "price": 40.126209566486786,
+      "timestamp": "2027-01-01T21:11:43.801766+00:00",
+      "reason": "Stop-loss geraakt (low=40.06 <= 40.13)",
+      "pnl_quote": -1.1461404609783301,
+      "symbol": "LTC/USD"
     }
   ],
-  "last_price": 48765.1,
-  "last_updated": "2027-01-01T20:56:38.632172+00:00"
+  "last_price": 48355.0,
+  "last_updated": "2027-01-01T21:11:54.597970+00:00"
 }
