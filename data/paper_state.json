@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 616.5073389478263,
+  "balance_quote": 609.8286187401957,
   "positions": [
     {
       "side": "long",
@@ -13,21 +13,21 @@
     },
     {
       "side": "long",
-      "amount": 194.3925833148038,
-      "entry_price": 0.75477,
-      "stop_loss": 0.7499176768557135,
-      "take_profit": 0.7620484847164299,
-      "opened_at": "2027-01-01T17:15:38.771824+00:00",
-      "symbol": "XRP/USD"
-    },
-    {
-      "side": "long",
       "amount": 3.7878307873422603,
       "entry_price": 40.69,
       "stop_loss": 40.36562669388549,
       "take_profit": 41.17655995917176,
       "opened_at": "2027-01-01T18:01:47.665771+00:00",
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 203.38196486846354,
+      "entry_price": 0.74961,
+      "stop_loss": 0.7450820627874492,
+      "take_profit": 0.7564019058188262,
+      "opened_at": "2027-01-01T18:17:14.069137+00:00",
+      "symbol": "XRP/USD"
     }
   ],
   "trade_log": [
@@ -125769,8 +125769,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=74.2",
       "pnl_quote": null,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 194.3925833148038,
+      "price": 0.7499176768557135,
+      "timestamp": "2027-01-01T18:17:05.661045+00:00",
+      "reason": "Stop-loss geraakt (low=0.7498 <= 0.7499)",
+      "pnl_quote": -0.9432556310960649,
+      "symbol": "XRP/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 203.38196486846354,
+      "price": 0.74961,
+      "timestamp": "2027-01-01T18:17:14.069151+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=50.3",
+      "pnl_quote": null,
+      "symbol": "XRP/USD"
     }
   ],
-  "last_price": 40.69,
-  "last_updated": "2027-01-01T18:01:47.853805+00:00"
+  "last_price": 0.74961,
+  "last_updated": "2027-01-01T18:17:14.273223+00:00"
 }
