@@ -1,32 +1,32 @@
 {
   "mode": "paper",
-  "balance_quote": 567.9780732690787,
+  "balance_quote": 541.0689107878068,
   "positions": [
     {
       "side": "long",
-      "amount": 312.4312987174902,
-      "entry_price": 0.5403,
-      "stop_loss": 0.5361834760940904,
-      "take_profit": 0.5464747858588643,
-      "opened_at": "2027-01-01T11:49:59.514634+00:00",
-      "symbol": "DOT/USD"
-    },
-    {
-      "side": "long",
-      "amount": 1375.3401513830422,
-      "entry_price": 0.129054,
-      "stop_loss": 0.12791870730867874,
-      "take_profit": 0.13075693903698188,
-      "opened_at": "2027-01-01T12:12:06.187657+00:00",
+      "amount": 1640.2676151030396,
+      "entry_price": 0.128854,
+      "stop_loss": 0.12769969657770505,
+      "take_profit": 0.1305854551334424,
+      "opened_at": "2027-01-01T12:27:33.060065+00:00",
       "symbol": "ADA/USD"
     },
     {
       "side": "long",
-      "amount": 25.274923160781356,
-      "entry_price": 5.618,
-      "stop_loss": 5.591383279744995,
-      "take_profit": 5.657925080382508,
-      "opened_at": "2027-01-01T12:12:06.478099+00:00",
+      "amount": 312.020731908451,
+      "entry_price": 0.5419,
+      "stop_loss": 0.5375536156356082,
+      "take_profit": 0.5484195765465879,
+      "opened_at": "2027-01-01T12:27:33.354813+00:00",
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "long",
+      "amount": 24.03041884827709,
+      "entry_price": 5.629,
+      "stop_loss": 5.601124951775826,
+      "take_profit": 5.670812572336261,
+      "opened_at": "2027-01-01T12:27:33.648922+00:00",
       "symbol": "AVAX/USD"
     }
   ],
@@ -125319,8 +125319,62 @@
       "reason": "Trend omhoog: EMA5>13, RSI=73.1",
       "pnl_quote": null,
       "symbol": "AVAX/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 312.4312987174902,
+      "price": 0.5419,
+      "timestamp": "2027-01-01T12:27:21.059761+00:00",
+      "reason": "RSI overbought exit (74.1 > 72)",
+      "pnl_quote": 0.4998900779479811,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1375.3401513830422,
+      "price": 0.128854,
+      "timestamp": "2027-01-01T12:27:22.259187+00:00",
+      "reason": "RSI overbought exit (73.5 > 72)",
+      "pnl_quote": -0.2750680302766284,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 25.274923160781356,
+      "price": 5.629,
+      "timestamp": "2027-01-01T12:27:23.377001+00:00",
+      "reason": "RSI overbought exit (76.3 > 72)",
+      "pnl_quote": 0.27802415476858755,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1640.2676151030396,
+      "price": 0.128854,
+      "timestamp": "2027-01-01T12:27:33.060077+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=73.5",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 312.020731908451,
+      "price": 0.5419,
+      "timestamp": "2027-01-01T12:27:33.354839+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=74.1",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 24.03041884827709,
+      "price": 5.629,
+      "timestamp": "2027-01-01T12:27:33.648944+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=76.3",
+      "pnl_quote": null,
+      "symbol": "AVAX/USD"
     }
   ],
-  "last_price": 5.618,
-  "last_updated": "2027-01-01T12:12:06.622605+00:00"
+  "last_price": 5.629,
+  "last_updated": "2027-01-01T12:27:33.796349+00:00"
 }
