@@ -22,12 +22,12 @@
     },
     {
       "side": "long",
-      "amount": 2.420743263818688,
-      "entry_price": 59.84,
-      "stop_loss": 59.490605749248886,
-      "take_profit": 60.36409137612668,
-      "opened_at": "2027-01-01T04:57:32.341463+00:00",
-      "symbol": "SOL/USD"
+      "amount": 1169.2222008435597,
+      "entry_price": 0.123892,
+      "stop_loss": 0.12312169227430278,
+      "take_profit": 0.12504746158854582,
+      "opened_at": "2027-01-01T05:58:42.489206+00:00",
+      "symbol": "ADA/USD"
     }
   ],
   "trade_log": [
@@ -124599,8 +124599,26 @@
       "reason": "Trend omhoog: EMA5>13, RSI=49.8",
       "pnl_quote": null,
       "symbol": "SOL/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 2.420743263818688,
+      "price": 59.84,
+      "timestamp": "2027-01-01T05:58:35.294966+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": 0.0,
+      "symbol": "SOL/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1169.2222008435597,
+      "price": 0.123892,
+      "timestamp": "2027-01-01T05:58:42.489219+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=50.4",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
     }
   ],
-  "last_price": 59.9,
-  "last_updated": "2027-01-01T05:43:18.915490+00:00"
+  "last_price": 0.123892,
+  "last_updated": "2027-01-01T05:58:42.631102+00:00"
 }
