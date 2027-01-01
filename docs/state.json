@@ -1,7 +1,17 @@
 {
   "mode": "paper",
-  "balance_quote": 1053.9809847664078,
-  "positions": [],
+  "balance_quote": 843.1847878131263,
+  "positions": [
+    {
+      "side": "long",
+      "amount": 405.06571282336967,
+      "entry_price": 0.5204,
+      "stop_loss": 0.5116521550752603,
+      "take_profit": 0.5335217673871095,
+      "opened_at": "2027-01-01T22:27:25.465894+00:00",
+      "symbol": "DOT/USD"
+    }
+  ],
   "trade_log": [
     {
       "side": "buy",
@@ -125822,8 +125832,17 @@
       "reason": "Stop-loss geraakt (low=40.06 <= 40.13)",
       "pnl_quote": -1.1461404609783301,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 405.06571282336967,
+      "price": 0.5204,
+      "timestamp": "2027-01-01T22:27:25.465905+00:00",
+      "reason": "RSI-herstel: laag=16.7 nu=32.4 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 47663.2,
-  "last_updated": "2027-01-01T22:12:13.426806+00:00"
+  "last_price": 0.5204,
+  "last_updated": "2027-01-01T22:27:25.619031+00:00"
 }
