@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 600.9474239194888,
+  "balance_quote": 719.4445363760312,
   "positions": [
-    {
-      "side": "long",
-      "amount": 201.6664398363565,
-      "entry_price": 0.73928,
-      "stop_loss": 0.7336989071368204,
-      "take_profit": 0.7476516392947695,
-      "opened_at": "2026-12-31T21:00:48.844703+00:00",
-      "symbol": "XRP/USD"
-    },
     {
       "side": "long",
       "amount": 0.0910359554163663,
@@ -22,12 +13,12 @@
     },
     {
       "side": "long",
-      "amount": 1204.8443067017836,
-      "entry_price": 0.124694,
-      "stop_loss": 0.12344359285341464,
-      "take_profit": 0.12656961071987805,
-      "opened_at": "2026-12-31T23:31:00.433677+00:00",
-      "symbol": "ADA/USD"
+      "amount": 3.0067056852893317,
+      "entry_price": 59.82,
+      "stop_loss": 59.36604649476714,
+      "take_profit": 60.50093025784929,
+      "opened_at": "2027-01-01T00:47:07.726820+00:00",
+      "symbol": "SOL/USD"
     }
   ],
   "trade_log": [
@@ -124509,8 +124500,35 @@
       "reason": "Trend omhoog: EMA5>13, RSI=55.3",
       "pnl_quote": null,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 201.6664398363565,
+      "price": 0.73941,
+      "timestamp": "2027-01-01T00:46:56.923692+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": 0.026216637178720248,
+      "symbol": "XRP/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1204.8443067017836,
+      "price": 0.12387,
+      "timestamp": "2027-01-01T00:46:59.308854+00:00",
+      "reason": "EMA5 kruist onder EMA13 (trendomkeer)",
+      "pnl_quote": -0.9927917087222511,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 3.0067056852893317,
+      "price": 59.82,
+      "timestamp": "2027-01-01T00:47:07.726830+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=50.7",
+      "pnl_quote": null,
+      "symbol": "SOL/USD"
     }
   ],
-  "last_price": 0.1244,
-  "last_updated": "2027-01-01T00:31:55.623981+00:00"
+  "last_price": 59.82,
+  "last_updated": "2027-01-01T00:47:07.882024+00:00"
 }
