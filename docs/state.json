@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 554.466550837303,
+  "balance_quote": 554.7256245928554,
   "positions": [
     {
       "side": "long",
@@ -13,20 +13,20 @@
     },
     {
       "side": "long",
-      "amount": 326.2489119500229,
-      "entry_price": 0.5311,
-      "stop_loss": 0.5275982704735417,
-      "take_profit": 0.5363525942896875,
-      "opened_at": "2027-01-01T07:15:02.121798+00:00",
+      "amount": 325.54320692068984,
+      "entry_price": 0.5325,
+      "stop_loss": 0.5293215990876183,
+      "take_profit": 0.5372676013685724,
+      "opened_at": "2027-01-01T07:30:25.354873+00:00",
       "symbol": "DOT/USD"
     },
     {
       "side": "long",
-      "amount": 1105.2283761577253,
-      "entry_price": 0.125419,
-      "stop_loss": 0.12459958117025703,
-      "take_profit": 0.12664812824461447,
-      "opened_at": "2027-01-01T07:15:02.548064+00:00",
+      "amount": 1106.1593190522112,
+      "entry_price": 0.125372,
+      "stop_loss": 0.12465751074914877,
+      "take_profit": 0.1264437338762769,
+      "opened_at": "2027-01-01T07:30:25.780296+00:00",
       "symbol": "ADA/USD"
     }
   ],
@@ -124743,8 +124743,44 @@
       "reason": "Trend omhoog: EMA5>13, RSI=73.7",
       "pnl_quote": null,
       "symbol": "ADA/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 326.2489119500229,
+      "price": 0.5325,
+      "timestamp": "2027-01-01T07:30:15.758048+00:00",
+      "reason": "RSI overbought exit (81.4 > 72)",
+      "pnl_quote": 0.45674847673001295,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 1105.2283761577253,
+      "price": 0.125372,
+      "timestamp": "2027-01-01T07:30:16.955514+00:00",
+      "reason": "RSI overbought exit (72.3 > 72)",
+      "pnl_quote": -0.05194573367938915,
+      "symbol": "ADA/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 325.54320692068984,
+      "price": 0.5325,
+      "timestamp": "2027-01-01T07:30:25.354891+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=81.4",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 1106.1593190522112,
+      "price": 0.125372,
+      "timestamp": "2027-01-01T07:30:25.780316+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=72.3",
+      "pnl_quote": null,
+      "symbol": "ADA/USD"
     }
   ],
-  "last_price": 0.125419,
-  "last_updated": "2027-01-01T07:15:02.759988+00:00"
+  "last_price": 0.125372,
+  "last_updated": "2027-01-01T07:30:25.989461+00:00"
 }
