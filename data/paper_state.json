@@ -1,16 +1,7 @@
 {
   "mode": "paper",
-  "balance_quote": 575.5497337896416,
+  "balance_quote": 571.7721470691014,
   "positions": [
-    {
-      "side": "long",
-      "amount": 26.431829646181026,
-      "entry_price": 5.317,
-      "stop_loss": 5.26507063300638,
-      "take_profit": 5.3948940504904295,
-      "opened_at": "2027-01-02T04:12:09.698679+00:00",
-      "symbol": "AVAX/USD"
-    },
     {
       "side": "long",
       "amount": 0.11792273415108735,
@@ -28,6 +19,15 @@
       "take_profit": 47486.71901548552,
       "opened_at": "2027-01-02T05:43:48.950732+00:00",
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 289.0073529463715,
+      "entry_price": 0.4946,
+      "stop_loss": 0.4895001722181037,
+      "take_profit": 0.5022497416728443,
+      "opened_at": "2027-01-02T08:22:32.755338+00:00",
+      "symbol": "DOT/USD"
     }
   ],
   "trade_log": [
@@ -125985,8 +125985,26 @@
       "reason": "RSI-herstel: laag=30.9 nu=38.0 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 26.431829646181026,
+      "price": 5.26507063300638,
+      "timestamp": "2027-01-02T08:22:23.161428+00:00",
+      "reason": "Stop-loss geraakt (low=5.229 <= 5.265)",
+      "pnl_quote": -1.3725881820093662,
+      "symbol": "AVAX/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 289.0073529463715,
+      "price": 0.4946,
+      "timestamp": "2027-01-02T08:22:32.755351+00:00",
+      "reason": "RSI-herstel: laag=26.4 nu=36.9 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 46907.6,
-  "last_updated": "2027-01-02T08:07:08.500809+00:00"
+  "last_price": 0.4946,
+  "last_updated": "2027-01-02T08:22:32.900275+00:00"
 }
