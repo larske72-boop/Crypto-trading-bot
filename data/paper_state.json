@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "balance_quote": 668.5177903321317,
+  "balance_quote": 534.8142322657053,
   "positions": [
     {
       "side": "long",
@@ -19,6 +19,15 @@
       "take_profit": 47912.86859399704,
       "opened_at": "2027-01-02T01:10:40.625306+00:00",
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 264.96939767424954,
+      "entry_price": 0.5046,
+      "stop_loss": 0.49541131923023235,
+      "take_profit": 0.5183830211546515,
+      "opened_at": "2027-01-02T01:25:47.461708+00:00",
+      "symbol": "DOT/USD"
     }
   ],
   "trade_log": [
@@ -125913,8 +125922,17 @@
       "reason": "RSI-herstel: laag=19.3 nu=32.0 (oververkoop voorbij)",
       "pnl_quote": null,
       "symbol": "BTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 264.96939767424954,
+      "price": 0.5046,
+      "timestamp": "2027-01-02T01:25:47.461725+00:00",
+      "reason": "RSI-herstel: laag=21.2 nu=32.4 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "DOT/USD"
     }
   ],
-  "last_price": 46903.0,
-  "last_updated": "2027-01-02T01:10:40.765072+00:00"
+  "last_price": 0.5046,
+  "last_updated": "2027-01-02T01:25:47.634942+00:00"
 }
