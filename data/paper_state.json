@@ -1,33 +1,24 @@
 {
   "mode": "paper",
-  "balance_quote": 599.829208719096,
+  "balance_quote": 660.7346370145262,
   "positions": [
     {
       "side": "long",
-      "amount": 0.0030676222134733548,
-      "entry_price": 46905.2,
-      "stop_loss": 46517.52065634298,
-      "take_profit": 47486.71901548552,
-      "opened_at": "2027-01-02T05:43:48.950732+00:00",
-      "symbol": "BTC/USD"
-    },
-    {
-      "side": "long",
-      "amount": 289.0073529463715,
-      "entry_price": 0.4946,
-      "stop_loss": 0.4895001722181037,
-      "take_profit": 0.5022497416728443,
-      "opened_at": "2027-01-02T08:22:32.755338+00:00",
-      "symbol": "DOT/USD"
-    },
-    {
-      "side": "long",
-      "amount": 3.850983620435902,
-      "entry_price": 38.94,
-      "stop_loss": 38.535955361620786,
-      "take_profit": 39.54606695756881,
-      "opened_at": "2027-01-02T14:26:05.879870+00:00",
+      "amount": 5.349211763394805,
+      "entry_price": 38.6,
+      "stop_loss": 38.13750711273146,
+      "take_profit": 39.29373933090281,
+      "opened_at": "2027-01-02T15:26:33.440227+00:00",
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "long",
+      "amount": 31.620149167999916,
+      "entry_price": 5.224,
+      "stop_loss": 5.178304523047258,
+      "take_profit": 5.292543215429115,
+      "opened_at": "2027-01-02T15:26:33.675992+00:00",
+      "symbol": "AVAX/USD"
     }
   ],
   "trade_log": [
@@ -126021,8 +126012,53 @@
       "reason": "Trend omhoog: EMA5>13, RSI=66.0",
       "pnl_quote": null,
       "symbol": "LTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 0.0030676222134733548,
+      "price": 46517.52065634298,
+      "timestamp": "2027-01-02T15:26:21.343811+00:00",
+      "reason": "Stop-loss geraakt (low=4.621e+04 <= 4.652e+04)",
+      "pnl_quote": -1.1892537663070186,
+      "symbol": "BTC/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 289.0073529463715,
+      "price": 0.4895001722181037,
+      "timestamp": "2027-01-02T15:26:22.635135+00:00",
+      "reason": "Stop-loss geraakt (low=0.4884 <= 0.4895)",
+      "pnl_quote": -1.4738877277282256,
+      "symbol": "DOT/USD"
+    },
+    {
+      "side": "sell",
+      "amount": 3.850983620435902,
+      "price": 38.535955361620786,
+      "timestamp": "2027-01-02T15:26:23.846816+00:00",
+      "reason": "Stop-loss geraakt (low=38.49 <= 38.54)",
+      "pnl_quote": -1.5559692843232824,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 5.349211763394805,
+      "price": 38.6,
+      "timestamp": "2027-01-02T15:26:33.440237+00:00",
+      "reason": "Trend omhoog: EMA5>13, RSI=44.5",
+      "pnl_quote": null,
+      "symbol": "LTC/USD"
+    },
+    {
+      "side": "buy",
+      "amount": 31.620149167999916,
+      "price": 5.224,
+      "timestamp": "2027-01-02T15:26:33.676001+00:00",
+      "reason": "RSI-herstel: laag=31.9 nu=32.8 (oververkoop voorbij)",
+      "pnl_quote": null,
+      "symbol": "AVAX/USD"
     }
   ],
-  "last_price": 38.9,
-  "last_updated": "2027-01-02T15:11:35.531792+00:00"
+  "last_price": 5.224,
+  "last_updated": "2027-01-02T15:26:33.792019+00:00"
 }
